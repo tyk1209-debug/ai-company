@@ -1,5 +1,42 @@
 [
   {
+    "title": "Tekla API helps transform structural steel reuse",
+    "link": "https://aecmag.com/structural-engineering/tekla-api-helps-transform-structural-steel-reuse",
+    "source": "AEC Magazine",
+    "pubDate": "2026-11-18T14:05:11.000Z",
+    "summary": "William Hare uses bespoke automation to maximise reclaimed steel on landmark London project The post Tekla API helps transform structural steel reuse appeared first on AEC Magazine.",
+    "fetchedAt": "2026-11-22T18:07:12.591Z",
+    "category": "REVIT",
+    "categoryHits": [
+      "aec",
+      "revit"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM",
+      "REVIT"
+    ],
+    "keywordHits": [
+      "aec",
+      "api",
+      "automation"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 9,
+    "score": 9.9,
+    "freshnessScore": 1,
+    "relevant": true,
+    "titleJa": "鉄骨再利用を劇的に効率化、Tekla APIが大型ロンドンプロジェクトで実証",
+    "bodyJa": "【背景】\n建設業界の脱炭素化と循環経済への要求が高まる中、既存建築物の解体に伴う鉄骨の再利用は重要な課題となっています。しかし、再利用鉄骨はサイズ、形状、欠陥が多様であり、設計段階での適切な配置・詳細設計には膨大な手作業が必要とされてきました。欧米ではサーキュラーエコノミーの推進により、鉄骨の大規模再利用プロジェクトが増えていますが、採算性と実用性の両立がボトルネックになっていました。Tekla Structuresを中心とした構造BIM環境において、APIベースの自動化ワークフローが実装されることで、この課題を解決する道筋が示されたといえます。\n\n【内容】\nロンドンのデューク街30番地の商業開発プロジェクト（30 Duke Street St James's）では、全体の約77%、約470トンの鉄骨枠組みが複数の既存建築から回収した再利用鉄骨で構成されています。鉄骨工事企業William Hareが開発した専用Tekla APIは、フレームワーク設計に基づいて再利用鉄骨部材を分類し、「アドバンスド・ネスティング」と呼ばれる自動配置プロセスを実行します。このプロセスでは、既存の欠陥位置を正確に把握した上で、1本の再利用鉄骨から3～4つの新しいアセンブリを取り出せるよう自動的に特定・配置・追跡します。結果として、推定744トンのCO₂e削減が実現され、UKにおける商業オフィス向けの最大規模鉄骨再利用スキームとなりました。\n\n【技術的ポイント】\nTekla APIを用いたこのアプローチの核は、ルール駆動型の自動ネスティングアルゴリズムにあります。従来、鉄骨の再利用設計は手作業による試行錯誤を経る必要がありましたが、本APIは設計フレーム、既存欠陥データベース、新規接合部の干渉判定ルールをパラメータ化し、最適配置を計算で導出します。ワークフローは詳細設計チームの人的精査を必要としますが、自動化により候補案生成と初期最適化が劇的に加速されます。これはBIMの「知能化」段階に相当し、単なる3Dモデリングツールではなく、設計決定プロセスそのものをデータドリブンにする例となっています。既存のRevitやArchiCADなど汎用BIMツールにはない専特性です。\n\n【業界への影響】\nこのプロジェクトは、建設産業における循環経済の実現可能性を大きく変えます。従来、再利用鉄骨の採用コストが新規鉄骨より高かった理由は、事務処理・詳細設計の労力にあります。APIベースの自動化はこのコスト構造を逆転させる可能性を示唆しています。また、欧州のESG規制やカーボンニュートラル達成目標が強化される中、同様のアプローチは鉄骨供給チェーン全体での採用候補となるでしょう。さらにMace Operations Director Sal Capotostoの言及から、発注者（ディベロッパー）側にも大型プロジェクトでの再利用採用インセンティブが生まれていることが見て取れます。\n\n【日本への影響】\n日本市場において、このニュースは複数の層で重要性を持ちます。第一に、国土交通省が推進する建築BIM推進会議やCIM施策では、2030年までの一定規模プロジェクトへのBIM適用が目標とされており、同時に脱炭素化・サーキュラーエコノミーへの対応も急務です。本事例は、BIMがコンプライアンス遵守の範囲を超え、実際の資源循環価値を生み出すツールたり得ることを示しており、国内政策の進化に影響を与える可能性があります。\n\n第二に、日本国内ではTeklaの市場シェアは限定的であり、ゼネコン・設計事務所の大多数はRevitを中心に動いています。しかし本事例のようなAPI駆動型カスタマイズは、Revitプラグイン開発（Python、.NET等）を通じても実装可能であり、国内の大型ゼネコン（大林組、清水建設等）やBIMコンサル企業にとっては参考実装となりえます。既に旧建築物の再利用・リノベーション案件が増加している大都市圏では、同様のワークフロー開発の需要が潜在化していると予想されます。\n\n第三に、日本の建設現場では「在来工法との親和性」「施工体系の複雑さ」が大きな課題です。ロンドンプロジェクトの成功モデルは欧米の標準化された部材系と合致しており、日本の複雑な接合ディテールや多様な鉄骨メーカー規格に対応させるには、大幅なカスタマイズが必要になるでしょう。ただし、解体・廃棄コスト低減圧力が高まる中、このカスタマイズ投資に対する回収見込みは十分にあります。\n",
+    "xPostBody": "🏗️ ロンドンの大型商業プロジェクトで、Tekla APIによる自動ネスティング技術が470トンの再利用鉄骨を77%活用。1本から3〜4つの新規部材を自動抽出し、744トンのCO₂削減を実現。サーキュラルエコノミーを経済合理性で実装する事例が登場しました。 #BIM #建設DX",
+    "japaneseSummary": "🏗️ ロンドンの大型商業プロジェクトで、Tekla APIによる自動ネスティング技術が470トンの再利用鉄骨を77%活用。1本から3〜4つの新規部材を自動抽出し、744トンのCO₂削減を実現。サーキュラルエコノミーを経済合理性で実装する事例が登場しました。 #BIM #建設DX",
+    "hallucinationRisk": {
+      "score": "LOW",
+      "flags": [],
+      "reason": "解析不能 — 安全側に倒す"
+    },
+    "postText": "🏗️ ロンドンの大型商業プロジェクトで、Tekla APIによる自動ネスティング技術が470トンの再利用鉄骨を77%活用。1本から3〜4つの新規部材を自動抽出し、744トンのCO₂削減を実現。サーキュラルエコノミーを経済合理性で実装する事例が登場しました。 #BIM #建設DX\n\nhttps://aecmag.com/structural-engineering/tekla-api-helps-transform-structural-steel-reuse"
+  },
+  {
     "title": "Pliera: a new BIM 2.0",
     "link": "https://aecmag.com/bim/pliera-a-new-bim-2-0",
     "source": "AEC Magazine",
@@ -117,40 +154,6 @@
       "reason": "元記事は協業開始と初期段階の焦点を述べているのに対し、要約は具体的な技術的成果と実装済みの利益を暗示しており、タイムラインと確実性の点でニュアンスのズレがある。"
     },
     "postText": "🏗️ buildingSMARTとKhronos提携により、BIMの標準フォーマット「IFC」と3Dビジュアライゼーション標準「glTF」の相互運用性が大きく進展します。設計データの完全性を保ちながらWeb・VR環境での高速配信が実現し、建築業のデジタルワークフローが一段と効率化されそうです。 #IFC #BIM\n\nhttps://www.buildingsmart.org/buildingsmart-and-khronos-enter-liaison-to-advance-ifc-and-gltf-interoperability"
-  },
-  {
-    "title": "High & Medium Voltage Power transmission & distribution Project Plan out for voting.",
-    "link": "https://www.buildingsmart.org/high-medium-voltage-power-transmission-distribution-project-plan-out-for-voting",
-    "source": "buildingSMART International",
-    "pubDate": "2026-09-22T10:10:39.000Z",
-    "summary": "Vote closing date: 13 Nov 2026Report: Link This project investigates how openBIM can support high and medium voltage power transmission and distribution infrastructure across the asset lifecycle. It will develop… The post High & Medium Voltage Power transmission & distribution Project Plan out for voting. appeared first on buildingSMART International.",
-    "fetchedAt": "2026-11-19T19:13:02.391Z",
-    "category": "IFC",
-    "categoryHits": [
-      "openbim",
-      "buildingsmart"
-    ],
-    "allCategories": [
-      "IFC"
-    ],
-    "keywordHits": [
-      "openbim",
-      "buildingsmart"
-    ],
-    "sourceScore": 4,
-    "relevanceScore": 14,
-    "score": 14,
-    "freshnessScore": 0,
-    "relevant": true,
-    "xPostBody": "",
-    "japaneseSummary": "",
-    "bodyJa": "",
-    "hallucinationRisk": {
-      "score": "LOW",
-      "flags": [],
-      "reason": "要約なし — スキップ"
-    },
-    "postText": "openBIM / IFC の最新動向👇\n\nHigh & Medium Voltage Power transmission & distribution P…（9/22）\n\nhttps://www.buildingsmart.org/high-medium-voltage-power-transmission-distribution-project-plan-out-for-voting\n\n#IFC #openBIM #buildingSMART"
   },
   {
     "title": "[Nemetschek] Aicte And Nemetschek Group Forge Landmark Alliance Power Indias Future Ready Aec",

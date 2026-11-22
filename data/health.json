@@ -1,10 +1,11 @@
 {
   "ok": false,
-  "checkedAt": "2026-11-19T19:16:08.885Z",
+  "checkedAt": "2026-11-22T18:08:20.447Z",
   "totalPosts": 231,
-  "newPosts": 5,
+  "newPosts": 1,
   "topPost": "インド150万人をデジタル化へ、ネメッチェクとAICTE提携が変える建築教育",
   "warnings": [
+    "公開済み記事が消えている: 1件（High & Medium Voltage Power tr）",
     "記事を返さなかったフィード 1/14件: Autodesk AEC Blog"
   ]
 }

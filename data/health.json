@@ -1,11 +1,10 @@
 {
   "ok": false,
-  "checkedAt": "2026-11-22T18:08:20.447Z",
-  "totalPosts": 231,
-  "newPosts": 1,
-  "topPost": "インド150万人をデジタル化へ、ネメッチェクとAICTE提携が変える建築教育",
+  "checkedAt": "2026-11-25T20:19:10.503Z",
+  "totalPosts": 235,
+  "newPosts": 4,
+  "topPost": "生成AIがCAD描画を自動化へ、Nomicが図面作成機能をRevit/AutoCADに統合",
   "warnings": [
-    "公開済み記事が消えている: 1件（High & Medium Voltage Power tr）",
     "記事を返さなかったフィード 1/14件: Autodesk AEC Blog"
   ]
 }

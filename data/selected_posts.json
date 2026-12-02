@@ -1,11 +1,80 @@
 [
   {
+    "title": "High & Medium Voltage Power transmission & distribution Project Plan out for voting.",
+    "link": "https://www.buildingsmart.org/high-medium-voltage-power-transmission-distribution-project-plan-out-for-voting",
+    "source": "buildingSMART International",
+    "pubDate": "2026-09-22T10:10:39.000Z",
+    "summary": "Vote closing date: 13 Nov 2026Report: Link This project investigates how openBIM can support high and medium voltage power transmission and distribution infrastructure across the asset lifecycle. It will develop… The post High & Medium Voltage Power transmission & distribution Project Plan out for voting. appeared first on buildingSMART International.",
+    "fetchedAt": "2026-12-02T08:20:16.273Z",
+    "category": "IFC",
+    "categoryHits": [
+      "openbim",
+      "buildingsmart"
+    ],
+    "allCategories": [
+      "IFC"
+    ],
+    "keywordHits": [
+      "openbim",
+      "buildingsmart"
+    ],
+    "sourceScore": 4,
+    "relevanceScore": 14,
+    "score": 14,
+    "freshnessScore": 0
+  },
+  {
+    "title": "HIRS Station Final Project Plan voting results",
+    "link": "https://www.buildingsmart.org/hirs-station-final-project-plan-voting-results",
+    "source": "buildingSMART International",
+    "pubDate": "2026-11-26T17:10:33.000Z",
+    "summary": "Report: Link The vote on the High Interoperability Railway Stations final project plan has closed. The results were:YES 27NO 0This project is therefore approved to proceed into the development phase.Comments… The post HIRS Station Final Project Plan voting results appeared first on buildingSMART International.",
+    "fetchedAt": "2026-12-02T08:20:16.273Z",
+    "category": "IFC",
+    "categoryHits": [
+      "buildingsmart"
+    ],
+    "allCategories": [
+      "IFC"
+    ],
+    "keywordHits": [
+      "buildingsmart",
+      "interoperability"
+    ],
+    "sourceScore": 4,
+    "relevanceScore": 11,
+    "score": 12,
+    "freshnessScore": 1
+  },
+  {
+    "title": "Immersed Tunnel Final Project Plan voting results",
+    "link": "https://www.buildingsmart.org/immersed-tunnel-final-project-plan-voting-results",
+    "source": "buildingSMART International",
+    "pubDate": "2026-11-26T17:10:41.000Z",
+    "summary": "Report: LinkOutcome report: Link The Immersed Tunnel final project plan voting has closed. The results were:YES 18NO 2Pass rate 90% The project is therefore approved to progress into the Development… The post Immersed Tunnel Final Project Plan voting results appeared first on buildingSMART International.",
+    "fetchedAt": "2026-12-02T08:20:16.273Z",
+    "category": "IFC",
+    "categoryHits": [
+      "buildingsmart"
+    ],
+    "allCategories": [
+      "IFC"
+    ],
+    "keywordHits": [
+      "buildingsmart"
+    ],
+    "sourceScore": 4,
+    "relevanceScore": 9,
+    "score": 10,
+    "freshnessScore": 1
+  },
+  {
     "title": "Renda and Nexalus launch liquid-cooled AI server",
     "link": "https://aecmag.com/workstations/renda-and-nexalus-launch-liquid-cooled-ai-server",
     "source": "AEC Magazine",
     "pubDate": "2026-11-18T12:34:10.000Z",
     "summary": "Nova8 delivers eight GPUs in 4U to facilities that were never built for liquid cooling The post Renda and Nexalus launch liquid-cooled AI server appeared first on AEC Magazine.",
-    "fetchedAt": "2026-11-28T18:34:17.629Z",
+    "fetchedAt": "2026-12-02T08:20:18.088Z",
     "category": "BIM_ECOSYSTEM",
     "categoryHits": [
       "aec"

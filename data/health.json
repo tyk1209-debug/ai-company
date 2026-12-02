@@ -1,10 +1,10 @@
 {
   "ok": false,
-  "checkedAt": "2026-11-28T18:34:56.738Z",
-  "totalPosts": 235,
-  "newPosts": 0,
+  "checkedAt": "2026-12-02T08:21:29.499Z",
+  "totalPosts": 236,
+  "newPosts": 1,
   "topPost": "生成AIがCAD描画を自動化へ、Nomicが図面作成機能をRevit/AutoCADに統合",
   "warnings": [
-    "記事を返さなかったフィード 2/14件: Autodesk AEC Blog, buildingSMART International"
+    "記事を返さなかったフィード 1/14件: Autodesk AEC Blog"
   ]
 }

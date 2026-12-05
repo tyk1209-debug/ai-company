@@ -21,6 +21,12 @@ module.exports = [
     url: "https://graphisoft.com/feed",
   },
   // 削除: Graphisoft Insights Japan（community.graphisoft.com が Cloudflare 判定で常時403）
+  // ↑の代替。日本法人の公式プレスリリース（製品発表・国内イベント）を一次情報で拾う。
+  // 2026-07 以降 Archicad の日本語ニュースが0件になっていたため 2026-12 に追加。
+  {
+    name: "グラフィソフトジャパン（PR TIMES）",
+    url: "https://prtimes.jp/companyrdf.php?company_id=47988",
+  },
   // 削除: BIM Design Japan（https://bim-design.com/feed/ が 404、RSS配信自体を停止）
 
   // ── openBIM / buildingSMART 系 ────────────────────────────
@@ -62,6 +68,12 @@ module.exports = [
     name: "AppTec ニュース",
     url: "https://www.apptec.co.jp/news/feed/",
     category: "CONSTRUCTION_TECH",
+  },
+  {
+    // 建設テック専門の日本語メディア。Archicad等のBIM導入事例・国内イベント記事が多い。
+    // Google ニュース検索RSSはリンクがGoogleの転送URLで元記事に戻せないため、配信元を直接購読する。
+    name: "ITmedia BUILT",
+    url: "https://rss.itmedia.co.jp/rss/2.0/sj_built.xml",
   },
   {
     name: "建設ITワールド",

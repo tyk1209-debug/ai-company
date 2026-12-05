@@ -82,12 +82,14 @@ const SOURCE_TRUST = {
   "Autodesk News": 4,
   "Graphisoft Blog": 4,
   "Graphisoft Japan": 4,
+  "グラフィソフトジャパン（PR TIMES）": 4,
   "buildingSMART International": 4,
   "Nemetschek Newsroom": 4,
 
   // AEC専門メディア
   "AEC Magazine": 3,
   "Construction Dive": 3,
+  "ITmedia BUILT": 3,
 };
 
 function getSourceTrust(source) {

@@ -1,10 +1,11 @@
 {
   "ok": false,
-  "checkedAt": "2026-12-04T19:32:26.956Z",
-  "totalPosts": 240,
-  "newPosts": 4,
-  "topPost": "VR設計ツール「Arkio 3.0」がブラウザ進出、AI搭載で初期モデリングを自動化",
+  "checkedAt": "2026-12-08T00:10:27.684Z",
+  "totalPosts": 244,
+  "newPosts": 5,
+  "topPost": "オープンソースがRevitに挑戦――小規模チームが実現した低価格BIMプラットフォーム",
   "warnings": [
-    "記事を返さなかったフィード 1/14件: Autodesk AEC Blog"
+    "公開済み記事が消えている: 1件（High & Medium Voltage Power tr）",
+    "記事を返さなかったフィード 1/16件: Autodesk AEC Blog"
   ]
 }

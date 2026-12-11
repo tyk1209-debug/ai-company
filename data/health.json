@@ -1,11 +1,10 @@
 {
   "ok": false,
-  "checkedAt": "2026-12-08T00:10:27.684Z",
-  "totalPosts": 244,
+  "checkedAt": "2026-12-11T04:01:50.089Z",
+  "totalPosts": 249,
   "newPosts": 5,
-  "topPost": "オープンソースがRevitに挑戦――小規模チームが実現した低価格BIMプラットフォーム",
+  "topPost": "梓設計がAutodesk MOU2.0締結、BIM全社展開とAI活用で設計変革へ",
   "warnings": [
-    "公開済み記事が消えている: 1件（High & Medium Voltage Power tr）",
     "記事を返さなかったフィード 1/16件: Autodesk AEC Blog"
   ]
 }

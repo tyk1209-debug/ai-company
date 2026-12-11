@@ -1,14 +1,15 @@
 [
   {
-    "title": "2027年度にBIM率100％で「二人羽織BIM」を脱却 その先に久米設計が目指すRevit×AI活用",
-    "link": "https://built.itmedia.co.jp/bt/articles/2611/30/news049.html",
+    "title": "オートデスクと梓設計がMOU2.0締結、BIM全社展開とAI活用へ戦略的提携を強化",
+    "link": "https://built.itmedia.co.jp/bt/articles/2612/10/news095.html",
     "source": "ITmedia BUILT",
-    "pubDate": "2026-11-30T01:23:00.000Z",
-    "summary": "久米設計は、建築確認申請でのBIM活用の本格化を見据え、「設計者全員をBIMに巻き込む」を掲げ、2027年度に社内BIMユーザー率100％を目指している。DX室の新設やスキルマップ、Autodesk Forma導入で「二人羽織BIM」から脱却し、RevitとAI連携による新たな設計手法の確立もにも取り組んでいる。",
-    "fetchedAt": "2026-12-08T00:07:08.967Z",
+    "pubDate": "2026-12-10T03:00:00.000Z",
+    "summary": "オートデスクと梓設計は、BIMの全社展開と設計データを基盤とした業務変革を推進するべく、新たな戦略的提携の覚書（MOU2.0）を締結した。2023年の提携を発展させ、「Autodesk Revit」と「Autodesk Forma」を活用して設計ワークフローの標準化、共通データ環境の整備、AI活用を強化し、設計品質と生産性の向上を目指す。",
+    "fetchedAt": "2026-12-11T03:58:13.609Z",
     "category": "REVIT",
     "categoryHits": [
-      "revit"
+      "revit",
+      "autodesk revit"
     ],
     "allCategories": [
       "REVIT",
@@ -24,40 +25,16 @@
     ],
     "sourceScore": 3,
     "relevanceScore": 17.55,
-    "score": 17.55,
-    "freshnessScore": 0
+    "score": 19.89,
+    "freshnessScore": 2
   },
   {
-    "title": "Open source takes aim at Revit",
-    "link": "https://aecmag.com/bim/open-source-takes-aim-at-revit",
+    "title": "The next generation of Revit is not Revit",
+    "link": "https://aecmag.com/bim/the-next-generation-of-revit-is-not-revit",
     "source": "AEC Magazine",
-    "pubDate": "2026-12-07T06:00:10.000Z",
-    "summary": "That Open Company has assembled a browser-based modelling, coordination and drafting suite based on open-source libraries The post Open source takes aim at Revit appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-08T00:07:11.564Z",
-    "category": "REVIT",
-    "categoryHits": [
-      "revit"
-    ],
-    "allCategories": [
-      "REVIT",
-      "BIM_ECOSYSTEM"
-    ],
-    "keywordHits": [
-      "revit",
-      "aec"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 12.87,
-    "score": 16.38,
-    "freshnessScore": 3
-  },
-  {
-    "title": "日本HP×オートデスク×トラスが共同ブース展開、建設AI時代のソフトとハードを提案",
-    "link": "https://built.itmedia.co.jp/bt/articles/2611/27/news097.html",
-    "source": "ITmedia BUILT",
-    "pubDate": "2026-11-27T11:00:00.000Z",
-    "summary": "日本HP、オートデスク、大和ハウスグループのトラスは共同で、「第11回 JAPAN BUILD TOKYO」に出展する。ブースでは「AI時代の建設DX」をテーマに、BIMソフトウェア「Revit」のAI機能や点群処理を支えるHP Zワークステーション、建材スキャナー「HP Z Captis」のデモ、建材比較のBIM連携クラウド「truss」などを紹介し、設計から維持管理までの業務効率化を提案する。",
-    "fetchedAt": "2026-12-08T00:07:08.967Z",
+    "pubDate": "2026-12-08T07:18:15.000Z",
+    "summary": "Snaptrude set out to build a cloud-native alternative to Revit, but the arrival of AI sent the company in a different direction The post The next generation of Revit is not Revit appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-11T03:58:17.476Z",
     "category": "REVIT",
     "categoryHits": [
       "revit"
@@ -65,18 +42,68 @@
     "allCategories": [
       "REVIT",
       "BIM_ECOSYSTEM",
+      "AI_DX"
+    ],
+    "keywordHits": [
+      "revit",
+      "aec",
+      "ai"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 14.04,
+    "score": 16.38,
+    "freshnessScore": 2
+  },
+  {
+    "title": "Graphisoft and the next chapter of BIM",
+    "link": "https://aecmag.com/bim/graphisoft-and-the-next-chapter-of-bim",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-08T08:44:56.000Z",
+    "summary": "Graphisoft parent company Nemetschek is bringing its brands together through shared AI, cloud and data technologies The post Graphisoft and the next chapter of BIM appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-11T03:58:17.476Z",
+    "category": "ARCHICAD",
+    "categoryHits": [
+      "graphisoft"
+    ],
+    "allCategories": [
+      "ARCHICAD",
+      "BIM_ECOSYSTEM",
       "AI_DX",
       "BIM_AI"
     ],
     "keywordHits": [
-      "revit",
       "bim",
-      "建設dx",
+      "aec",
+      "graphisoft",
       "ai"
     ],
     "sourceScore": 3,
-    "relevanceScore": 16.38,
-    "score": 16.38,
+    "relevanceScore": 13,
+    "score": 15,
+    "freshnessScore": 2
+  },
+  {
+    "title": "High & Medium Voltage Power transmission & distribution Project Plan out for voting.",
+    "link": "https://www.buildingsmart.org/high-medium-voltage-power-transmission-distribution-project-plan-out-for-voting",
+    "source": "buildingSMART International",
+    "pubDate": "2026-09-22T10:10:39.000Z",
+    "summary": "Vote closing date: 13 Nov 2026Report: Link This project investigates how openBIM can support high and medium voltage power transmission and distribution infrastructure across the asset lifecycle. It will develop… The post High & Medium Voltage Power transmission & distribution Project Plan out for voting. appeared first on buildingSMART International.",
+    "fetchedAt": "2026-12-11T03:58:14.098Z",
+    "category": "IFC",
+    "categoryHits": [
+      "openbim",
+      "buildingsmart"
+    ],
+    "allCategories": [
+      "IFC"
+    ],
+    "keywordHits": [
+      "openbim",
+      "buildingsmart"
+    ],
+    "sourceScore": 4,
+    "relevanceScore": 14,
+    "score": 14,
     "freshnessScore": 0
   },
   {
@@ -85,7 +112,7 @@
     "source": "AEC Magazine",
     "pubDate": "2026-12-03T07:54:51.000Z",
     "summary": "The explosion of MEP automation, managing risk for AI, future BIM tools and workflows and lots more. The post AEC Magazine November / December 2026 appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-08T00:07:11.564Z",
+    "fetchedAt": "2026-12-11T03:58:17.476Z",
     "category": "BIM_AI",
     "categoryHits": [
       "bim",
@@ -105,8 +132,8 @@
     ],
     "sourceScore": 3,
     "relevanceScore": 13,
-    "score": 14,
-    "freshnessScore": 1
+    "score": 13,
+    "freshnessScore": 0
   },
   {
     "title": "グラフィソフト、Archicadを中心とした2026年製品ポートフォリオを発表",
@@ -114,7 +141,7 @@
     "source": "グラフィソフトジャパン（PR TIMES）",
     "pubDate": "2026-10-13T04:04:18.000Z",
     "summary": "[グラフィソフトジャパン株式会社] [画像1: https://prtimes.jp/i/47988/28/resize/d47988-28-156da3c40bdb3ca05f79-0.jpg ] BIMソフトウェア開発のリーディングカンパニーであるグラフィソフトは、本日、Archicadを中心とした2026年製品ポートフォ...",
-    "fetchedAt": "2026-12-08T00:07:08.465Z",
+    "fetchedAt": "2026-12-11T03:58:12.563Z",
     "category": "ARCHICAD",
     "categoryHits": [
       "archicad"
@@ -138,7 +165,7 @@
     "source": "buildingSMART International",
     "pubDate": "2026-11-26T17:10:33.000Z",
     "summary": "Report: Link The vote on the High Interoperability Railway Stations final project plan has closed. The results were:YES 27NO 0This project is therefore approved to proceed into the development phase.Comments… The post HIRS Station Final Project Plan voting results appeared first on buildingSMART International.",
-    "fetchedAt": "2026-12-08T00:07:09.799Z",
+    "fetchedAt": "2026-12-11T03:58:14.098Z",
     "category": "IFC",
     "categoryHits": [
       "buildingsmart"
@@ -156,59 +183,98 @@
     "freshnessScore": 0
   },
   {
-    "title": "大規模点群／BIM編集からローカルAI活用まで、マウスコンピューターが建設DX展で最新PC披露",
-    "link": "https://built.itmedia.co.jp/bt/articles/2611/27/news096.html",
-    "source": "ITmedia BUILT",
-    "pubDate": "2026-11-27T08:00:00.000Z",
-    "summary": "建設業界でBIM／CIMや3DCAD、3D点群処理、AIなどの導入が進み、扱うデータの大容量化や処理の高度化が進む中、マウスコンピューターはソフトウェアの性能を十分に引き出すPC環境を提供している。",
-    "fetchedAt": "2026-12-08T00:07:08.967Z",
-    "category": "BIM_AI",
+    "title": "MEP a-go-go: building services automation",
+    "link": "https://aecmag.com/mep/mep-a-go-go-building-services-automation",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-08T07:17:40.000Z",
+    "summary": "Venture capital, autonomous agents and physics engines: we explore the explosion of building services automation The post MEP a-go-go: building services automation appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-11T03:58:17.476Z",
+    "category": "BIM_ECOSYSTEM",
     "categoryHits": [
-      "bim",
-      "ai"
+      "aec"
     ],
     "allCategories": [
       "BIM_ECOSYSTEM",
-      "AI_DX",
-      "BIM_AI"
+      "AI_DX"
     ],
     "keywordHits": [
-      "bim",
-      "建設dx",
-      "cim",
-      "ai"
+      "aec",
+      "automation",
+      "agent"
     ],
     "sourceScore": 3,
-    "relevanceScore": 11,
-    "score": 11,
-    "freshnessScore": 0
+    "relevanceScore": 8.1,
+    "score": 9.9,
+    "freshnessScore": 2
   },
   {
-    "title": "BIMに蓄積した所長の気付きをAIでノウハウ化、現場横断で活用 西松建設とEdgeLabが実証",
-    "link": "https://built.itmedia.co.jp/bt/articles/2611/27/news081.html",
-    "source": "ITmedia BUILT",
-    "pubDate": "2026-11-27T07:00:00.000Z",
-    "summary": "西松建設とEdgeLabは、BIMに蓄積した熟練技術者の気付きをAIでノウハウ化し、現場横断で活用する実証を開始した。西松建設が利用する「Autodesk Forma」とEdgeLabの施工管理ノウハウ伝承AIエージェント「たっくんAI」を接続し、若手技術者が他の現場で蓄積されたベテランの知見や判断の理由を参照できる仕組みを構築する。",
-    "fetchedAt": "2026-12-08T00:07:08.967Z",
-    "category": "BIM_AI",
+    "title": "Cityweft: from city models to geospatial infrastructure",
+    "link": "https://aecmag.com/geospatial/cityweft-from-city-models-to-geospatial-infrastructure",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-08T07:18:12.000Z",
+    "summary": "Cityweft is turning surveys, contextual models, and GIS layers into ready-to-use assets for CAD/BIM The post Cityweft: from city models to geospatial infrastructure appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-11T03:58:17.476Z",
+    "category": "BIM_ECOSYSTEM",
     "categoryHits": [
       "bim",
-      "ai"
+      "aec"
     ],
     "allCategories": [
-      "BIM_ECOSYSTEM",
-      "AI_DX",
-      "BIM_AI"
+      "BIM_ECOSYSTEM"
     ],
     "keywordHits": [
       "bim",
-      "autodesk",
-      "ai"
+      "aec"
     ],
     "sourceScore": 3,
-    "relevanceScore": 10,
-    "score": 10,
-    "freshnessScore": 0
+    "relevanceScore": 8.1,
+    "score": 9.9,
+    "freshnessScore": 2
+  },
+  {
+    "title": "Dalux Summit 2026: Building on independence",
+    "link": "https://aecmag.com/construction/dalux-summit-2026-building-on-independence",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-08T07:26:37.000Z",
+    "summary": "Dalux is positioning itself as a pragmatic European alternative to US construction clouds The post Dalux Summit 2026: Building on independence appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-11T03:58:17.476Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec",
+      "construction cloud"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec",
+      "construction cloud"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 8.1,
+    "score": 9.9,
+    "freshnessScore": 2
+  },
+  {
+    "title": "[国交省BIM] 第26回建築BIM環境整備部会を12月15日に開催します。",
+    "link": "https://www.mlit.go.jp/jutakukentiku/build/jutakukentiku_house_tk_000241.html",
+    "pubDate": "2026-12-11T00:00:00.000Z",
+    "summary": "第26回建築BIM環境整備部会を12月15日に開催します。",
+    "source": "国土交通省 建築BIM推進会議",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "bim"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "bim"
+    ],
+    "sourceScore": 5,
+    "relevanceScore": 7.2,
+    "score": 9.9,
+    "freshnessScore": 3
   },
   {
     "title": "Immersed Tunnel Final Project Plan voting results",
@@ -216,7 +282,7 @@
     "source": "buildingSMART International",
     "pubDate": "2026-11-26T17:10:41.000Z",
     "summary": "Report: LinkOutcome report: Link The Immersed Tunnel final project plan voting has closed. The results were:YES 18NO 2Pass rate 90% The project is therefore approved to progress into the Development… The post Immersed Tunnel Final Project Plan voting results appeared first on buildingSMART International.",
-    "fetchedAt": "2026-12-08T00:07:09.799Z",
+    "fetchedAt": "2026-12-11T03:58:14.098Z",
     "category": "IFC",
     "categoryHits": [
       "buildingsmart"
@@ -233,30 +299,148 @@
     "freshnessScore": 0
   },
   {
-    "title": "熊谷組、BIM／CIMとAI活用を支える標準端末に「Dell Pro Max 16」を採用",
-    "link": "https://built.itmedia.co.jp/bt/articles/2611/30/news076.html",
-    "source": "ITmedia BUILT",
-    "pubDate": "2026-11-30T09:00:00.000Z",
-    "summary": "熊谷組は、BIM／CIMとAIの活用を支える社内標準端末として、デル・テクノロジーズのモバイルワークステーション「Dell Pro Max 16」を導入した。",
-    "fetchedAt": "2026-12-08T00:07:08.967Z",
-    "category": "BIM_AI",
+    "title": "Alice Agent moves from analysing schedules to editing them",
+    "link": "https://aecmag.com/project-management/alice-agent-moves-from-analysing-schedules-to-editing-them",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-09T08:12:23.000Z",
+    "summary": "Upgraded AI assistant drafts bulk schedule changes from plain-language prompts, but nothing is applied until the planner approves The post Alice Agent moves from analysing schedules to editing them appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-11T03:58:17.476Z",
+    "category": "BIM_ECOSYSTEM",
     "categoryHits": [
-      "bim",
-      "ai"
+      "aec"
     ],
     "allCategories": [
       "BIM_ECOSYSTEM",
-      "AI_DX",
-      "BIM_AI"
+      "AI_DX"
     ],
     "keywordHits": [
-      "bim",
-      "cim",
+      "aec",
+      "ai",
+      "agent"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 7.2,
+    "score": 9,
+    "freshnessScore": 2
+  },
+  {
+    "title": "HP expands AI workstation range and builds out MCP CAD skills",
+    "link": "https://aecmag.com/workstations/hp-expands-ai-workstation-range-and-builds-out-mcp-cad-skills",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-09T18:45:36.000Z",
+    "summary": "HP Z2 Mini G3a and HP ZBook Ultra G3a 16-inch offer up to 160 GB to the GPU to run CAD, LLMs, and MCP server on single device The post HP expands AI workstation range and builds out MCP CAD skills appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-11T03:58:17.476Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM",
+      "AI_DX"
+    ],
+    "keywordHits": [
+      "aec",
       "ai"
     ],
     "sourceScore": 3,
-    "relevanceScore": 9,
-    "score": 9,
-    "freshnessScore": 0
+    "relevanceScore": 6.3,
+    "score": 8.1,
+    "freshnessScore": 2
+  },
+  {
+    "title": "Chaos acquires Finch to expand into AI-driven architectural design",
+    "link": "https://aecmag.com/cad/chaos-acquires-finch-to-expand-into-ai-driven-architectural-design",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-09T15:04:13.000Z",
+    "summary": "Chaos plans to integrate generative building design into Enscape in 2027 The post Chaos acquires Finch to expand into AI-driven architectural design appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-11T03:58:17.476Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM",
+      "AI_DX"
+    ],
+    "keywordHits": [
+      "aec",
+      "ai"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6.3,
+    "score": 8.1,
+    "freshnessScore": 2
+  },
+  {
+    "title": "AEC’s AI advantage is hiding in its project archives",
+    "link": "https://aecmag.com/data-management/aecs-ai-advantage-is-hiding-in-its-project-archives",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-09T08:38:39.000Z",
+    "summary": "How AEC firms can unlock AI’s potential by transforming dormant project archives into valuable business intelligence The post AEC’s AI advantage is hiding in its project archives appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-11T03:58:17.476Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM",
+      "AI_DX"
+    ],
+    "keywordHits": [
+      "aec",
+      "ai"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6.3,
+    "score": 8.1,
+    "freshnessScore": 2
+  },
+  {
+    "title": "Buildots takes construction intelligence enterprise-wide",
+    "link": "https://aecmag.com/construction/buildots-takes-construction-intelligence-enterprise-wide",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-08T08:42:00.000Z",
+    "summary": "New platform provides an AI-ready data backbone for portfolio-wide performance benchmarking, schedule validation and construction intelligence The post Buildots takes construction intelligence enterprise-wide appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-11T03:58:17.476Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM",
+      "AI_DX"
+    ],
+    "keywordHits": [
+      "aec",
+      "ai"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6.3,
+    "score": 8.1,
+    "freshnessScore": 2
+  },
+  {
+    "title": "AI is becoming business as usual. Is risk management keeping up?",
+    "link": "https://aecmag.com/ai/ai-is-becoming-business-as-usual-is-our-risk-management-keeping-up",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-08T07:31:56.000Z",
+    "summary": "The AEC industry is rapidly embracing AI, but are contracts, governance, professional judgement & risk management keeping up? The post AI is becoming business as usual. Is risk management keeping up? appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-11T03:58:17.476Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM",
+      "AI_DX"
+    ],
+    "keywordHits": [
+      "aec",
+      "ai"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6.3,
+    "score": 8.1,
+    "freshnessScore": 2
   }
 ]

@@ -4,7 +4,8 @@
   "description": "BIM / AEC / 建設DX / AI 特化ニュース収集AI",
   "main": "news.js",
   "scripts": {
-    "start": "node news.js"
+    "start": "node news.js",
+    "test": "node --test tests/*.test.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.82.0",

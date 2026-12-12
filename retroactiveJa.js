@@ -16,6 +16,7 @@ const { execSync } = require("child_process");
 const { summarizeArticle } = require("./summarize.js");
 
 const POSTS_PATH = path.join(__dirname, "data", "posts.json");
+const MAX_RETRO_ATTEMPTS = 3;
 
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
@@ -33,6 +34,9 @@ async function main() {
   // 週次まとめ（slugが"weekly-"で始まる）はスキップ
   const targets = posts.filter((p) => {
     if (p.slug && p.slug.startsWith("weekly-")) return false;
+    // 何度やっても品質基準を満たせない記事（relevance=false判定など）は
+    // 毎回のautopilotで再生成APIを2回ずつ叩き続けるので、上限で打ち切る。
+    if ((p.retroAttempts || 0) >= MAX_RETRO_ATTEMPTS) return false;
     const missingTitle = !p.titleJa || p.titleJa.trim() === "";
     const body = p.bodyJa || "";
     const thinBody = body.length < 1200;
@@ -81,7 +85,16 @@ async function main() {
           successCount++;
         }
       } else {
-        console.warn(`[retroactiveJa]   titleJa 生成失敗 — スキップ`);
+        const idx = posts.findIndex(
+          (p) => (p.link && p.link === article.link) || (p.slug && p.slug === article.slug)
+        );
+        if (idx !== -1) {
+          const attempts = (posts[idx].retroAttempts || 0) + 1;
+          posts[idx] = { ...posts[idx], retroAttempts: attempts };
+          console.warn(`[retroactiveJa]   titleJa 生成失敗 — スキップ（${attempts}/${MAX_RETRO_ATTEMPTS}回目）`);
+        } else {
+          console.warn(`[retroactiveJa]   titleJa 生成失敗 — スキップ`);
+        }
         failCount++;
       }
 

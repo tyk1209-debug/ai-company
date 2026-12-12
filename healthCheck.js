@@ -21,6 +21,8 @@ const POSTS_PATH = path.join(DATA_DIR, "posts.json");
 const STALE_TOP_RUNS = 2;
 // 新規0件が続いたら警告する連続実行回数
 const NO_NEW_POSTS_RUNS = 2;
+// autopilot.yml が付けるコミット件名。自動実行の履歴だけを拾うのに使う。
+const AUTO_RUN_SUBJECT = "chore: update website";
 
 function readJson(filePath) {
   try {
@@ -45,6 +47,34 @@ function readPostsAtRev(rev) {
     return Array.isArray(parsed) ? parsed : null;
   } catch {
     return null;
+  }
+}
+
+/**
+ * data/posts.json を変更した直近コミットを新しい順に返す。
+ *
+ * 以前は HEAD / HEAD~1 / HEAD~2 を見ていたが、CI の checkout は浅い clone
+ * （fetch-depth: 1）なので HEAD~1 以降が読めず、「連続◯回」系の検知が
+ * 一度も発火しない状態だった。また HEAD~1 はコード変更コミットのことも多く、
+ * 「前回の実行結果」になっていなかった。posts.json の変更履歴で遡る。
+ *
+ * 「連続◯回」の判定には自動実行のコミットだけを使う。手修正（社名修正など）や
+ * retroactive のコミットを1回と数えると、新規0件・トップ固定を誤検知する。
+ *
+ * @param {number} count
+ * @param {{ autoRunsOnly?: boolean }} [options]
+ * @returns {string[]} コミットハッシュ（取得できなければ ["HEAD"]）
+ */
+function recentPostsRevisions(count, { autoRunsOnly = false } = {}) {
+  const grep = autoRunsOnly ? ` --grep="^${AUTO_RUN_SUBJECT}"` : "";
+  try {
+    const out = execSync(`git log -n ${count} --format=%H${grep} -- data/posts.json`, {
+      stdio: ["ignore", "pipe", "ignore"],
+    }).toString("utf8").trim();
+    const revs = out.split(/\s+/).filter(Boolean);
+    return revs.length > 0 ? revs : ["HEAD"];
+  } catch {
+    return ["HEAD"];
   }
 }
 
@@ -219,14 +249,19 @@ function main() {
     return;
   }
 
-  // 直近3回分の履歴と比較する
-  const history = ["HEAD", "HEAD~1", "HEAD~2"]
+  // 消失・件数減は「直前の状態」（手修正を含む最新コミット）と比べる。
+  // 連続判定は自動実行コミット直近3回分の履歴と比べる。
+  const previous = readPostsAtRev(recentPostsRevisions(1)[0]);
+  const history = recentPostsRevisions(3, { autoRunsOnly: true })
     .map(readPostsAtRev)
     .filter(Array.isArray);
+  if (history.length < 3) {
+    console.warn(`[health] 自動実行の履歴が${history.length}世代しか読めない（連続判定が弱まる）`);
+  }
 
   const warnings = [];
-  checkPostCount(current, history[0], warnings);
-  checkRemovedPosts(current, history[0], warnings);
+  checkPostCount(current, previous, warnings);
+  checkRemovedPosts(current, previous, warnings);
   const added = checkNewPosts(current, history, warnings);
   const top = checkTopPostRotation(current, history, warnings);
   checkDuplicates(current, warnings);

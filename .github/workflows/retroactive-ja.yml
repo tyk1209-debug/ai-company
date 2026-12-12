@@ -13,6 +13,11 @@ jobs:
     timeout-minutes: 60
     permissions:
       contents: write
+    # autopilot.yml と同じグループ。同時に走ると posts.json を互いに上書きし、
+    # 後から push した側が non-fast-forward で失敗する。
+    concurrency:
+      group: site-deploy
+      cancel-in-progress: false
 
     steps:
       - name: Checkout repository
@@ -21,7 +26,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
           cache: npm
 
       - name: Install dependencies
@@ -32,13 +37,11 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
 
-      - name: Regenerate website
-        run: node generateSite.js
-
       - name: Commit and push updated posts.json and site
         run: |
           git config user.email "action@github.com"
           git config user.name "GitHub Actions"
           git add data/posts.json index.html posts/ categories/ guides/ page/ sitemap.xml robots.txt about.html privacy.html events.html || true
           git diff --staged --quiet || git commit -m "feat: retroactively enrich bodyJa to 1200+ chars with Japan impact section"
+          git pull --rebase origin main
           git push

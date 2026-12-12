@@ -80,6 +80,15 @@ const NON_ARTICLE_TITLE_PATTERNS = [
   /^(プライバシーポリシー|利用規約|会社概要|サイトマップ)/,
 ];
 
+/**
+ * 日本語タイトルと本文が生成済みか。公開してよい最低条件。
+ * @param {{ titleJa?: string, bodyJa?: string }} article
+ * @returns {boolean}
+ */
+function isTranslated(article) {
+  return Boolean((article.titleJa || "").trim() && (article.bodyJa || "").trim());
+}
+
 function isNonArticle(article) {
   const title = (article.title || "").trim();
   if (!title) return true;
@@ -359,7 +368,11 @@ async function main() {
     irrelevant.forEach((a) => console.log(`  - ${(a.title || "").slice(0, 60)}`));
   }
 
-  const relevant = summarized.filter((a) => a.relevant !== false);
+  // 翻訳枠（SUMMARIZE_LIMIT）の外にある記事は relevant:true・本文空のまま返ってくる。
+  // ここで弾かないと、枠内の記事が relevance/品質判定で落ちた回に
+  // 未翻訳の英語記事が公開枠を埋めてしまう（APIキー未設定時は全件が未翻訳で出る）。
+  // 未翻訳記事は公開済みリンクに入らないので、次回以降の候補にそのまま残る。
+  const relevant = summarized.filter((a) => a.relevant !== false && isTranslated(a));
   const { passed, blocked } = await checkArticles(relevant);
 
   if (blocked.length > 0) {
@@ -407,6 +420,8 @@ async function main() {
   console.log(`\nData directory: ${DATA_DIR}`);
   console.log("=".repeat(60));
 }
+
+module.exports = { isTranslated, isNonArticle, isBrokenRecord };
 
 // require された時点でパイプラインが走ると data/*.json を意図せず上書きするため、
 // 直接実行されたときだけ起動する。

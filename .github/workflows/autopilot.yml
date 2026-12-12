@@ -19,6 +19,10 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          # healthCheck.js が過去の posts.json と比較する。浅い clone だと
+          # 履歴が読めず「連続◯回」系の検知が働かない。
+          fetch-depth: 30
 
       - name: Setup Node.js
         uses: actions/setup-node@v4

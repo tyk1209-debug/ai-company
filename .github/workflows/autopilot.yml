@@ -61,7 +61,9 @@ jobs:
         run: |
           git config user.email "action@github.com"
           git config user.name "GitHub Actions"
-          git add index.html posts/ page/ guides/ privacy.html about.html events.html sitemap.xml robots.txt categories/
+          # generateSite.js の生成物はすべて列挙する。compare/timeline/glossary が漏れていて、
+          # 本番のベンダー別タイムラインが手動コミット時にしか更新されていなかった（2026-09〜12）。
+          git add index.html posts/ page/ guides/ categories/ og/ privacy.html about.html events.html compare.html timeline.html glossary.html sitemap.xml robots.txt
           git add -f data/ || true
           git diff --staged --quiet || git commit -m "chore: update website [skip ci]"
           git fetch origin main

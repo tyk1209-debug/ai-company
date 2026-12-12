@@ -93,8 +93,10 @@ curl -X POST https://oauth2.googleapis.com/token \
 
 | 時刻 | 処理 |
 |------|------|
-| 毎日 07:00 JST | ニュース収集 → X自動投稿 |
-| 毎日 12:00 JST | ニュース収集 → X自動投稿 |
-| 毎日 20:00 JST | ニュース収集 → X自動投稿 → **YouTube動画生成・アップロード** |
+| 3日おき 20:00 JST（`autopilot.yml`） | ニュース収集 → 日本語記事生成（最大5件）→ 薄い記事の補強 → サイト生成 → ヘルスチェック → Telegram通知 |
+| 毎週月曜 12:00 JST（`retroactive-ja.yml`） | 薄い記事の補強のみ（対象0件なら即終了） |
+| 手動（`workflow_dispatch`） | YouTube動画生成・アップロード |
+
+> X 自動投稿は停止中（`news.js` の `ENABLE_X_AUTO_POST=false`）。ステップ1の X 系 Secrets は現在不要。
 
 GitHub Actions 無料枠: 月2,000分（十分余裕あり）

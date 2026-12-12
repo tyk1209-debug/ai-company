@@ -9,6 +9,13 @@
       "description": "静的サイトプレビュー"
     },
     {
+      "name": "og-render",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["tools/ogRenderServer.js"],
+      "port": 4545,
+      "description": "OGP画像のSVG→PNG変換（og-src/render.html）"
+    },
+    {
       "name": "ニュース収集（ドライラン）",
       "runtimeExecutable": "node",
       "runtimeArgs": ["news.js"],

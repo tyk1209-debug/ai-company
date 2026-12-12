@@ -279,6 +279,9 @@ titleJa / bodyJa / xPost を自然な日本語で作り直し、特に bodyJa �
     bodyJa:          result.bodyJa,
     xPostBody:       xPostFinal,
     japaneseSummary: xPostFinal, // 後方互換
+    // ファクトチェック（hallucination-checker.js）が本文の裏付けに使う元記事テキスト。
+    // 第三者の著作物なので news.js で保存前に必ず取り除く（data/ は公開リポジトリにコミットされる）。
+    sourceText:      body,
   };
 }
 

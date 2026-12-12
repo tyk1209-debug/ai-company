@@ -18,7 +18,7 @@ const { scrapeJapaneseSources } = require("./scraper.js");
 const { normalizeArticles } = require("./normalizeNews.js");
 const { dedupeNews } = require("./dedupeNews.js");
 const { scoreNews, refineCategories } = require("./scoreNews.js");
-const { adjustScoreWeights } = require("./autopilot.js");
+const { buildSummarizeQueue } = require("./selection.js");
 const { generatePosts } = require("./generatePost.js");
 const { applyAffiliateLinks } = require("./affiliateLinks.js");
 const { postArticles } = require("./postToX.js");
@@ -78,6 +78,8 @@ const NON_ARTICLE_TITLE_PATTERNS = [
   /(メールフォーム|登録フォーム|申込フォーム)$/,
   /メルマガ/,
   /^(プライバシーポリシー|利用規約|会社概要|サイトマップ)/,
+  // 雑誌の号告知（例: "AEC Magazine November / December 2026"）。記事ではない。
+  /^AEC Magazine\s+[A-Za-z]+(\s*\/\s*[A-Za-z]+)?\s+\d{4}$/i,
 ];
 
 /**
@@ -87,6 +89,17 @@ const NON_ARTICLE_TITLE_PATTERNS = [
  */
 function isTranslated(article) {
   return Boolean((article.titleJa || "").trim() && (article.bodyJa || "").trim());
+}
+
+/**
+ * 元記事テキストを取り除いたコピーを返す。sourceText はファクトチェック専用で、
+ * 第三者の著作物を公開リポジトリ（data/）に残さないため保存前に必ず落とす。
+ * @param {object} article
+ * @returns {object}
+ */
+function withoutSourceText(article) {
+  const { sourceText, ...rest } = article;
+  return rest;
 }
 
 function isNonArticle(article) {
@@ -329,8 +342,9 @@ async function main() {
   const deduped = dedupeNews(raw);
   saveJson("deduped_news.json", deduped);
 
-  const weights = adjustScoreWeights();
-  const scored = scoreNews(deduped, weights);
+  // カテゴリ重みは使わない（全カテゴリ1.0）。autopilot.js の重みは停止済みのX投稿記録
+  // 9件から算出されたまま凍結しており、BIM_ECOSYSTEM を0.9倍して閾値で落としていた。
+  const scored = scoreNews(deduped);
   saveJson("scored_news.json", scored);
 
   // 公開済みの記事は候補から外す。
@@ -350,17 +364,15 @@ async function main() {
   });
   saveJson("selected_posts.json", selected);
 
-  // 翻訳枠（limit）に新着記事が確実に入るよう、pubDate 降順で並び替えてから渡す。
+  // 翻訳枠には「価値×鮮度」の高い順に、配信元ごとの上限を守って入れる（selection.js）。
+  // 以前の pubDate 降順では最も新しい記事が選ばれ、価値の高い記事や
+  // 日本の一次情報が後回しになっていた。
   // selected_posts.json は score 順のまま保存して下流デバッグの可読性を保つ。
-  const summarizeQueue = [...selected].sort((a, b) => {
-    const ta = a.pubDate ? new Date(a.pubDate).getTime() : 0;
-    const tb = b.pubDate ? new Date(b.pubDate).getTime() : 0;
-    return tb - ta;
-  });
+  const summarizeQueue = buildSummarizeQueue(selected);
   const summarizedRaw = await summarizeArticles(summarizeQueue, { limit: SUMMARIZE_LIMIT });
   // 日本語本文を含めてカテゴリを再判定（英語要約では拾えないRevit等を救済）
   const summarized = refineCategories(summarizedRaw);
-  saveJson("summarized_news.json", summarized);
+  saveJson("summarized_news.json", summarized.map(withoutSourceText));
 
   const irrelevant = summarized.filter((a) => a.relevant === false);
   if (irrelevant.length > 0) {
@@ -379,9 +391,18 @@ async function main() {
     console.log(`\n[hallucination-check] blocked ${blocked.length} article(s)`);
     blocked.forEach((a) => console.log(`  - ${(a.title || "").slice(0, 60)}`));
   }
+  // 公開見送りの記録。healthCheck.js が読んで Telegram 通知に載せる（毎回上書き）。
+  saveJson("factcheck_blocked.json", blocked.map((a) => ({
+    title: a.title,
+    titleJa: a.titleJa,
+    link: a.link,
+    score: a.hallucinationRisk?.score,
+    reason: a.hallucinationRisk?.reason,
+    flags: (a.hallucinationRisk?.flags || []).slice(0, 5),
+  })));
 
   // 1回の実行で公開するのは MAX_NEW_POSTS_PER_RUN 件まで。
-  // summarizeQueue は pubDate 降順なので、残るのは常に最も新しい記事。
+  // summarizeQueue は「価値×鮮度」順なので、残るのは常に優先度の高い記事。
   const publishing = passed.slice(0, MAX_NEW_POSTS_PER_RUN);
   if (passed.length > publishing.length) {
     console.log(
@@ -393,7 +414,9 @@ async function main() {
   // 選抜段階で公開済みリンクを弾いているので、ここを通るのは一度きり。
   // 以降この日付は変わらず、記事が毎回トップに戻ることもない。
   const publishedAt = new Date().toISOString();
-  const dated = publishing.map((a) => (a.pubDate ? a : { ...a, pubDate: publishedAt }));
+  const dated = publishing
+    .map(withoutSourceText)
+    .map((a) => (a.pubDate ? a : { ...a, pubDate: publishedAt }));
 
   const freshPosts = applyAffiliateLinks(generatePosts(dated));
 
@@ -421,7 +444,7 @@ async function main() {
   console.log("=".repeat(60));
 }
 
-module.exports = { isTranslated, isNonArticle, isBrokenRecord };
+module.exports = { isTranslated, isNonArticle, isBrokenRecord, withoutSourceText };
 
 // require された時点でパイプラインが走ると data/*.json を意図せず上書きするため、
 // 直接実行されたときだけ起動する。

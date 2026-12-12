@@ -155,6 +155,15 @@
 
 feeds → normalize → dedupe → score → summarize → post → generate → deploy
 
+### 記事の選定と検証（2026-12-12 決定）
+
+- 翻訳枠は「価値（relevanceScore）×鮮度」順で埋め、1回の実行で同じ配信元は2件まで（`selection.js`）。
+  新しさだけで選ばない。AEC Magazine 偏重（掲載の約6割）を是正するため
+- カテゴリ重み（`autopilot.js` の自己学習）は使わない。停止したX投稿の記録から算出されて凍結していた
+- ファクトチェックは公開本文（bodyJa）を元記事テキストと照合する。HIGH と検証不能は公開しない（fail-closed）。
+  見送った記事は次回以降の候補に残り、`data/factcheck_blocked.json` と Telegram 通知で確認できる
+- 元記事テキスト（sourceText）はメモリ上だけで使い、`data/` に保存しない（公開リポジトリのため）
+
 ### サイト生成（site/）
 
 `generateSite.js` は入口だけ。実体は 2026-12-12 に `site/` へ分割した（出力はバイト一致で検証済み）。

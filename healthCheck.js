@@ -237,6 +237,20 @@ function checkFutureDates(current, warnings) {
   }
 }
 
+/**
+ * ファクトチェックで公開を見送った記事があれば知らせる。
+ * 見送り自体は正常動作だが、毎回多いなら判定が厳しすぎるか生成側が崩れている。
+ * @param {Array|null} blocked - data/factcheck_blocked.json の中身
+ */
+function checkFactCheckBlocks(blocked, warnings) {
+  if (!Array.isArray(blocked) || blocked.length === 0) return;
+  const sample = blocked
+    .slice(0, 2)
+    .map((b) => `${(b.titleJa || b.title || "").slice(0, 25)}[${b.score}]`)
+    .join(" / ");
+  warnings.push(`ファクトチェックで公開見送り ${blocked.length}件: ${sample}`);
+}
+
 function main() {
   const current = readJson(POSTS_PATH);
   if (!Array.isArray(current)) {
@@ -267,6 +281,7 @@ function main() {
   checkDuplicates(current, warnings);
   checkFutureDates(current, warnings);
   checkFeedHealth(readJson(path.join(DATA_DIR, "raw_news.json")), require("./feeds.js"), warnings);
+  checkFactCheckBlocks(readJson(path.join(DATA_DIR, "factcheck_blocked.json")), warnings);
 
   const report = {
     ok: warnings.length === 0,
@@ -295,4 +310,4 @@ if (require.main === module) {
   main();
 }
 
-module.exports = { checkPostCount, checkRemovedPosts, checkNewPosts, checkFeedHealth, checkTopPostRotation, checkDuplicates, checkFutureDates };
+module.exports = { checkPostCount, checkRemovedPosts, checkNewPosts, checkFeedHealth, checkTopPostRotation, checkDuplicates, checkFutureDates, checkFactCheckBlocks };

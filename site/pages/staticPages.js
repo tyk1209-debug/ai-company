@@ -34,7 +34,7 @@ function buildPrivacyPage() {
         <p>当サイトでは、Googleが提供するアクセス解析ツール「Google Analytics」を利用しています。Google AnalyticsはCookieを使用してトラフィックデータを収集しますが、個人を特定する情報は含みません。詳しくは <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Googleのポリシー</a> をご確認ください。</p>
 
         <h2>3. 広告・アフィリエイトについて</h2>
-        <p>当サイトでは、第三者配信の広告サービス「Google アドセンス」を利用しています。Google などの第三者配信事業者は Cookie を使用して、ユーザーが当サイトや他のウェブサイトに過去にアクセスした際の情報に基づいて広告を配信します。Google が広告 Cookie を使用することにより、ユーザーが当サイトや他のサイトにアクセスした際の情報に基づいて、Google やそのパートナーが適切な広告を表示できます。</p>
+        <p>当サイトでは、第三者配信の広告サービス「Google アドセンス」を利用する場合があります。Google などの第三者配信事業者は Cookie を使用して、ユーザーが当サイトや他のウェブサイトに過去にアクセスした際の情報に基づいて広告を配信します。Google が広告 Cookie を使用することにより、ユーザーが当サイトや他のサイトにアクセスした際の情報に基づいて、Google やそのパートナーが適切な広告を表示できます。</p>
         <p>パーソナライズ広告は <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google の広告設定</a> で無効にできます。また、<a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">www.aboutads.info</a> にアクセスすれば、パーソナライズ広告に使われる第三者配信事業者の Cookie を無効にできます。Google によるデータの利用については <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google のポリシーと規約</a> をご確認ください。</p>
         <p>また、記事内やカテゴリページでアフィリエイトリンクを掲載することがあります。広告または提携リンクを含む場合は、その旨が分かるように表示します。</p>
         <p>Amazonのアソシエイトとして、${SITE_NAME}は適格販売により収入を得ています。</p>

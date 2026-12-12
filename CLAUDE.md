@@ -155,6 +155,19 @@
 
 feeds → normalize → dedupe → score → summarize → post → generate → deploy
 
+### サイト生成（site/）
+
+`generateSite.js` は入口だけ。実体は 2026-12-12 に `site/` へ分割した（出力はバイト一致で検証済み）。
+
+- `site/build.js` — main（posts.json 読み込み、各ページ書き出し、古いページ削除、sitemap）
+- `site/pages/*.js` — ページ単位（home / article / category / guides / glossary / vendor / events / staticPages）
+- `site/layout.js`・`site/seo.js`・`site/visuals.js` — 共通head/header/footer、JSON-LD、サムネ/OG画像
+- `site/styles/*.js` — 共通CSS（`<style>` に連結される順で4分割）
+- `site/content/` — 編集データ（基礎解説ガイド、用語集、ツール比較、参考書籍）
+
+各ファイル800行以内（`npm test` で検査）。生成物を変えるつもりのないリファクタでは、
+変更前後で生成結果を丸ごと diff して一致を確認すること。
+
 ---
 
 ## KPI

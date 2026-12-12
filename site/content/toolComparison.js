@@ -1,0 +1,170 @@
+'use strict';
+
+// ---- BIMツール比較マトリクスページ -----------------------------------------
+// 独自データ資産。AdSense「有用性」評価向上を狙う。
+// 主要BIM/AECツールを多次元で比較した、他では一覧化されていない情報。
+// 価格・仕様は変動するため「公式確認を推奨」の注記を必ず添える。
+
+const BIM_TOOL_COMPARISON = {
+  tools: [
+    { id: 'revit', name: 'Revit', vendor: 'Autodesk', country: '米国' },
+    { id: 'archicad', name: 'Archicad', vendor: 'Graphisoft', country: 'ハンガリー' },
+    { id: 'gloobe', name: 'GLOOBE Architect', vendor: '福井コンピュータ', country: '日本' },
+    { id: 'vectorworks', name: 'Vectorworks Architect', vendor: 'Nemetschek', country: '米国' },
+    { id: 'allplan', name: 'Allplan Architecture', vendor: 'Nemetschek', country: 'ドイツ' },
+    { id: 'tekla', name: 'Tekla Structures', vendor: 'Trimble', country: 'フィンランド' },
+    { id: 'openbuildings', name: 'OpenBuildings Designer', vendor: 'Bentley', country: '米国' },
+    { id: 'bricscad-bim', name: 'BricsCAD BIM', vendor: 'Bricsys', country: 'ベルギー' },
+  ],
+  criteria: [
+    { label: '価格帯（参考）', values: {
+      'revit': '個別: 約49万円/年（AEC Collection）',
+      'archicad': 'Solo/Studio: 月額または年額（販社経由）',
+      'gloobe': '年額50万円台〜（販社見積）',
+      'vectorworks': '個別: 約20万円台〜（永久ライセンスあり）',
+      'allplan': '年額40万円台〜（販社見積）',
+      'tekla': '構造特化のため個別見積',
+      'openbuildings': 'エンタープライズ向け個別見積',
+      'bricscad-bim': '永久ライセンス比較的安価',
+    }, note: '価格は2026年時点の参考値。最新は各販社にお問い合わせください' },
+    { label: 'IFC入出力', values: {
+      'revit': '◯（IFC2x3/4対応）',
+      'archicad': '◎（buildingSMART認証）',
+      'gloobe': '◯（IFC2x3/4対応）',
+      'vectorworks': '◯（IFC2x3/4対応）',
+      'allplan': '◎（buildingSMART認証）',
+      'tekla': '◎（構造IFC強い）',
+      'openbuildings': '◯（IFC2x3/4対応）',
+      'bricscad-bim': '◯',
+    }},
+    { label: '日本拡張機能', values: {
+      'revit': '販社が個別に拡張（建築検査機能等）',
+      'archicad': '◯（Extensions JPN／ST-Bridge Converter等公式）',
+      'gloobe': '◎（日本の建築実務に最適化）',
+      'vectorworks': '△（A&A経由で限定的）',
+      'allplan': '△（ドイツ規格寄り）',
+      'tekla': '△',
+      'openbuildings': '△',
+      'bricscad-bim': '△',
+    }},
+    { label: 'ST-Bridge対応', values: {
+      'revit': '×（サードパーティ製変換要）',
+      'archicad': '◎（公式Converter提供）',
+      'gloobe': '◎（直接対応）',
+      'vectorworks': '×',
+      'allplan': '×',
+      'tekla': '△（変換ツール経由）',
+      'openbuildings': '×',
+      'bricscad-bim': '×',
+    }, note: 'ST-Bridgeは日本の構造設計向け中立フォーマット' },
+    { label: '構造設計連携', values: {
+      'revit': '◯（Robot Structural Analysis連携）',
+      'archicad': '◯（外部構造ソフト連携、ST-Bridge）',
+      'gloobe': '◯（構造専用GLOOBE Construction）',
+      'vectorworks': '△',
+      'allplan': '◎（SCIA Engineer連携）',
+      'tekla': '◎（構造特化）',
+      'openbuildings': '◎（STAAD/RAM連携）',
+      'bricscad-bim': '△',
+    }},
+    { label: 'MEP（設備）対応', values: {
+      'revit': '◎（Revit MEPで設備設計可）',
+      'archicad': '◯（Archicad MEP Modeler）',
+      'gloobe': '◯（GLOOBE構造/設備）',
+      'vectorworks': '△',
+      'allplan': '◯',
+      'tekla': '×',
+      'openbuildings': '◎',
+      'bricscad-bim': '◯',
+    }},
+    { label: '施工管理連携', values: {
+      'revit': '◎（Autodesk Construction Cloud / Forma）',
+      'archicad': '◯（BIMcloud／BIMx現場連携）',
+      'gloobe': '◯（J-BIMシリーズで施工連携）',
+      'vectorworks': '△',
+      'allplan': '◯（Bimplus連携）',
+      'tekla': '◎（Tekla Field 3D）',
+      'openbuildings': '◯（SYNCHRO 4D）',
+      'bricscad-bim': '△',
+    }},
+    { label: 'AI機能（2026年時点）', values: {
+      'revit': '◎（Forma Spatial AI、Project Bernini、Help MCP）',
+      'archicad': '◯（AI Visualizer、Graphisoft AI Assist）',
+      'gloobe': '△（部分的なAI機能）',
+      'vectorworks': '◯（AI Visualizer）',
+      'allplan': '△',
+      'tekla': '△',
+      'openbuildings': '◯',
+      'bricscad-bim': '△',
+    }},
+    { label: 'クラウド共同編集', values: {
+      'revit': '◎（Revit Cloud Worksharing）',
+      'archicad': '◎（BIMcloud / Teamwork）',
+      'gloobe': '◯（J-BIMサーバ）',
+      'vectorworks': '◯（Vectorworks Cloud Services）',
+      'allplan': '◯（Allplan Share）',
+      'tekla': '◎（Tekla Model Sharing）',
+      'openbuildings': '◎（ProjectWise）',
+      'bricscad-bim': '△',
+    }},
+    { label: '国土交通省BIM/CIM対応', values: {
+      'revit': '◯（公共案件で広く採用）',
+      'archicad': '◯（公共案件で採用例多数）',
+      'gloobe': '◎（日本仕様に標準準拠）',
+      'vectorworks': '△',
+      'allplan': '△',
+      'tekla': '◯（橋梁等インフラ系）',
+      'openbuildings': '◯（インフラ強い）',
+      'bricscad-bim': '△',
+    }},
+    { label: '主要ターゲット', values: {
+      'revit': '大手設計事務所・ゼネコン',
+      'archicad': '意匠設計事務所・中小〜大手',
+      'gloobe': '日本の意匠・住宅・公共建築',
+      'vectorworks': '小〜中規模設計・空間デザイン',
+      'allplan': 'ゼネコン・大型公共',
+      'tekla': '構造設計・鉄骨・PC',
+      'openbuildings': '大型インフラ・複合施設',
+      'bricscad-bim': 'DWG互換重視層',
+    }},
+    { label: '日本国内採用規模感', values: {
+      'revit': '★★★★★ 国内BIMシェア首位級',
+      'archicad': '★★★★ 意匠設計領域で強い',
+      'gloobe': '★★★ 日本特化として独自ポジション',
+      'vectorworks': '★★★',
+      'allplan': '★★',
+      'tekla': '★★★★（構造分野）',
+      'openbuildings': '★★（インフラ・大型案件）',
+      'bricscad-bim': '★',
+    }, note: '編集部の市場観測に基づく相対評価（公式統計ではない）' },
+    { label: '学習曲線', values: {
+      'revit': '中〜急（パラメトリック概念の習得が必要）',
+      'archicad': '比較的緩やか（直感的操作）',
+      'gloobe': '緩やか（日本実務に馴染む）',
+      'vectorworks': '緩やか',
+      'allplan': '中',
+      'tekla': '急（構造専門知識前提）',
+      'openbuildings': '急（大規模システム）',
+      'bricscad-bim': '緩やか（DWGユーザーは特に）',
+    }},
+  ],
+};
+
+// ---- ベンダーアップデート履歴ページ -----------------------------------------
+// posts.json から自動抽出した独自の時系列データベース。
+// 業界全体の動きを「ベンダー軸」で再編集することで、他では一覧化されていない価値を提供。
+
+const VENDOR_TRACKERS = [
+  { id: 'autodesk', name: 'Autodesk', keywords: ['autodesk', 'revit', 'forma', 'construction cloud', 'fusion', 'navisworks', 'civil 3d', 'autocad'] },
+  { id: 'graphisoft', name: 'Graphisoft', keywords: ['graphisoft', 'archicad', 'bimcloud', 'bimx'] },
+  { id: 'nemetschek', name: 'Nemetschek Group', keywords: ['nemetschek', 'allplan', 'vectorworks', 'bluebeam', 'maxon', 'redshift'] },
+  { id: 'trimble', name: 'Trimble', keywords: ['trimble', 'tekla', 'sketchup'] },
+  { id: 'bentley', name: 'Bentley', keywords: ['bentley', 'openbuildings', 'projectwise', 'synchro', 'staad'] },
+  { id: 'fukui-computer', name: '福井コンピュータ', keywords: ['福井コンピュータ', 'gloobe', 'glooobe', 'j-bim'] },
+  { id: 'hexagon', name: 'Hexagon', keywords: ['hexagon', 'leica', 'multivista'] },
+  { id: 'buildingsmart', name: 'buildingSMART', keywords: ['buildingsmart', 'building smart', 'openbim'] },
+  { id: 'procore', name: 'Procore', keywords: ['procore'] },
+  { id: 'speckle', name: 'Speckle', keywords: ['speckle'] },
+];
+
+module.exports = { BIM_TOOL_COMPARISON, VENDOR_TRACKERS };

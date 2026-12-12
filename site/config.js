@@ -15,8 +15,9 @@ const CURRENT_YEAR = new Date().getFullYear();
 const ADSENSE_REVIEW_MODE = process.env.ADSENSE_REVIEW_MODE === 'true';
 // AdSense サイト運営者ID。ads.txt の pub- ID と一致させること。
 const ADSENSE_CLIENT_ID = 'ca-pub-3218594531291732';
-// AdSense スクリプトを読み込むか。2026-12-12 時点で審査未通過のため false（2026-04-24 から停止中）。
-// 承認後、または再申請でオーナーが指示したときだけ true にする。
-const ADSENSE_ENABLED = false;
+// AdSense スクリプトを読み込むか。
+// 2026-12-12: 審査中。Google は審査中もコードを置いたままにするよう案内しているため、オーナー了承のうえ true。
+// （未承認のあいだは広告は表示されない。2026-04-24〜12-12 は停止していた）
+const ADSENSE_ENABLED = true;
 
 module.exports = { ROOT_DIR, SITE_NAME, SITE_DESC, SITE_URL, CONTACT_FORM_URL, CURRENT_YEAR, ADSENSE_REVIEW_MODE, ADSENSE_CLIENT_ID, ADSENSE_ENABLED };

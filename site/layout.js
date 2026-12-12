@@ -1,7 +1,7 @@
 'use strict';
 
 const { SITE_CSS } = require('./styles');
-const { SITE_NAME, SITE_DESC, SITE_URL, CURRENT_YEAR } = require('./config');
+const { SITE_NAME, SITE_DESC, SITE_URL, CURRENT_YEAR, ADSENSE_CLIENT_ID } = require('./config');
 const { escape } = require('./utils');
 const { DEFAULT_OG_IMAGE } = require('./visuals');
 
@@ -59,8 +59,8 @@ function htmlHead(title, desc, canonical, base = '.', jsonLd = null, options = {
 ${articleMeta ? articleMeta + '\n' : ''}  <link rel="icon" type="image/svg+xml" href="${SITE_URL}/favicon.svg">
   <link rel="icon" type="image/png" sizes="48x48" href="${SITE_URL}/favicon.png">
   <link rel="apple-touch-icon" href="${SITE_URL}/favicon.png">${jsonLdScript}
-  <!-- Google AdSense (一時停止: 審査品質改善中) -->
-  <!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3218594531291732" crossorigin="anonymous"></script> -->
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT_ID}" crossorigin="anonymous"></script>
   <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HQXDS1Z41Y"></script>
   <script>

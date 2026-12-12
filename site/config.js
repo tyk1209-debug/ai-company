@@ -13,5 +13,7 @@ const CURRENT_YEAR = new Date().getFullYear();
 // AdSense審査モード: 有用性審査中はアフィリエイト枠を全停止し、編集コンテンツのみ表示する。
 // 通常はOFF（アフィリエイト表示）。再審査時は環境変数 ADSENSE_REVIEW_MODE=true で停止する。
 const ADSENSE_REVIEW_MODE = process.env.ADSENSE_REVIEW_MODE === 'true';
+// AdSense サイト運営者ID（2026-12-12 オーナー確認で承認済み）。ads.txt の pub- ID と一致させること。
+const ADSENSE_CLIENT_ID = 'ca-pub-3218594531291732';
 
-module.exports = { ROOT_DIR, SITE_NAME, SITE_DESC, SITE_URL, CONTACT_FORM_URL, CURRENT_YEAR, ADSENSE_REVIEW_MODE };
+module.exports = { ROOT_DIR, SITE_NAME, SITE_DESC, SITE_URL, CONTACT_FORM_URL, CURRENT_YEAR, ADSENSE_REVIEW_MODE, ADSENSE_CLIENT_ID };

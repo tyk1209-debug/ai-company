@@ -1,94 +1,11 @@
 [
   {
-    "title": "オートデスクと梓設計がMOU2.0締結、BIM全社展開とAI活用へ戦略的提携を強化",
-    "link": "https://built.itmedia.co.jp/bt/articles/2612/10/news095.html",
-    "source": "ITmedia BUILT",
-    "pubDate": "2026-12-10T03:00:00.000Z",
-    "summary": "オートデスクと梓設計は、BIMの全社展開と設計データを基盤とした業務変革を推進するべく、新たな戦略的提携の覚書（MOU2.0）を締結した。2023年の提携を発展させ、「Autodesk Revit」と「Autodesk Forma」を活用して設計ワークフローの標準化、共通データ環境の整備、AI活用を強化し、設計品質と生産性の向上を目指す。",
-    "fetchedAt": "2026-12-11T03:58:13.609Z",
-    "category": "REVIT",
-    "categoryHits": [
-      "revit",
-      "autodesk revit"
-    ],
-    "allCategories": [
-      "REVIT",
-      "BIM_ECOSYSTEM",
-      "AI_DX",
-      "BIM_AI"
-    ],
-    "keywordHits": [
-      "revit",
-      "bim",
-      "autodesk",
-      "ai"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 17.55,
-    "score": 19.89,
-    "freshnessScore": 2
-  },
-  {
-    "title": "The next generation of Revit is not Revit",
-    "link": "https://aecmag.com/bim/the-next-generation-of-revit-is-not-revit",
-    "source": "AEC Magazine",
-    "pubDate": "2026-12-08T07:18:15.000Z",
-    "summary": "Snaptrude set out to build a cloud-native alternative to Revit, but the arrival of AI sent the company in a different direction The post The next generation of Revit is not Revit appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
-    "category": "REVIT",
-    "categoryHits": [
-      "revit"
-    ],
-    "allCategories": [
-      "REVIT",
-      "BIM_ECOSYSTEM",
-      "AI_DX"
-    ],
-    "keywordHits": [
-      "revit",
-      "aec",
-      "ai"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 14.04,
-    "score": 16.38,
-    "freshnessScore": 2
-  },
-  {
-    "title": "Graphisoft and the next chapter of BIM",
-    "link": "https://aecmag.com/bim/graphisoft-and-the-next-chapter-of-bim",
-    "source": "AEC Magazine",
-    "pubDate": "2026-12-08T08:44:56.000Z",
-    "summary": "Graphisoft parent company Nemetschek is bringing its brands together through shared AI, cloud and data technologies The post Graphisoft and the next chapter of BIM appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
-    "category": "ARCHICAD",
-    "categoryHits": [
-      "graphisoft"
-    ],
-    "allCategories": [
-      "ARCHICAD",
-      "BIM_ECOSYSTEM",
-      "AI_DX",
-      "BIM_AI"
-    ],
-    "keywordHits": [
-      "bim",
-      "aec",
-      "graphisoft",
-      "ai"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 13,
-    "score": 15,
-    "freshnessScore": 2
-  },
-  {
     "title": "High & Medium Voltage Power transmission & distribution Project Plan out for voting.",
     "link": "https://www.buildingsmart.org/high-medium-voltage-power-transmission-distribution-project-plan-out-for-voting",
     "source": "buildingSMART International",
     "pubDate": "2026-09-22T10:10:39.000Z",
     "summary": "Vote closing date: 13 Nov 2026Report: Link This project investigates how openBIM can support high and medium voltage power transmission and distribution infrastructure across the asset lifecycle. It will develop… The post High & Medium Voltage Power transmission & distribution Project Plan out for voting. appeared first on buildingSMART International.",
-    "fetchedAt": "2026-12-11T03:58:14.098Z",
+    "fetchedAt": "2026-12-14T02:14:16.936Z",
     "category": "IFC",
     "categoryHits": [
       "openbim",
@@ -107,33 +24,30 @@
     "freshnessScore": 0
   },
   {
-    "title": "AEC Magazine November / December 2026",
-    "link": "https://aecmag.com/technology/aec-magazine-november-december-2026",
+    "title": "The next generation of Revit is not Revit",
+    "link": "https://aecmag.com/bim/the-next-generation-of-revit-is-not-revit",
     "source": "AEC Magazine",
-    "pubDate": "2026-12-03T07:54:51.000Z",
-    "summary": "The explosion of MEP automation, managing risk for AI, future BIM tools and workflows and lots more. The post AEC Magazine November / December 2026 appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
-    "category": "BIM_AI",
+    "pubDate": "2026-12-08T07:18:15.000Z",
+    "summary": "Snaptrude set out to build a cloud-native alternative to Revit, but the arrival of AI sent the company in a different direction The post The next generation of Revit is not Revit appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "REVIT",
     "categoryHits": [
-      "bim",
-      "ai"
+      "revit"
     ],
     "allCategories": [
+      "REVIT",
       "BIM_ECOSYSTEM",
-      "AI_DX",
-      "BIM_AI"
+      "AI_DX"
     ],
     "keywordHits": [
-      "bim",
+      "revit",
       "aec",
-      "automation",
-      "ai",
-      "workflow"
+      "ai"
     ],
     "sourceScore": 3,
-    "relevanceScore": 13,
+    "relevanceScore": 12,
     "score": 13,
-    "freshnessScore": 0
+    "freshnessScore": 1
   },
   {
     "title": "グラフィソフト、Archicadを中心とした2026年製品ポートフォリオを発表",
@@ -141,7 +55,7 @@
     "source": "グラフィソフトジャパン（PR TIMES）",
     "pubDate": "2026-10-13T04:04:18.000Z",
     "summary": "[グラフィソフトジャパン株式会社] [画像1: https://prtimes.jp/i/47988/28/resize/d47988-28-156da3c40bdb3ca05f79-0.jpg ] BIMソフトウェア開発のリーディングカンパニーであるグラフィソフトは、本日、Archicadを中心とした2026年製品ポートフォ...",
-    "fetchedAt": "2026-12-11T03:58:12.563Z",
+    "fetchedAt": "2026-12-14T02:14:15.685Z",
     "category": "ARCHICAD",
     "categoryHits": [
       "archicad"
@@ -165,7 +79,7 @@
     "source": "buildingSMART International",
     "pubDate": "2026-11-26T17:10:33.000Z",
     "summary": "Report: Link The vote on the High Interoperability Railway Stations final project plan has closed. The results were:YES 27NO 0This project is therefore approved to proceed into the development phase.Comments… The post HIRS Station Final Project Plan voting results appeared first on buildingSMART International.",
-    "fetchedAt": "2026-12-11T03:58:14.098Z",
+    "fetchedAt": "2026-12-14T02:14:16.936Z",
     "category": "IFC",
     "categoryHits": [
       "buildingsmart"
@@ -188,7 +102,7 @@
     "source": "AEC Magazine",
     "pubDate": "2026-12-08T07:17:40.000Z",
     "summary": "Venture capital, autonomous agents and physics engines: we explore the explosion of building services automation The post MEP a-go-go: building services automation appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
     "category": "BIM_ECOSYSTEM",
     "categoryHits": [
       "aec"
@@ -203,9 +117,9 @@
       "agent"
     ],
     "sourceScore": 3,
-    "relevanceScore": 8.1,
-    "score": 9.9,
-    "freshnessScore": 2
+    "relevanceScore": 9,
+    "score": 10,
+    "freshnessScore": 1
   },
   {
     "title": "Cityweft: from city models to geospatial infrastructure",
@@ -213,7 +127,7 @@
     "source": "AEC Magazine",
     "pubDate": "2026-12-08T07:18:12.000Z",
     "summary": "Cityweft is turning surveys, contextual models, and GIS layers into ready-to-use assets for CAD/BIM The post Cityweft: from city models to geospatial infrastructure appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
     "category": "BIM_ECOSYSTEM",
     "categoryHits": [
       "bim",
@@ -227,9 +141,9 @@
       "aec"
     ],
     "sourceScore": 3,
-    "relevanceScore": 8.1,
-    "score": 9.9,
-    "freshnessScore": 2
+    "relevanceScore": 9,
+    "score": 10,
+    "freshnessScore": 1
   },
   {
     "title": "Dalux Summit 2026: Building on independence",
@@ -237,7 +151,7 @@
     "source": "AEC Magazine",
     "pubDate": "2026-12-08T07:26:37.000Z",
     "summary": "Dalux is positioning itself as a pragmatic European alternative to US construction clouds The post Dalux Summit 2026: Building on independence appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
     "category": "BIM_ECOSYSTEM",
     "categoryHits": [
       "aec",
@@ -251,9 +165,31 @@
       "construction cloud"
     ],
     "sourceScore": 3,
-    "relevanceScore": 8.1,
-    "score": 9.9,
-    "freshnessScore": 2
+    "relevanceScore": 9,
+    "score": 10,
+    "freshnessScore": 1
+  },
+  {
+    "title": "Immersed Tunnel Final Project Plan voting results",
+    "link": "https://www.buildingsmart.org/immersed-tunnel-final-project-plan-voting-results",
+    "source": "buildingSMART International",
+    "pubDate": "2026-11-26T17:10:41.000Z",
+    "summary": "Report: LinkOutcome report: Link The Immersed Tunnel final project plan voting has closed. The results were:YES 18NO 2Pass rate 90% The project is therefore approved to progress into the Development… The post Immersed Tunnel Final Project Plan voting results appeared first on buildingSMART International.",
+    "fetchedAt": "2026-12-14T02:14:16.936Z",
+    "category": "IFC",
+    "categoryHits": [
+      "buildingsmart"
+    ],
+    "allCategories": [
+      "IFC"
+    ],
+    "keywordHits": [
+      "buildingsmart"
+    ],
+    "sourceScore": 4,
+    "relevanceScore": 9,
+    "score": 9,
+    "freshnessScore": 0
   },
   {
     "title": "[国交省BIM] 第26回建築BIM環境整備部会を12月15日に開催します。",
@@ -272,56 +208,9 @@
       "bim"
     ],
     "sourceScore": 5,
-    "relevanceScore": 7.2,
-    "score": 9.9,
-    "freshnessScore": 3
-  },
-  {
-    "title": "Immersed Tunnel Final Project Plan voting results",
-    "link": "https://www.buildingsmart.org/immersed-tunnel-final-project-plan-voting-results",
-    "source": "buildingSMART International",
-    "pubDate": "2026-11-26T17:10:41.000Z",
-    "summary": "Report: LinkOutcome report: Link The Immersed Tunnel final project plan voting has closed. The results were:YES 18NO 2Pass rate 90% The project is therefore approved to progress into the Development… The post Immersed Tunnel Final Project Plan voting results appeared first on buildingSMART International.",
-    "fetchedAt": "2026-12-11T03:58:14.098Z",
-    "category": "IFC",
-    "categoryHits": [
-      "buildingsmart"
-    ],
-    "allCategories": [
-      "IFC"
-    ],
-    "keywordHits": [
-      "buildingsmart"
-    ],
-    "sourceScore": 4,
-    "relevanceScore": 9,
+    "relevanceScore": 8,
     "score": 9,
-    "freshnessScore": 0
-  },
-  {
-    "title": "Alice Agent moves from analysing schedules to editing them",
-    "link": "https://aecmag.com/project-management/alice-agent-moves-from-analysing-schedules-to-editing-them",
-    "source": "AEC Magazine",
-    "pubDate": "2026-12-09T08:12:23.000Z",
-    "summary": "Upgraded AI assistant drafts bulk schedule changes from plain-language prompts, but nothing is applied until the planner approves The post Alice Agent moves from analysing schedules to editing them appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
-    "category": "BIM_ECOSYSTEM",
-    "categoryHits": [
-      "aec"
-    ],
-    "allCategories": [
-      "BIM_ECOSYSTEM",
-      "AI_DX"
-    ],
-    "keywordHits": [
-      "aec",
-      "ai",
-      "agent"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 7.2,
-    "score": 9,
-    "freshnessScore": 2
+    "freshnessScore": 1
   },
   {
     "title": "HP expands AI workstation range and builds out MCP CAD skills",
@@ -329,7 +218,7 @@
     "source": "AEC Magazine",
     "pubDate": "2026-12-09T18:45:36.000Z",
     "summary": "HP Z2 Mini G3a and HP ZBook Ultra G3a 16-inch offer up to 160 GB to the GPU to run CAD, LLMs, and MCP server on single device The post HP expands AI workstation range and builds out MCP CAD skills appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
     "category": "BIM_ECOSYSTEM",
     "categoryHits": [
       "aec"
@@ -343,57 +232,9 @@
       "ai"
     ],
     "sourceScore": 3,
-    "relevanceScore": 6.3,
-    "score": 8.1,
-    "freshnessScore": 2
-  },
-  {
-    "title": "Chaos acquires Finch to expand into AI-driven architectural design",
-    "link": "https://aecmag.com/cad/chaos-acquires-finch-to-expand-into-ai-driven-architectural-design",
-    "source": "AEC Magazine",
-    "pubDate": "2026-12-09T15:04:13.000Z",
-    "summary": "Chaos plans to integrate generative building design into Enscape in 2027 The post Chaos acquires Finch to expand into AI-driven architectural design appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
-    "category": "BIM_ECOSYSTEM",
-    "categoryHits": [
-      "aec"
-    ],
-    "allCategories": [
-      "BIM_ECOSYSTEM",
-      "AI_DX"
-    ],
-    "keywordHits": [
-      "aec",
-      "ai"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 6.3,
-    "score": 8.1,
-    "freshnessScore": 2
-  },
-  {
-    "title": "AEC’s AI advantage is hiding in its project archives",
-    "link": "https://aecmag.com/data-management/aecs-ai-advantage-is-hiding-in-its-project-archives",
-    "source": "AEC Magazine",
-    "pubDate": "2026-12-09T08:38:39.000Z",
-    "summary": "How AEC firms can unlock AI’s potential by transforming dormant project archives into valuable business intelligence The post AEC’s AI advantage is hiding in its project archives appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
-    "category": "BIM_ECOSYSTEM",
-    "categoryHits": [
-      "aec"
-    ],
-    "allCategories": [
-      "BIM_ECOSYSTEM",
-      "AI_DX"
-    ],
-    "keywordHits": [
-      "aec",
-      "ai"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 6.3,
-    "score": 8.1,
-    "freshnessScore": 2
+    "relevanceScore": 7,
+    "score": 8,
+    "freshnessScore": 1
   },
   {
     "title": "Buildots takes construction intelligence enterprise-wide",
@@ -401,7 +242,7 @@
     "source": "AEC Magazine",
     "pubDate": "2026-12-08T08:42:00.000Z",
     "summary": "New platform provides an AI-ready data backbone for portfolio-wide performance benchmarking, schedule validation and construction intelligence The post Buildots takes construction intelligence enterprise-wide appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
     "category": "BIM_ECOSYSTEM",
     "categoryHits": [
       "aec"
@@ -415,9 +256,9 @@
       "ai"
     ],
     "sourceScore": 3,
-    "relevanceScore": 6.3,
-    "score": 8.1,
-    "freshnessScore": 2
+    "relevanceScore": 7,
+    "score": 8,
+    "freshnessScore": 1
   },
   {
     "title": "AI is becoming business as usual. Is risk management keeping up?",
@@ -425,7 +266,7 @@
     "source": "AEC Magazine",
     "pubDate": "2026-12-08T07:31:56.000Z",
     "summary": "The AEC industry is rapidly embracing AI, but are contracts, governance, professional judgement & risk management keeping up? The post AI is becoming business as usual. Is risk management keeping up? appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
     "category": "BIM_ECOSYSTEM",
     "categoryHits": [
       "aec"
@@ -439,8 +280,338 @@
       "ai"
     ],
     "sourceScore": 3,
-    "relevanceScore": 6.3,
-    "score": 8.1,
-    "freshnessScore": 2
+    "relevanceScore": 7,
+    "score": 8,
+    "freshnessScore": 1
+  },
+  {
+    "title": "HP expands range of Build Workspace connected printers",
+    "link": "https://aecmag.com/hardware/hp-expands-range-of-build-workspace-connected-printers",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-09T18:45:46.000Z",
+    "summary": "New Build Connected Edition MFPs deliver on-device app to help bring print and digital drawings closer together The post HP expands range of Build Workspace connected printers appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 7,
+    "freshnessScore": 1
+  },
+  {
+    "title": "The one-man geometry kernel",
+    "link": "https://aecmag.com/cad/the-one-man-geometry-kernel",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-09T09:58:11.000Z",
+    "summary": "John Bacus has built an open-source, exact-surface geometry kernel for architecture called the Commonplace Kernel The post The one-man geometry kernel appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 7,
+    "freshnessScore": 1
+  },
+  {
+    "title": "NXT Activate announces first cohort of AEC startups",
+    "link": "https://aecmag.com/business/nxt-activate-announces-first-cohort-of-aec-startups",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-03T14:00:41.000Z",
+    "summary": "Seven early-stage AEC software developers have each received $100,000 from NXT Activate, the accelerator born out of AEC Magazine’s NXT BLD / NXT DEV event and backed by an initial $3 million commitment from Bentley Ventures. Selected from more than 100 applications, the inaugural cohort reflects the breadth of independent software development now taking place The post NXT Activate announces first cohort of AEC startups appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0
+  },
+  {
+    "title": "Ricoh launches resilient 360° camera for construction",
+    "link": "https://aecmag.com/reality-capture-modelling/ricoh-launches-resilient-360-construction-camera",
+    "source": "AEC Magazine",
+    "pubDate": "2026-11-16T08:57:29.000Z",
+    "summary": "Ricoh Theta A1 combines dust and water protection and improved image quality The post Ricoh launches resilient 360° camera for construction appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0
+  },
+  {
+    "title": "Matterport embraces point clouds",
+    "link": "https://aecmag.com/reality-capture-modelling/matterport-embraces-point-clouds",
+    "source": "AEC Magazine",
+    "pubDate": "2026-10-11T08:00:28.000Z",
+    "summary": "Matterport Point Cloud Import enables firms to bring registered E57 files into Matterport's cloud platform The post Matterport embraces point clouds appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0
+  },
+  {
+    "title": "Hexagon to acquire Rocscience for $535m",
+    "link": "https://aecmag.com/news/hexagon-to-acquire-rocscience-for-535m",
+    "source": "AEC Magazine",
+    "pubDate": "2026-10-11T07:34:06.000Z",
+    "summary": "Deal aims to connect geotechnical simulation with live monitoring data across infrastructure and mining projects The post Hexagon to acquire Rocscience for $535m appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0
+  },
+  {
+    "title": "Ten conceptual designs before lunch…",
+    "link": "https://aecmag.com/cad/ten-conceptual-designs-before-lunch",
+    "source": "AEC Magazine",
+    "pubDate": "2026-10-22T18:34:19.000Z",
+    "summary": "Why automating the production of drawings is only the beginning of the prize The post Ten conceptual designs before lunch… appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0
+  },
+  {
+    "title": "Faro launches Focus i.1 laser scanners",
+    "link": "https://aecmag.com/reality-capture-modelling/faro-launches-focus-i-1-laser-scanners",
+    "source": "AEC Magazine",
+    "pubDate": "2026-10-07T11:28:30.000Z",
+    "summary": "Scanners promise faster colourised scanning, while mobile capture package aims to bring reality capture to a wider audience The post Faro launches Focus i.1 laser scanners appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0
+  },
+  {
+    "title": "XGrids unveils Lixel L3 spatial scanner",
+    "link": "https://aecmag.com/reality-capture-modelling/xgrids-unveils-lixel-l3-spatial-scanner",
+    "source": "AEC Magazine",
+    "pubDate": "2026-10-07T10:50:35.000Z",
+    "summary": "Handheld device can capture true-colour point clouds, detailed meshes and photorealistic gaussian splats The post XGrids unveils Lixel L3 spatial scanner appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0
+  },
+  {
+    "title": "Cupix moves beyond construction into operations",
+    "link": "https://aecmag.com/reality-capture-modelling/cupix-moves-beyond-construction-into-operations",
+    "source": "AEC Magazine",
+    "pubDate": "2026-10-05T14:44:07.000Z",
+    "summary": "CupixWorks 5.0 links reality, project and asset data to create “Enterprise Spatial Intelligence” The post Cupix moves beyond construction into operations appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0
+  },
+  {
+    "title": "Maxon automates Cinema 4D with MCP Server",
+    "link": "https://aecmag.com/visualisation/maxon-automates-cinema-4d-with-mcp-server",
+    "source": "AEC Magazine",
+    "pubDate": "2026-09-30T13:43:06.000Z",
+    "summary": "Enables artists to hand off repetitive, procedural, and iterative tasks The post Maxon automates Cinema 4D with MCP Server appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0
+  },
+  {
+    "title": "Meta unveils lightweight VR Glasses",
+    "link": "https://aecmag.com/vr-mr/meta-unveils-lightweight-vr-glasses",
+    "source": "AEC Magazine",
+    "pubDate": "2026-09-29T07:46:31.000Z",
+    "summary": "Meta's new headset weighs about 100g and moves compute and battery into a separate puck worn on the body. The post Meta unveils lightweight VR Glasses appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0
+  },
+  {
+    "title": "Endra launches electrical design platform and buys Planlabs",
+    "link": "https://aecmag.com/mep/endra-launches-electrical-design-platform-and-buys-planlabs",
+    "source": "AEC Magazine",
+    "pubDate": "2026-09-17T15:01:25.000Z",
+    "summary": "Company claims software can complete the electrical design of a 500,000 sq ft commercial building in less than a day The post Endra launches electrical design platform and buys Planlabs appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0
+  },
+  {
+    "title": "Why a Renda 4U Server might be right for your business",
+    "link": "https://aecmag.com/sponsored-content/why-a-renda-4u-server-might-be-right-for-your-business",
+    "source": "AEC Magazine",
+    "pubDate": "2026-09-17T08:58:56.000Z",
+    "summary": "Built for business. Engineered for performance. Designed for reliability The post Why a Renda 4U Server might be right for your business appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0
+  },
+  {
+    "title": "AEC Magazine 2026 workstation survey",
+    "link": "https://aecmag.com/workstations/aec-magazine-workstation-survey",
+    "source": "AEC Magazine",
+    "pubDate": "2026-11-01T07:53:46.000Z",
+    "summary": "Help shape future workstation articles at AEC Magazine The post AEC Magazine 2026 workstation survey appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0
   }
 ]

@@ -1,304 +1,11 @@
 [
   {
-    "title": "[国交省BIM] 第26回建築BIM環境整備部会を12月15日に開催します。",
-    "link": "https://www.mlit.go.jp/jutakukentiku/build/jutakukentiku_house_tk_000241.html",
-    "pubDate": "2026-12-11T00:00:00.000Z",
-    "summary": "第26回建築BIM環境整備部会を12月15日に開催します。",
-    "source": "国土交通省 建築BIM推進会議",
-    "category": "BIM_ECOSYSTEM",
-    "categoryHits": [
-      "bim"
-    ],
-    "allCategories": [
-      "BIM_ECOSYSTEM"
-    ],
-    "keywordHits": [
-      "bim"
-    ],
-    "sourceScore": 5,
-    "relevanceScore": 7.2,
-    "score": 9.9,
-    "freshnessScore": 3,
-    "relevant": true,
-    "titleJa": "BIMデータ審査制度、いよいよ導入段階へ――国交省部会で標準化と運用方針を決定",
-    "bodyJa": "【背景】\n日本の建築業界におけるBIM導入は、国土交通省の「建築BIM推進会議」が2022年にロードマップを発表してから、急速に具体化が進んでいます。第26回建築BIM環境整備部会の開催は、この流れの中で極めて重要な転機を示しています。これまで日本のBIM活用は、設計事務所やゼネコンの各社各様で進められてきましたが、建築確認申請や竣工検査など行政手続きにBIMデータを活用するには、全国で統一された審査基準と標準形式が不可欠です。国交省はこの課題に正面から取り組み、BIMデータを公式に受け付ける仕組みづくりを進めてきました。今回の部会は、その実装段階に入ったことを示す重要な会議です。\n\n【内容】\n12月15日に開催される第26回建築BIM環境整備部会では、2つの主要な議題が予定されています。第一は「BIMデータ審査導入に向けた取組の報告」です。これは建築確認申請時にBIMデータを提出し、行政側がそのデータから申請内容を検査する仕組みの実装状況について、パイロット自治体や関係機関からの報告が行われるものと考えられます。第二は「BIMデータ等の標準化に向けた取組の報告」で、IFC形式などの国際標準フォーマットへの対応や、日本国内での属性情報の統一ルールなどが議論されます。Web開催（Zoom）で12月15日10時から12時の2時間で実施され、傍聴も可能です。資料は会議開始までに国交省のWebサイトに掲載される予定です。\n\n【技術的ポイント】\nBIMデータ審査の導入には、IFCやJVN BIM標準など、複数の標準規格の調整が必要です。日本国内ではIFC形式が国際標準として認識されていますが、実務では属性情報の扱いが各プロジェクトで異なり、自動審査が困難な状況が続いていました。今回の部会では、ローカライズされた「日本版BIM標準」の詳細仕様が詰められるものと予想されます。特に重要なのは、設計BIMから確認申請用BIMへの変換プロセス、LOD（Level of Detail）の定義、そして工事現場で求められる施工BIMとの連携です。これらが統一されなければ、業界全体でのBIM活用は進みません。また、既存の2次元CADからBIMへの移行を支援するツールやワークフローの標準化も議論の対象になるでしょう。\n\n【業界への影響】\nグローバルに見ると、オーストラリア、シンガポール、イギリスなど先進国では既にBIMデータを公式な申請書類として受け付ける仕組みが稼働しています。日本がこの流れに追随することで、国際プロジェクトでの競争力が大幅に向上します。国内プロジェクト面では、確認申請の審査期間短縮、設計変更時の迅速な対応、竣工検査の効率化が期待されます。現場レベルでは、設計BIMと施工BIMの連携が強化され、施工図作成の自動化やプレハブ化の推進が加速するでしょう。ただし、一気に全国で制度が導入されるわけではなく、パイロット自治体での試行を経て段階的に広がる見込みです。\n\n【日本への影響】\n国土交通省は2024年時点で複数の自治体でBIMデータ審査のパイロット事業を推進中です。第26回部会での報告内容は、今後の全国展開スケジュールを大きく左右します。日本の確認申請制度は各自治体に権限が分散しているため、統一基準の策定と理解が不可欠です。また、現在の日本市場では、Revit、Archicad、GLOOBE、Rebro等の国内外製品が混在しています。これらのソフトが国交省の標準フォーマットにどう対応するかが実装の鍵となります。国内大手ゼネコンや設計事務所は既にBIM対応を進めていますが、中小事務所や地方の実務者にとっては、標準化による学習負荷の軽減が重要です。商慣行としても、発注者がBIM提出を義務化する可能性が高まり、業界全体でのBIM投資と人材育成が急務となるでしょう。\n",
-    "xPostBody": "🏗️ 国交省の建築BIM環境整備部会が12月15日開催。いよいよBIMデータ審査制度の導入に向けた本格始動です。建築確認申請にBIMを提出し自動審査する仕組みが実装段階へ。日本の実務ワークフローが大きく変わる転機がここにあります。 #BIM #建設DX",
-    "japaneseSummary": "🏗️ 国交省の建築BIM環境整備部会が12月15日開催。いよいよBIMデータ審査制度の導入に向けた本格始動です。建築確認申請にBIMを提出し自動審査する仕組みが実装段階へ。日本の実務ワークフローが大きく変わる転機がここにあります。 #BIM #建設DX"
-  },
-  {
-    "title": "オートデスクと梓設計がMOU2.0締結、BIM全社展開とAI活用へ戦略的提携を強化",
-    "link": "https://built.itmedia.co.jp/bt/articles/2612/10/news095.html",
-    "source": "ITmedia BUILT",
-    "pubDate": "2026-12-10T03:00:00.000Z",
-    "summary": "オートデスクと梓設計は、BIMの全社展開と設計データを基盤とした業務変革を推進するべく、新たな戦略的提携の覚書（MOU2.0）を締結した。2023年の提携を発展させ、「Autodesk Revit」と「Autodesk Forma」を活用して設計ワークフローの標準化、共通データ環境の整備、AI活用を強化し、設計品質と生産性の向上を目指す。",
-    "fetchedAt": "2026-12-11T03:58:13.609Z",
-    "category": "REVIT",
-    "categoryHits": [
-      "revit",
-      "autodesk revit"
-    ],
-    "allCategories": [
-      "REVIT",
-      "BIM_ECOSYSTEM",
-      "AI_DX",
-      "BIM_AI"
-    ],
-    "keywordHits": [
-      "revit",
-      "bim",
-      "autodesk",
-      "ai"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 17.55,
-    "score": 19.89,
-    "freshnessScore": 2,
-    "relevant": true,
-    "titleJa": "梓設計がAutodesk MOU2.0締結、BIM全社展開とAI活用で設計変革へ",
-    "bodyJa": "【背景】\n日本の大手設計事務所である梓設計とAutodeskが戦略的提携を深化させる背景には、建築・設計業界全体のBIM推進の加速がある。国土交通省が掲げるBIM/CIMロードマップでは、2025年度までに公共工事の原則BIM化を目指しており、民間企業もこれに応じる形でBIM導入を急速に進めている。しかし多くの設計事務所では、BIMツール導入後も部門ごとにツールやワークフローがバラバラで、設計データの統一的な運用ができていないという課題を抱えていた。梓設計は2023年の第一次MOU締結を経て、実際の設計プロセスでRevitとAutodesk Formaを導入し、AI活用の実験的運用を進めてきた。今回のMOU2.0は、この初期段階の成果を踏まえ、全社的なBIM展開とデータ駆動型の設計プロセス改革を本格化させるための宣言である。\n\n【内容】\nMOU2.0において梓設計とAutodeskが掲げるのは、以下の三つの重点施策である。第一は「BIM設計ワークフロー標準化と全社展開」で、Revitを中心に企画・設計・実施設計の各段階で共通フレームを構築し、テンプレートやジオコンテンツの統一化を進める。第二は「クラウドベースの設計データ管理と連携」で、Autodesk Formaを活用して、設計変更時の影響範囲を自動検出し、リアルタイムで関係者間での情報共有を実現する。第三は「BIMデータを活用したAI駆動の業務支援」で、混在するBIMデータから建築要素を機械学習で抽出・分類し、ミスの防止や提案の自動生成を目指す。これにより梓設計は、従来は属人的だった設計判断プロセスを可視化・標準化し、プロジェクトごとの質のばらつきを減らそうとしている。\n\n【技術的ポイント】\nこのMOU2.0の技術的な革新性は、単なるBIMモデル作成にとどまらず、設計データの「流通」と「活用」に軸足を移している点である。Autodesk Formaに組み込まれた共通データ環境（CDE）機能により、Revitで作成した設計モデルをクラウド上で一元管理し、設計変更時に自動で関連する図面や数量を更新する。従来のRevit導入では、ファイル形式の違いやバージョン管理の煩雑さから、むしろ情報の断片化が進むケースも多かったが、このワークフローではIFC形式やRevitネイティブ形式の違いを吸収する仕組みが組み込まれている。さらに、梓設計が重視するのはAI活用層の厚さである。BIMデータから自動的に構造体積やCO2排出量を計算し、ライフサイクルアセスメント（LCA）データと連携させることで、設計初期段階からの環境配慮判断を支援する。これは従来のBIM導入企業でも実践例が少ない領域である。\n\n【業界への影響】\nこうした取り組みが業界全体に与える影響は大きい。まず、梓設計のような大手設計事務所の全社BIM化成功事例が生まれることで、中小設計事務所もBIM投資を本格化させるトリガーになる可能性がある。日本の設計事務所の約80%は従業員30人以下の中小企業であり、彼らはBIM導入に慎重だった。だが大手がAutodeskクラウドを中心としたワークフローを確立すれば、下請けの中小事務所も同じスタック上での協業が求められ、業界全体の標準化が加速する。次に、BIMデータを統一的に管理できるようになると、ゼネコンとの設計施工連携（DfMA的アプローチ）が格段に進みやすくなる。現在のゼネコンは施工データと設計データのマッピングに手作業が必要だが、CDEを通じたリアルタイム連携により、調整期間を大幅に短縮できる。さらに、BIMデータの流通が標準化されれば、ファシリティマネジメント（FM）企業による運用保全段階でのデータ活用も現実的になり、建築のライフサイクル全体を通じたデータ価値が浮かびあがる。\n\n【日本への影響】\n日本市場において、このMOU2.0は複数の層で影響をもたらす。第一は国内政策との接合である。国土交通省BIM/CIMロードマップでは2025年までの段階的推進を掲げており、梓設計のような大手設計事務所が民間側の標準ワークフローを実装することで、発注者も「これなら対応できる」という納得感が生まれやすくなる。梓設計は官庁営繕や公共工事の受注も多く、彼らの事例は省庁の実績データとして蓄積される。第二は、国内競合製品との位置付けである。日本国内ではGLOOBEやRebroといったクラウドコラボレーションプラットフォームが展開されているが、Autodesk FormaはRevitと完全統合された点で、特に設計者コミュニティでのデファクト標準としての地位を強化する。梓設計のような大手事務所がAutodeskスタックに傾斜することで、IFC標準を重視していた国内プレイヤーの立場は相対的に弱くなる可能性がある。第三は、日本の設計実務ルールとの適合性である。Autodesk Formaに組み込まれた自動設計チェック機能は、今後、建築基準法やそれに基づいた確認申請プロセスへの適用を視野に入れていることが予想される。日本の建築確認は各地域の建築主事による属人的な判断が色濃いが、AI活用が進めば、基準判定の標準化に向けた経験データとして梓設計のプロジェクト事例が貴重になる。\n\n人材育成面でも波及効果が期待される。梓設計はBIM Summit等の業界イベントを通じてテンプレートやノウハウを共有する方針を示しており、これにより設計事務所のBIM運用担当者のスキルセット標準化が進む。ただし、日本の設計現場では依然として紙図面ベースの思考が根強く、BIMネイティブな若手設計者の育成にはまだ時間がかかることも視野に入れておく必要がある。Autodeskはこうした課題に対して、日本の教育機関へのRevit無償ライセンス供与や認定研修プログラムの拡充で対応する姿勢を示しており、産業界と教育界の連携強化が求められる段階に入っている。",
-    "xPostBody": "🏗️ 梓設計がAutodeskとMOU2.0を締結。BIMの全社展開とAI活用で設計プロセス全体を変える。大手設計事務所の実績が業界標準を作る時代へ。 #Revit #BIM",
-    "japaneseSummary": "🏗️ 梓設計がAutodeskとMOU2.0を締結。BIMの全社展開とAI活用で設計プロセス全体を変える。大手設計事務所の実績が業界標準を作る時代へ。 #Revit #BIM"
-  },
-  {
-    "title": "HP expands AI workstation range and builds out MCP CAD skills",
-    "link": "https://aecmag.com/workstations/hp-expands-ai-workstation-range-and-builds-out-mcp-cad-skills",
-    "source": "AEC Magazine",
-    "pubDate": "2026-12-09T18:45:36.000Z",
-    "summary": "HP Z2 Mini G3a and HP ZBook Ultra G3a 16-inch offer up to 160 GB to the GPU to run CAD, LLMs, and MCP server on single device The post HP expands AI workstation range and builds out MCP CAD skills appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
-    "category": "BIM_ECOSYSTEM",
-    "categoryHits": [
-      "aec"
-    ],
-    "allCategories": [
-      "BIM_ECOSYSTEM",
-      "AI_DX"
-    ],
-    "keywordHits": [
-      "aec",
-      "ai"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 6.3,
-    "score": 8.1,
-    "freshnessScore": 2,
-    "relevant": true,
-    "titleJa": "HP、ローカルAI対応ワークステーション拡充、設計現場のデータ主権を守る",
-    "bodyJa": "【背景】\nCAD・BIM業務における生成AI活用は急速に進んでいますが、クラウドベースのAIモデル（Claude、ChatGPTなど）への設計データ送信は、知的財産保護やセキュリティ上の懸念から、特に設計事務所やゼネコンの間で慎重論が根強くあります。一方、ローカルマシン上でAIモデルを実行できるハードウェアの性能向上により、機密性の高い設計プロセスをクラウド依存から脱却させる動きが加速しています。HPは既に16インチのZBook Ultra G3aをGPUメモリ最大96GBのG1a世代から大幅に強化してリリースしており、その成功を受けて、より小型・低コスト帯へのAI対応ワークステーション拡充戦略を推し進めています。\n\n【内容】\nHP が新たにリリースした14インチ ZBook Ultra G3a ノートパソコンと、コンパクトデスクトップの Z2 Mini G3a には、AMD Ryzen AI Max PRO 400シリーズプロセッサーが搭載されます。両モデルとも最大192GBの統合メモリを備え、うち最大160GBをGPUに割り当て可能です。これは前世代G1aモデルの最大96GB GPU メモリから大幅に拡大されています。HPによれば、この容量拡張により、パラメータ数3000億規模の大規模AIモデルをローカル実行できるようになります。さらに、AI推論プラットフォーム「Perplexity Computer」がプリインストールされ、Autodesk Fusion ユーザーに対しては MCP（Model Context Protocol）コネクタを通じたHP専用の「Skills」が提供されます。これら Skills は、2D スケッチから編集可能な3Dモデルへの自動変換、自然言語プロンプトによる設計修正、新規3Dモデル生成など、反復的な設計タスクの自動化を実現します。\n\n【技術的ポイント】\nMCP は Claude や LLM がファイルシステム・外部ツール・API にアクセスするための標準プロトコルであり、ローカルAIハードウェア上で複数のツールを統合実行する基盤として機能します。HPの統合メモリアーキテクチャ（192GB統合メモリ、160GB GPU割り当て可能）は、CPU とGPU 間のメモリ転送オーバーヘッドを削減し、大規模LLM の推論スピードを飛躍的に向上させます。デモンストレーションで実行された Nemotron 3.5 Bolt 74B LLM（74ビリオンパラメータ）のような中～大規模モデルは、これまでクラウド推論に依存していましたが、ローカル実行により応答遅延が数秒単位で改善されます。また、ローカル実行により、設計プロセス全体がファイアウォール内に留まるため、Autodesk Fusion や他の CAD ツールとのシームレスな連携が実現し、クラウド往復によるセキュリティリスク・レイテンシー問題を同時解決します。\n\n【業界への影響】\nこのアプローチは、設計現場の AI 活用パラダイムシフトを加速させます。従来はフロンティアモデル（ChatGPT-4o、Claude 3.5など）の高精度性に依存していた企業も、ローカル実行による低遅延・データ保護を天秤にかけて検討できるようになります。特に、M&A 対象設計や機密案件を扱う企業にとって、設計データのエクスポート制限がAI活用の必須条件です。HP のアプローチにより、ローカル AI 実行がコスト競争力を持つようになれば、クラウド AI サービスプロバイダー（OpenAI、Anthropic等）は、エンタープライズセキュリティ・カスタマイズ機能などでの差別化が一層重要になります。また、GPU メモリ 160GB 規模のワークステーション価格がどこまで低下するかが、業界全体の AI 導入速度を左右する重要な指標になるでしょう。\n\n【日本への影響】\n国土交通省の BIM/CIM 推進ロードマップでは、設計・施工データのセキュアな共有と知的財産保護が重要テーマとされており、HP の「データ主権確保型」ローカル AI ワークステーション戦略は国内政策方針と合致します。日本国内の大手ゼネコン（鹿島、大成、清水）や中堅設計事務所の多くは、機密案件の設計データをクラウドへアップロード禁止としており、このセキュリティ制約が AI 導入の最大障壁でした。HP ZBook G3a シリーズがローカル実行を前提とすることで、こうした企業の AI 活用敷居が大きく低下します。一方、日本市場における HP ワークステーション の販売代理店（マウスコンピュータ、パナソニック等）の サポート体制や、MCP コネクタの日本語ドキュメント整備が、国内浸透速度を左右する要素になります。また、Autodesk Fusion は日本市場ではまだシェアが限定的（Revit が主流）であり、HP が JapanBIM推進会議と連携し、Revit 向けカスタム Skills 開発を加速することが実務展開の鍵になるでしょう。さらに、GLOOBE や Rebroといった国内 BIM プラットフォームベンダーがローカル AI 統合を進める際の技術参照モデルとしても、HP のアーキテクチャが参考になる可能性が高いです。",
-    "xPostBody": "🏗️ HPがローカルAI対応ワークステーション大幅強化。GPU最大160GBメモリで、機密設計データをクラウド送信せずに最大3000億パラメータのAIモデルを実行可能に。日本の大型案件で必須だったデータ主権確保とAI活用の両立が、ようやく現実的になります。 #BIM #建設DX",
-    "japaneseSummary": "🏗️ HPがローカルAI対応ワークステーション大幅強化。GPU最大160GBメモリで、機密設計データをクラウド送信せずに最大3000億パラメータのAIモデルを実行可能に。日本の大型案件で必須だったデータ主権確保とAI活用の両立が、ようやく現実的になります。 #BIM #建設DX"
-  },
-  {
-    "title": "Chaos acquires Finch to expand into AI-driven architectural design",
-    "link": "https://aecmag.com/cad/chaos-acquires-finch-to-expand-into-ai-driven-architectural-design",
-    "source": "AEC Magazine",
-    "pubDate": "2026-12-09T15:04:13.000Z",
-    "summary": "Chaos plans to integrate generative building design into Enscape in 2027 The post Chaos acquires Finch to expand into AI-driven architectural design appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
-    "category": "BIM_ECOSYSTEM",
-    "categoryHits": [
-      "aec"
-    ],
-    "allCategories": [
-      "BIM_ECOSYSTEM",
-      "AI_DX"
-    ],
-    "keywordHits": [
-      "aec",
-      "ai"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 6.3,
-    "score": 8.1,
-    "freshnessScore": 2,
-    "relevant": true,
-    "titleJa": "Chaos、生成AIで建築設計の上流工程へ進出—Finchを買収、2027年Enscape統合へ",
-    "bodyJa": "【背景】\nChaosはこれまで、ユーザーが他社のBIMアプリケーションで作成した幾何学情報をリアルタイムレンダリングで可視化するという「下流工程専門」のポジションを占めていました。しかし近年、BIM導入の深化に伴い、設計データの生成段階への参入を求めるニーズが高まっています。特に住宅設計やオフィス設計では、繰り返し性の高い平面計画タスクが業務の大きな部分を占めており、AI駆動型の自動化ソリューションへの関心が急速に高まっていました。同時に、設計事務所のプロジェクト数増加に対して人材不足が深刻化し、設計生産性の向上が業界的課題となっています。Chaos自身も2026年にVyssulsを買収し、BIMデータの可視化・分析能力を強化してきました。今回のFinch買収は、このプラットフォーム拡張戦略の自然な延長線上にあります。\n\n【内容】\nスウェーデンのマルメを拠点とするFinchは、生成AIと計算設計を組み合わせて、ビルのマッシングから平面計画を自動生成するソフトウェアです。設計基準、アクセシビリティ要件、法規制制約といった設計知識をライブラリ化でき、顧客のブリーフと組み合わせて使用します。既に130,000以上のプロジェクトが70か国以上で作成されており、エンタープライズ待機リストは100,000件超です。当初は住宅開発に特化していましたが、2026年にオフィス設計に進出しました。AI アシスタント「Archie」は扉配置、コンプライアンスチェック、ユニット間の変更調整など詳細な設計作業を自動化し、LOD 300レベルまでの設計を実現できます。設計成果物は従来のBIMアプリケーションへエクスポート可能です。Chaos側の予定では2027年第2四半期にEnscapeへの統合を予定しており、2027年後半には統合版製品の提供を計画しています。既存ユーザーのライセンス、価格、サポートは当面変わらず、Rhino、Grasshopper、Revit、Archicad、Autodesk Formaとの連携も継続サポートされます。\n\n【技術的ポイント】\nFinchの核となる技術は、生成デザインと計算設計の融合です。従来の生成AIは画像生成や自然言語処理に特化していましたが、Finchは建築設計の制約条件（法規、採光、動線、コスト）をアルゴリズムに組み込み、実装可能な複数案を短時間で生成できます。特に重要な機能は「知的財産の再利用」――設計事務所が過去プロジェクトの平面計画パターンをライブラリ化し、それをAIの学習基盤として活用する仕組みです。これにより、事務所固有の設計言語やノウハウがAIに組み込まれます。Enscapeへの統合後は、設計案の即座なリアルタイム可視化が可能になり、クライアント協議のサイクルが大幅に短縮されます。またEnscape Impactとの連携により、生成されたプランの性能分析（採光、熱、空気流動）も自動で実行できるようになります。これはこれまでのCADやBIMツール内での実装が困難だった「生成→可視化→分析」の統合ワークフローです。\n\n【業界への影響】\nこの買収はAEC業界全体に複数の波及効果をもたらします。第一に、AI駆動の設計自動化が「ニッチなツール」から「主流プラットフォーム」への転換点になります。Enscapeは既に数万の設計事務所に導入されており、その上に生成デザイン機能が統合されれば、採用障壁が大幅に低下します。第二に、BIMプラットフォーム（Revit、Archicad等）への圧力が増します。これまでBIMツール側が「設計→施工」全体を支配していましたが、Enscape経由で事前にLOD 300レベルの設計がAIで生成されると、BIMアプリケーションの役割は「事前生成データの検証・調整・詳細化」へシフトします。第三に、小規模事務所の競争力が相対的に高まります。高額なBIM環境投資なしに、安価なAI設計ツール（Finchの基本版€79/月）で初期案生成が可能になるため、設計フェーズの民主化が進みます。同時に、大型プロジェクトではAIの提案を踏まえた「ヒューマンジャッジ」がより重要になり、設計のコンセプト開発や美的判断に関わる人材需要は減らないでしょう。\n\n【日本への影響】\n日本市場でのChaosの立場は強いです。Enscapeは大手ゼネコン（大成建設、清水建設等）から中堅設計事務所まで広範に導入されており、既存ユーザーベースは買収後の自然な顧客拡張経路となります。既に国土交通省がBIM/CIMロードマップで「2025年度までに公共工事でBIM活用を標準化」と掲げており、設計生産性向上への政策的プレッシャーがあります。Finchの生成AI能力は、このロードマップの目標達成を加速させる可能性があります。ただし日本固有の懸念事項も存在します。第一に、平面計画の自動生成が日本の建築確認申請基準に適合するかという法的問題です。日本の確認申請は居宅面積、採光窓面積、廊下幅、階段寸法など細かな制約が多く、Finchのアルゴリズムがこれらを完全に吸収できるか未検証です。Chaos側は顧客データの同意なしにAI学習に利用しないと明言していますが、日本の事務所が独自ルール（特に大手デベロッパーの設計基準）をライブラリ化する際の権利処理も課題になります。第二に、言語・ローカライズの問題です。Finchは現在ヨーロッパ中心の展開で、日本語UIやローカル法規対応は国内代理店の対応品質に左右されます。第三に、既存ツール（GLOOBE、SJCなど国内CAD製品）との競合関係です。Enscapeは設計事務所内での圧倒的なシェアがあるため、Finch統合版は国内設計プロセスを根本的に再編する可能性があり、既存CAD/BIM投資の陳腐化リスクが高まります。\n",
-    "xPostBody": "🏗️ Chaos買収の狙いは設計の「上流支配」。AIで平面計画を自動生成し、その場でリアルタイム可視化・性能分析する統合環境が2027年に実現。130万プロジェクト実績のFinch、既に70国で稼働中。日本の確認申請対応が次のカギになる。 #BIM #建設DX",
-    "japaneseSummary": "🏗️ Chaos買収の狙いは設計の「上流支配」。AIで平面計画を自動生成し、その場でリアルタイム可視化・性能分析する統合環境が2027年に実現。130万プロジェクト実績のFinch、既に70国で稼働中。日本の確認申請対応が次のカギになる。 #BIM #建設DX"
-  },
-  {
-    "title": "AEC’s AI advantage is hiding in its project archives",
-    "link": "https://aecmag.com/data-management/aecs-ai-advantage-is-hiding-in-its-project-archives",
-    "source": "AEC Magazine",
-    "pubDate": "2026-12-09T08:38:39.000Z",
-    "summary": "How AEC firms can unlock AI’s potential by transforming dormant project archives into valuable business intelligence The post AEC’s AI advantage is hiding in its project archives appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
-    "category": "BIM_ECOSYSTEM",
-    "categoryHits": [
-      "aec"
-    ],
-    "allCategories": [
-      "BIM_ECOSYSTEM",
-      "AI_DX"
-    ],
-    "keywordHits": [
-      "aec",
-      "ai"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 6.3,
-    "score": 8.1,
-    "freshnessScore": 2,
-    "relevant": true,
-    "titleJa": "眠る設計資産がAIを目覚めさせる、過去プロジェクト活用で競争力獲得",
-    "bodyJa": "【背景】\nAEC業界のAI導入率は極めて低く、英国では13%の企業にとどまっているのが現状です。多くの設計事務所やゼネコンは、完了プロジェクトをコスト削減のため倉庫やレガシーサーバーに放置したまま、その膨大な価値を活かしきれていません。同時に、生成AIの急速な進化により、高品質で豊富な学習データへのアクセスが、AI導入の成否を左右する時代が到来しています。日本国土交通省が推進するBIM/CIMロードマップでも、デジタルデータの活用と標準化が重視されており、プロジェクト資料の適切な管理と再利用は、業界全体の課題として認識されるようになっています。\n\n【内容】\n本記事の核心は、AEC企業が過去数十年間に蓄積した設計図面、入札書類、プロジェクトドキュメント、現場レポート、RFI（情報請求）スレッドといった膨大な履歴データを、AIの学習・推論に活かす戦略です。企業が実践すべき具体的なステップとしては、①全プロジェクト資料の一元リポジトリ構築（モデル、図面、仕様書、変更指示、現場レポート、契約書を含む）、②明確なデータガバナンスと中央集約型ファイルシステムの確立、③メタデータの充実によるデータの可視化が挙げられます。現状では、AEC企業の82%が一元管理されたファイルシステムを持たず、平均して4.4の異なるベンダーのストレージ、バックアップ、ディザスタリカバリソリューションを運用しているという調査結果が示されています。\n\n【技術的ポイント】\nAI活用の観点からすると、従来のアーカイブ戦略（コスト最適化のための冷却ストレージ）とAI向けのデータ管理は相反する要件を持ちます。AIモデルの精度は、学習に用いるデータの品質と豊富性に直結するため、単なる「保管」ではなく「アクセス可能で整理されたデータ資産」の構築が必須です。そのため、低コストティアリング（段階的データ保存）を活用しながらも、検索、インデックス、ガバナンスツールへの可視性を確保する層状のアーキテクチャが求められます。これはIFCやOpenBIMといった標準フォーマットの活用と補完関係にあり、設計履歴データを機械判読可能な形式で保持することで、後続プロジェクトのパラメトリック設計や自動化に活かすことができます。\n\n【業界への影響】\nグローバルなAEC市場では、すでに欧米の大手ファームがプロジェクト履歴の構造化と機械学習の組み合わせを始めており、設計期間短縮と価格競争力の向上が実現されています。本戦略が標準化されると、①新規プロジェクトの初期段階で過去の類似案件から自動的に知見を引き出す、②入札時の原価積算精度向上、③現場リスク予測の精密化が可能になります。特に大規模複合施設や繰り返し型プロジェクト（例：商業施設チェーン、公共建築群）での効果が大きく、業務効率化による人員配置の最適化と利益率向上につながります。同時に、データセキュリティとIP保護の問題も顕在化し、業界全体で適切なガバナンスフレームワークの構築が急務となっています。\n\n【日本への影響】\n日本市場では、BIM推進会議が策定した「建築分野におけるBIM導入ガイドライン」でも、プロジェクト情報の長期保管と活用が言及されていますが、実践的な再利用ワークフローはまだ確立されていません。国内の大規模設計事務所やゼネコン（大成建設、清水建設、竹中工務店など）では、過去50年以上のプロジェクト資料をマイクロフィルムやレガシーサーバーに保有しながらも、デジタル化やメタデータ付与の投資が進んでいません。本記事の「データ一元化」アプローチは、国内企業が直面する課題（複数ベンダーの混在、異なる仕様の図面形式、バージョン管理の煩雑さ）の実践的な解決策を示しています。\n\nさらに、国内の設計事務所・ゼネコンのワークフローでは、AutoCAD、Revit、Archicadなど複数のツールが混在しており、IFC形式での統一やクラウドベースのリポジトリ構築が進みにくい傾向があります。しかし本記事が示す「低コストティアリング + 検索・ガバナンス層」のモデルは、既存のストレージインフラへの最小限の投資で実現可能であり、国内企業が段階的にAI対応を進める際の実行計画として機能します。また、建築確認申請資料や施工記録、監理報告書といった法定保存文書をも含めた統合的なデータベース構築は、デジタルアーカイブ戦略として国土交通省やBIM推進会議の政策目標とも親和性が高く、今後の業界標準化に向けたモデルケースとなる可能性があります。",
-    "xPostBody": "🏗️ AEC企業が眠らせている過去数十年のプロジェクト資料こそが、AI活用の最大の武器だ。設計図面や入札書類、現場レポートを一元管理し、AIが学習できる環境を作れば、原価積算や新規プロジェクト企画の精度が劇的に向上する。82%の企業がまだ実現できていない「データの民主化」が、次の競争軸になる。 #BIM #建設DX",
-    "japaneseSummary": "🏗️ AEC企業が眠らせている過去数十年のプロジェクト資料こそが、AI活用の最大の武器だ。設計図面や入札書類、現場レポートを一元管理し、AIが学習できる環境を作れば、原価積算や新規プロジェクト企画の精度が劇的に向上する。82%の企業がまだ実現できていない「データの民主化」が、次の競争軸になる。 #BIM #建設DX"
-  },
-  {
-    "title": "Alice Agent moves from analysing schedules to editing them",
-    "link": "https://aecmag.com/project-management/alice-agent-moves-from-analysing-schedules-to-editing-them",
-    "source": "AEC Magazine",
-    "pubDate": "2026-12-09T08:12:23.000Z",
-    "summary": "Upgraded AI assistant drafts bulk schedule changes from plain-language prompts, but nothing is applied until the planner approves The post Alice Agent moves from analysing schedules to editing them appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
-    "category": "BIM_ECOSYSTEM",
-    "categoryHits": [
-      "aec"
-    ],
-    "allCategories": [
-      "BIM_ECOSYSTEM",
-      "AI_DX"
-    ],
-    "keywordHits": [
-      "aec",
-      "ai",
-      "agent"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 7.2,
-    "score": 9,
-    "freshnessScore": 2,
-    "relevant": true,
-    "titleJa": "AIが建設スケジュール編集に進化、プランナーの承認制で安全運用を実現",
-    "bodyJa": "【背景】\n建設プロジェクト管理において、スケジュール作成後の準備作業は極めて労働集約的である。Primavera P6やMicrosoft Projectからスケジュールをインポートした後、プランナーは数千の作業項目に対して優先度ロジック、作業員割当、生産性レート、作業カレンダーの設定を行わなければならない。これは多くの場合、エクセルのような操作性で数百行の行ごとの編集が必要であり、複数の代替建設戦略をテストするまでに到達するのに膨大な時間を消費していた。建設業界全体でAI導入が加速する中、従来の対話型分析ツールから一歩進んで、AIが実際にスケジュール上の操作を提案・実行提案できるようになることへの需要が高まっていた。\n\n【内容】\nAlice Technologiesは同社のジェネレーティブ建設スケジュール作成プラットフォーム「Alice Agent」をアップグレードした。これまでプランナーの質問に答えるだけの対話型分析に限定されていたが、今回のバージョンアップにより、自然言語プロンプトで記述された一括変更案の作成と適用ができるようになった。プランナーが「4週間かけて型枠クルーを段階的に増加させたい」「複数のカレンダー案を作成したい」「複数のWBS（作業分解図）ノードにまたがる作業をリンクしたい」といった要件を自然言語で入力すると、Alice Agentはその内容を分析し、各変更の詳細、対象となるタスク、及び変更理由を列挙したレビュープランを返す。プランナーはこのプランを検査・精査でき、明示的な承認がなされるまでは実際のスケジュール変更は適用されない。対応範囲は「タスク・マイルストーン」「スケジュールロジック・リレーション」「期間・計算式・生産性レート」「タスクリソース・クルー割当」「リソースプール・カレンダー・プロジェクト設定」「WBS構造」の6領域に及ぶ。同社のテストでは5,000以上の作業項目を含むスケジュールでも、複数ステップのWBS作成、リソース割当、ロジック更新が単一プロンプトから実行可能であることが確認されている。本機能はAlice Optimizeの全ユーザーに対して追加コストなしで提供される。\n\n【技術的ポイント】\nこのアップグレードの核心は「ドラフト・ユーザー承認」というモデルにある。AIがスケジュール変更を自動的に実行するのではなく、変更提案を人間が検証・承認するまでの間、AIの判断を「停止」できる仕組みになっている。これにより、AIが複雑なロジック関係を誤解釈してスケジュール全体に波及する変更をもたらすリスクを低減している。技術的には、自然言語プロンプトをスケジュール操作コマンドに変換する言語モデルの応用と、複数ステップの操作を連鎖実行（プロンプトチェーン）する能力が必要となる。6領域にわたるスケジュール要素を扱うには、Primavera P6やMS Projectのデータ構造、カレンダー計算エンジン、WBS階層管理などの複雑な領域知識が組み込まれている。多段階での検証・承認フローが組み込まれることで、従来の「ブラックボックスAI」ではなく、プランナーが各ステップで意思決定を保持できる透明性を持つツールになっている点が特徴である。\n\n【業界への影響】\nAIエージェント（自律型AI）が建設ソフトウェア全体に広がる中で、このアップグレードは重要な転機を示している。これまで建設業界のAI導入は「予測・分析ツール」として限定的であったが、Alice Agentのような「実行提案型AI」が登場することで、プロジェクト管理の自動化レベルが一段階上がる可能性がある。特にプレコンストラクション段階での「何度も異なる建設戦略をシミュレーション」という作業が劇的に加速する見込みがある。複雑な多工程プロジェクト（特にビル建設や大規模インフラ）では、スケジュール最適化の繰り返しサイクルが数日単位から数時間単位へ短縮され、より早期の意思決定が可能になる。同時に、AIが提案した変更の「承認」という人間の判断ステップを必須とすることで、責任追跡可能性（トレーサビリティ）が確保される点も、エンタープライズツールとして重要である。\n\n【日本への影響】\n日本国内では、国土交通省が2023年に発表した「BIM・CIM推進戦略」の中でスケジュール管理の高度化が明示されている。建築業界でも、特に大型プロジェクト（オリンピック施設、官庁庁舎など）では4D BIM（時間軸を含むモデル）活用の必要性が叫ばれているが、実装の障壁の一つが「スケジュール設定の手作業」である。Alice Agentのようなツールは、日本の建設プロジェクトの前倒し工事・後付けなどの複雑なロジック変更を素早く可視化できるため、特に鹿島建設や大成建設のような大型工事を扱うゼネコンにとって有用となる可能性が高い。ただし現時点で、Alice AgentはPrimavera P6またはMS Project形式での入力に限定されており、日本国内で多用されているネットワーク工程表フォーマット（特に建築確認で用いられるPDF形式の工程表）への対応は明記されていない。また日本語による自然言語プロンプト対応の有無も不明であり、国内導入時には英語でのプロンプト指定が必要となる可能性が高い。さらに、日本の施工現場では「工程主任」という職種がスケジュール管理を担当するが、彼らのAI操作スキルやスケジュール変更判断の権限構造をどう整えるかは、導入時の重要な検討点となるだろう。\n",
-    "xPostBody": "🏗️ AIがスケジュール分析から編集へ進化。プランナーが自然言語で「4週間かけてクルー増加」と入力すると、AIが具体的な変更案を列挙し、承認後に適用される。5000以上の作業項目でもマルチステップ対応。建設現場のスケジュール調整が時間単位で短縮される可能性が出てきた。 #BIM #建設DX",
-    "japaneseSummary": "🏗️ AIがスケジュール分析から編集へ進化。プランナーが自然言語で「4週間かけてクルー増加」と入力すると、AIが具体的な変更案を列挙し、承認後に適用される。5000以上の作業項目でもマルチステップ対応。建設現場のスケジュール調整が時間単位で短縮される可能性が出てきた。 #BIM #建設DX"
-  },
-  {
-    "title": "Graphisoft and the next chapter of BIM",
-    "link": "https://aecmag.com/bim/graphisoft-and-the-next-chapter-of-bim",
-    "source": "AEC Magazine",
-    "pubDate": "2026-12-08T08:44:56.000Z",
-    "summary": "Graphisoft parent company Nemetschek is bringing its brands together through shared AI, cloud and data technologies The post Graphisoft and the next chapter of BIM appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
-    "category": "ARCHICAD",
-    "categoryHits": [
-      "graphisoft"
-    ],
-    "allCategories": [
-      "ARCHICAD",
-      "BIM_ECOSYSTEM",
-      "AI_DX",
-      "BIM_AI"
-    ],
-    "keywordHits": [
-      "bim",
-      "aec",
-      "graphisoft",
-      "ai"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 13,
-    "score": 15,
-    "freshnessScore": 2,
-    "relevant": true,
-    "xPostBody": "",
-    "japaneseSummary": "",
-    "bodyJa": ""
-  },
-  {
-    "title": "Buildots takes construction intelligence enterprise-wide",
-    "link": "https://aecmag.com/construction/buildots-takes-construction-intelligence-enterprise-wide",
-    "source": "AEC Magazine",
-    "pubDate": "2026-12-08T08:42:00.000Z",
-    "summary": "New platform provides an AI-ready data backbone for portfolio-wide performance benchmarking, schedule validation and construction intelligence The post Buildots takes construction intelligence enterprise-wide appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
-    "category": "BIM_ECOSYSTEM",
-    "categoryHits": [
-      "aec"
-    ],
-    "allCategories": [
-      "BIM_ECOSYSTEM",
-      "AI_DX"
-    ],
-    "keywordHits": [
-      "aec",
-      "ai"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 6.3,
-    "score": 8.1,
-    "freshnessScore": 2,
-    "relevant": true,
-    "xPostBody": "",
-    "japaneseSummary": "",
-    "bodyJa": ""
-  },
-  {
-    "title": "AI is becoming business as usual. Is risk management keeping up?",
-    "link": "https://aecmag.com/ai/ai-is-becoming-business-as-usual-is-our-risk-management-keeping-up",
-    "source": "AEC Magazine",
-    "pubDate": "2026-12-08T07:31:56.000Z",
-    "summary": "The AEC industry is rapidly embracing AI, but are contracts, governance, professional judgement & risk management keeping up? The post AI is becoming business as usual. Is risk management keeping up? appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
-    "category": "BIM_ECOSYSTEM",
-    "categoryHits": [
-      "aec"
-    ],
-    "allCategories": [
-      "BIM_ECOSYSTEM",
-      "AI_DX"
-    ],
-    "keywordHits": [
-      "aec",
-      "ai"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 6.3,
-    "score": 8.1,
-    "freshnessScore": 2,
-    "relevant": true,
-    "xPostBody": "",
-    "japaneseSummary": "",
-    "bodyJa": ""
-  },
-  {
-    "title": "Dalux Summit 2026: Building on independence",
-    "link": "https://aecmag.com/construction/dalux-summit-2026-building-on-independence",
-    "source": "AEC Magazine",
-    "pubDate": "2026-12-08T07:26:37.000Z",
-    "summary": "Dalux is positioning itself as a pragmatic European alternative to US construction clouds The post Dalux Summit 2026: Building on independence appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
-    "category": "BIM_ECOSYSTEM",
-    "categoryHits": [
-      "aec",
-      "construction cloud"
-    ],
-    "allCategories": [
-      "BIM_ECOSYSTEM"
-    ],
-    "keywordHits": [
-      "aec",
-      "construction cloud"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 8.1,
-    "score": 9.9,
-    "freshnessScore": 2,
-    "relevant": true,
-    "xPostBody": "",
-    "japaneseSummary": "",
-    "bodyJa": ""
-  },
-  {
     "title": "The next generation of Revit is not Revit",
     "link": "https://aecmag.com/bim/the-next-generation-of-revit-is-not-revit",
     "source": "AEC Magazine",
     "pubDate": "2026-12-08T07:18:15.000Z",
     "summary": "Snaptrude set out to build a cloud-native alternative to Revit, but the arrival of AI sent the company in a different direction The post The next generation of Revit is not Revit appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
     "category": "REVIT",
     "categoryHits": [
       "revit"
@@ -314,129 +21,43 @@
       "ai"
     ],
     "sourceScore": 3,
-    "relevanceScore": 14.04,
-    "score": 16.38,
-    "freshnessScore": 2,
+    "relevanceScore": 12,
+    "score": 13,
+    "freshnessScore": 1,
     "relevant": true,
-    "xPostBody": "",
-    "japaneseSummary": "",
-    "bodyJa": ""
+    "titleJa": "Revit後継は「Revit」ではない—AIエージェントが描く次世代BIMの姿",
+    "bodyJa": "【背景】\nAutodeskのRevitは長年、BIM標準として圧倒的な地位を占めてきました。しかし近年の価格戦略の見直しと機能の複雑化により、設計事務所やゼネコンの中でも「Revit離れ」の気運が高まっています。同時に、クラウドネイティブなBIM代替ツールの開発が世界的に進行し、特にAI技術の成熟がBIM業界のプレイヤー構図を根本から変えようとしています。Snaptrude（本拠地インド）は、当初Revitの機能的な代替を目指していましたが、2024年以降、その戦略を大きく転換。AIエージェント技術に軸足を移すことで、従来のBIMアプリケーション設計そのものの再定義を試みています。\n\n【内容】\nSnaptrude最新版の最大の特徴は、Universal Graph Representationと呼ばれる統一的なグラフベースの建築データ表現です。建物を複数のノード（ビル単位から個別の部屋、壁、コンポーネント）とそれらの関係性で表現し、AI専用エージェントがこの関係性を直接解釈・操作できるようにしました。2025年には製品を4つの連携環境（Program、Design、BIM、Present）に再編成。その後、個別タスク向けの専門AIエージェントを導入し、2026年10月には建築・構造・MEP・ドキュメントの全分野にわたって計画実行できるUniversal Agentを搭載しました。このエージェントはマスターエージェントが実行計画を立案・承認後、複数の並列エージェントインスタンスを生成して業務を分散させ、結果を統合します。処理能力は2026年12月時点で約100の並列エージェント対応、今後1,000への拡張を計画しています。処理モードは「高速」と「標準」の2段階があり、単純作業は軽量モデルで、複雑なタスクは推論能力の高いモデルで実行することで効率性とスピードのバランスを取っています。\n\n【技術的ポイント】\n従来のRevitやGraphisoftといったデスクトップBIMツールは、単一の統合UIから複数の作業モジュール（設計、構造、MEP、ドキュメント生成）を制御する「BIMモノリス」構造でした。一方、Model Context Protocol（MCP）を用いた現在のAI統合アプローチ（例えばRevitに外部AIエージェントを接続する方式）は、既存アプリケーションのAPI制約と限定的なエージェント能力に拘束されています。これに対し、Snaptrdudeのグラフベース表現はAPIの制約を受けず、エージェントが建築データの全階層を直接参照・操作できるため、より複雑な多分野的な計画・生成が可能になります。さらにクラウド上でバイナリモデルデータをストリーミング処理することで、ピクセルベースの従来レンダリング方式よりも高速・低遅延を実現しています。設計者が待機状態に陥ることなく、AIエージェントと並行して独立した作業を続けられる点が、従来の「AIプロンプト待機」というUX課題を解決する設計になっています。\n\n【業界への影響】\nこのアプローチの普及は、グローバルなBIM市場の再構成を意味します。第一に、BIMツール選定の基準が「単体でいかに多くの機能を持つか」から「いかに効率的にAIと連携するか」へシフトします。Revitが30年以上かけて蓄積した複雑な機能体系も、AIエージェントが自動化・最適化する時代には、むしろその複雑性が負債になる可能性があります。第二に、マルチディシプリナリな（建築・構造・MEP融合的な）BIM生成が、AIエージェントの得意領域になることで、設計初期段階での意思決定品質が向上します。トレードオフ検証やコンセプト生成が数分単位で可能になれば、プロジェクトのリード時間短縮が実現します。第三に、小規模設計事務所やスタートアップがGralisoft、Trimble、Bentleyといった大手と機能的に対等な環境にアクセスできるようになり、業界の進入障壁が低下します。\n\n【日本への影響】\n日本市場において、この動きは複数の層で波紋を広げます。\n\n第一に、国土交通省が推進するBIM/CIMロードマップとの関連性です。国内では2026年度までに公共工事の一定規模案件へのBIM/CIM導入義務化が段階的に進んでいますが、現在の主流はRevitとAUTODESKエコシステムに依存しています。しかしクラウド型マルチエージェント基盤のツールが実務レベルで成熟すれば、発注者側（官公庁や大手ゼネコン）も複数のプラットフォーム選択肢を検討するインセンティブが生まれます。特に建築確認申請データの自動生成やIFC形式での自動エクスポートがAIエージェントで実現すれば、日本特有の行政手続き効率化に直結します。\n\n第二に、国内設計事務所・ゼネコンの実務ワークフロー革新です。日本の建設現場は「設計→施工」の厳格な工程分離と、各段階での膨大な手戻り修正を特徴としています。現在、多くの企業がRevitで設計案を作成後、ローカルでの手直しやエクセル・紙図面による指示出しを並行運用しているのが現実です。Snaptrude型のクラウドネイティブ・AIベース環境が導入されれば、異なる分野のチーム（意匠・構造・設備）がリアルタイムで同一データベース上で協働でき、変更波及を自動追跡できます。大林組、竹中工務店、福井コンピュータといった国内企業でも、同様のエージェント基盤への投資が増えると予想されます。ただし、日本市場での流通体制（Autodesk公式代理店経由のRevit購入が主流）やサポート体制の整備、日本語UIの対応がSnaptrude日本展開の課題になる可能性があります。\n\n【関連リンク・参考情報】\nSnaptrude公式ウェブサイト、AEC Magazine他BIM専門メディアの追跡記事、国土交通省BIM/CIMロードマップ最新版。",
+    "xPostBody": "🏗️ Revitに代わる次世代BIMが現れた。Snaptrude最新版はクラウドAIエージェントが建築・構造・MEP全領域で自動設計を展開。複数チームが同時に並列処理でき、待ち時間ゼロ。日本の確認申請業務もAIが自動化する時代がすぐ先にあります。 #Revit #BIM",
+    "japaneseSummary": "🏗️ Revitに代わる次世代BIMが現れた。Snaptrude最新版はクラウドAIエージェントが建築・構造・MEP全領域で自動設計を展開。複数チームが同時に並列処理でき、待ち時間ゼロ。日本の確認申請業務もAIが自動化する時代がすぐ先にあります。 #Revit #BIM"
   },
   {
-    "title": "Cityweft: from city models to geospatial infrastructure",
-    "link": "https://aecmag.com/geospatial/cityweft-from-city-models-to-geospatial-infrastructure",
+    "title": "Dalux Summit 2026: Building on independence",
+    "link": "https://aecmag.com/construction/dalux-summit-2026-building-on-independence",
     "source": "AEC Magazine",
-    "pubDate": "2026-12-08T07:18:12.000Z",
-    "summary": "Cityweft is turning surveys, contextual models, and GIS layers into ready-to-use assets for CAD/BIM The post Cityweft: from city models to geospatial infrastructure appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
+    "pubDate": "2026-12-08T07:26:37.000Z",
+    "summary": "Dalux is positioning itself as a pragmatic European alternative to US construction clouds The post Dalux Summit 2026: Building on independence appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
     "category": "BIM_ECOSYSTEM",
     "categoryHits": [
-      "bim",
-      "aec"
+      "aec",
+      "construction cloud"
     ],
     "allCategories": [
       "BIM_ECOSYSTEM"
     ],
     "keywordHits": [
-      "bim",
-      "aec"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 8.1,
-    "score": 9.9,
-    "freshnessScore": 2,
-    "relevant": true,
-    "xPostBody": "",
-    "japaneseSummary": "",
-    "bodyJa": ""
-  },
-  {
-    "title": "MEP a-go-go: building services automation",
-    "link": "https://aecmag.com/mep/mep-a-go-go-building-services-automation",
-    "source": "AEC Magazine",
-    "pubDate": "2026-12-08T07:17:40.000Z",
-    "summary": "Venture capital, autonomous agents and physics engines: we explore the explosion of building services automation The post MEP a-go-go: building services automation appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
-    "category": "BIM_ECOSYSTEM",
-    "categoryHits": [
-      "aec"
-    ],
-    "allCategories": [
-      "BIM_ECOSYSTEM",
-      "AI_DX"
-    ],
-    "keywordHits": [
       "aec",
-      "automation",
-      "agent"
+      "construction cloud"
     ],
     "sourceScore": 3,
-    "relevanceScore": 8.1,
-    "score": 9.9,
-    "freshnessScore": 2,
-    "relevant": true,
-    "xPostBody": "",
-    "japaneseSummary": "",
-    "bodyJa": ""
-  },
-  {
-    "title": "AEC Magazine November / December 2026",
-    "link": "https://aecmag.com/technology/aec-magazine-november-december-2026",
-    "source": "AEC Magazine",
-    "pubDate": "2026-12-03T07:54:51.000Z",
-    "summary": "The explosion of MEP automation, managing risk for AI, future BIM tools and workflows and lots more. The post AEC Magazine November / December 2026 appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-11T03:58:17.476Z",
-    "category": "BIM_AI",
-    "categoryHits": [
-      "bim",
-      "ai"
-    ],
-    "allCategories": [
-      "BIM_ECOSYSTEM",
-      "AI_DX",
-      "BIM_AI"
-    ],
-    "keywordHits": [
-      "bim",
-      "aec",
-      "automation",
-      "ai",
-      "workflow"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 13,
-    "score": 13,
-    "freshnessScore": 0,
-    "relevant": true,
-    "xPostBody": "",
-    "japaneseSummary": "",
-    "bodyJa": ""
-  },
-  {
-    "title": "Immersed Tunnel Final Project Plan voting results",
-    "link": "https://www.buildingsmart.org/immersed-tunnel-final-project-plan-voting-results",
-    "source": "buildingSMART International",
-    "pubDate": "2026-11-26T17:10:41.000Z",
-    "summary": "Report: LinkOutcome report: Link The Immersed Tunnel final project plan voting has closed. The results were:YES 18NO 2Pass rate 90% The project is therefore approved to progress into the Development… The post Immersed Tunnel Final Project Plan voting results appeared first on buildingSMART International.",
-    "fetchedAt": "2026-12-11T03:58:14.098Z",
-    "category": "IFC",
-    "categoryHits": [
-      "buildingsmart"
-    ],
-    "allCategories": [
-      "IFC"
-    ],
-    "keywordHits": [
-      "buildingsmart"
-    ],
-    "sourceScore": 4,
     "relevanceScore": 9,
-    "score": 9,
-    "freshnessScore": 0,
+    "score": 10,
+    "freshnessScore": 1,
     "relevant": true,
-    "xPostBody": "",
-    "japaneseSummary": "",
-    "bodyJa": ""
+    "titleJa": "独立系デンマーク企業Daluxが3000人を集結、欧米クラウドに対抗するBIM・建設プラットフォームを拡張",
+    "bodyJa": "【背景】\n建設DXプラットフォーム市場は、AutodeskやProcoreなど米国大手クラウド企業による寡占化が進む一方で、ヨーロッパ市場では独立系ベンダーの活躍の場がある。特にモバイル・BIMビューア、コモンデータ環境（CDE）、現場管理ツールなど機能別の統合プラットフォーム構想は、単一企業による「オールインワン」戦略の代替案として注目されている。Daluxは2005年にデンマークで創業され、当初はモバイルデバイスでの複雑なBIMモデル・2D図面の表示を課題として取り組んできた。同社は外部投資家を持たない独立経営体制を保ち、今年のサミットで過去3年で参加者数が1000人から3000人へと3倍増加するなど、ヨーロッパ域内での存在感が急速に高まっている。\n\n【内容】\nDalux Summit 2026ではデンマークの首都コペンハーゲンに3000人の建設専門家が集結し、同社は2.1百万ユーザーを保有する「ヨーロッパ最大級の独立系建設ソフトウェアベンダー」として位置づけられた。現在、世界70拠点を運営し、過去10年で約2か月ごとに1拠点を新設するペースで展開している。製品ポートフォリオには、モバイルBIMビューア（4.3百万ダウンロード実績）、コモンデータ環境「Dalux Box」、現場管理・検査向け「Dalux Field」、360度現場画像キャプチャー「Dalux SiteWalk」、土木プロジェクト向け「Dalux InfraField」、入札管理「Tender」、引き渡し・ファシリティマネジメント向けツールが含まれる。今回のカンファレンスでは、BIM連携、自動図面生成、測量・ジオマティクス、原価管理などの機能拡張が発表され、実装方法やタイミングは開発中とされた。\n\n【技術的ポイント】\nDaluxは2020年から計算機ビジョン技術を応用して、360度現場写真から自動的に人物検出とプライバシーマスキングを実装してきた実績を持つ。さらに現場画像のハザード検出AIエージェント、ドキュメント検索用の会話型アシスタント機能も導入済みである。今回新たに「Dalux AI Platform」として、AIモデル・プロジェクトデータ・ツール・ガバナンスルールを一元化する戦略を明示した。設計上の特徴は、既存プロジェクト権限体系を尊重し、ユーザーが閲覧権限を持つ文書ベースのAI結果のみを表示する仕組みである。またGDPRコンプライアンス、ISO セキュリティ規格への準拠、ヨーロッパ域内へのデータ保持を重視する設計になっており、米国クラウドとの差別化要因となっている。ただし、AI処理の実行場所が明確でない点など、解明が必要な技術仕様が残存する。\n\n【業界への影響】\nDaluxの成長と独立系ビジネスモデルは、グローバル建設DX市場における米国クラウド一極集中への問題提起となる。AutodeskはRevitとAutodesk Formaの統合を推進し、Procoreは北米・EMEA・APAC全域での拡張を加速させている一方で、Daluxは「実用性重視」「顧客言語・地域ルール対応」「長期的なプロダクト開発」という独自の価値提案で対抗している。独立経営による意思決定速度の柔軟性、営業インセンティブなしの顧客本位主義、創業者兄弟による毎週月曜朝9時のロードマップ議論という透明性も、エンタープライズ顧客の信頼を獲得している。ヨーロッパのゼネコン、設計事務所、PM企業にとって、ローカライズされた機能、言語サポート、GDPR確保といったDaluxのアプローチは、単なる「米国代替品」ではなく、プロジェクト特性に応じた選択肢としての価値が高まっている。\n\n【日本への影響】\n日本市場ではDaluxの認知度は国内BIM・建設DXプラットフォーム（GLOOBE、COMARCなど）と比較して限定的であるが、今回のサミット規模拡大は、欧州標準を基準とした建設ソフトウェアの国際的競争力を示唆している。国土交通省が推進するCIM・BIMロードマップでは、オープンデータ標準（IFC）とベンダー依存性の低減を重視する方針が示されており、Daluxの独立系プラットフォーム戦略はこの政策方向と親和性がある。ただし、日本の建設業界は施工者と設計者の役割分離、確認申請の書類要件、工事注文書・請負書の標準書式など、ヨーロッパと異なる商習慣が根強く、Daluxが日本市場参入を本格化させるには、大林組、竹中工務店、福井コンピュータなど国内大手との統合連携が不可欠となる。現在、Daluxの日本支社規模や代理店体制は限定的であり、言語対応、カスタマイズコスト、現地サポート体制の構築が導入拡大の課題と考えられる。\n",
+    "xPostBody": "🏗️ ヨーロッパの独立系建設SaaS企業Daluxが3000人を集結するサミット開催。AutodeskやProcoreに対抗する「実用第一」「GDPR重視」「顧客言語対応」の戦略が、米国クラウド一極化への問題提起となっています。日本の建設DXプラットフォーム戦略にも示唆的。 #BIM #建設DX",
+    "japaneseSummary": "🏗️ ヨーロッパの独立系建設SaaS企業Daluxが3000人を集結するサミット開催。AutodeskやProcoreに対抗する「実用第一」「GDPR重視」「顧客言語対応」の戦略が、米国クラウド一極化への問題提起となっています。日本の建設DXプラットフォーム戦略にも示唆的。 #BIM #建設DX"
   },
   {
     "title": "HIRS Station Final Project Plan voting results",
@@ -444,7 +65,7 @@
     "source": "buildingSMART International",
     "pubDate": "2026-11-26T17:10:33.000Z",
     "summary": "Report: Link The vote on the High Interoperability Railway Stations final project plan has closed. The results were:YES 27NO 0This project is therefore approved to proceed into the development phase.Comments… The post HIRS Station Final Project Plan voting results appeared first on buildingSMART International.",
-    "fetchedAt": "2026-12-11T03:58:14.098Z",
+    "fetchedAt": "2026-12-14T02:14:16.936Z",
     "category": "IFC",
     "categoryHits": [
       "buildingsmart"
@@ -461,9 +82,63 @@
     "score": 11,
     "freshnessScore": 0,
     "relevant": true,
+    "titleJa": "鉄道駅の相互運用性標準「HIRS」が開発フェーズへ—buildingSMART国際投票で満場承認",
+    "bodyJa": "【背景】\n建設・インフラ業界におけるIFC（Industry Foundation Classes）やBIMの国際標準化を推進するbuildingSMART International（旧International Alliance for Interoperability）は、業界の複雑な相互運用性課題を段階的に解決するため、各分野向けの専門プロジェクトを展開しています。鉄道駅施設は、設計・施工・運営・保守に至るまで多様なステークホルダーが関わり、各者が独自のデータモデルやシステムを使用しているため、情報共有の障壁が大きいという課題がありました。こうした背景から、鉄道駅施設に特化した相互運用性標準の開発が企画されました。\n\n【内容】\nHIRS（High Interoperability Railway Stations）Station Final Project Planは、鉄道駅の設計・施工・運営におけるBIMデータの相互運用性を高めるための国際標準化プロジェクトです。buildingSMART Internationalの投票により、YES票27票、NO票0票で満場一致の承認を得ました。このプロジェクトは、単なるIFC拡張にとどまらず、鉄道駅固有の要件（プラットフォーム、線路、駅舎構造、旅客施設等）をカバーするデータ仕様の開発を目指しています。開発フェーズへの移行により、実際のスキーマ定義、テストケース作成、業界パイロット実装が進められることになります。\n\n【技術的ポイント】\nHIRSプロジェクトは、既存のIFC仕様（IFC2x3、IFC4、IFC4.4など）をベースに、鉄道駅特有のエンティティ（駅舎、改札、プラットフォーム、線路配置、設備システム等）を新規定義または拡張する予定です。これはbuildingSMART Internationalが実施してきた他業界のプロジェクト（例えば橋梁向けのプロジェクト等）と同様のアプローチですが、鉄道駅の複雑さと運営側の要件（例えばアセットマネジメント、保全管理）の統合は技術的に高度な課題となります。設計段階での3Dモデル情報が、施工段階では施工管理システム（4D管理）に、運営段階ではFM（ファシリティマネジメント）システムにシームレスに連携する仕組みの構築が焦点になるでしょう。\n\n【業界への影響】\n鉄道駅は国民の重要なインフラであり、グローバルには欧州の鉄道網、北米の駅舎、アジアの高速鉄道網など大規模プロジェクトが相次いでいます。HRISの標準化は、異なる国・地域の設計事務所、ゼネコン、鉄道事業者、設備メーカーが同じデータ言語で協働するための基盤となります。特に国際的なコンソーシアムプロジェクトでは、各者が独自フォーマットでの翻訳作業に費やしていたコストと時間を削減でき、設計品質向上と工程短縮につながると期待されています。また、既存駅の更新・リノベーション時にも、現況データのデジタル化とBIM化が加速する可能性があります。\n\n【日本への影響】\n日本は世界でも有数の高度な鉄道インフラを有する国であり、JR各社、私鉄、鉄道総合技術研究所など、鉄道BIM推進の実績があります。国土交通省のBIM/CIMロードマップでも鉄道インフラはBIM活用の重点分野とされており、HRISの標準化は日本の鉄道業界にとって国際的な位置づけを強化する機会になります。一方で、日本の鉄道設計には、緻密な施工ルール、各鉄道事業者独自の基準・マニュアル、地域密着型の保全体制など、海外とは異なる商習慣が根深く存在します。HIRS開発フェーズでは、日本の大手ゼネコン（清水建設、大林組、竹中工務店等）、設計事務所、福井コンピュータなどBIM関連企業が、国際ワーキンググループに参加し、日本の実務要件を標準仕様に反映させることが重要になります。また、日本国内の鉄道駅BIMプロジェクト（例えば空港鉄道、新幹線駅舎など）において、HRISドラフト仕様を先行試験導入し、実装可能性を検証する取り組みが求められるでしょう。\n",
+    "xPostBody": "🚄 鉄道駅のBIM国際標準化が大きく前進。buildingSMART Internationalが「HIRS（High Interoperability Railway Stations）」プロジェクトを満場承認。設計・施工・運営全段階でのデータ相互運用が実現へ。日本の高度な鉄道技術が国際標準にどう組み込まれるか、次の展開に注目です。 #IFC #BIM",
+    "japaneseSummary": "🚄 鉄道駅のBIM国際標準化が大きく前進。buildingSMART Internationalが「HIRS（High Interoperability Railway Stations）」プロジェクトを満場承認。設計・施工・運営全段階でのデータ相互運用が実現へ。日本の高度な鉄道技術が国際標準にどう組み込まれるか、次の展開に注目です。 #IFC #BIM"
+  },
+  {
+    "title": "[国交省BIM] 第26回建築BIM環境整備部会を12月15日に開催します。",
+    "link": "https://www.mlit.go.jp/jutakukentiku/build/jutakukentiku_house_tk_000241.html",
+    "pubDate": "2026-12-11T00:00:00.000Z",
+    "summary": "第26回建築BIM環境整備部会を12月15日に開催します。",
+    "source": "国土交通省 建築BIM推進会議",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "bim"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "bim"
+    ],
+    "sourceScore": 5,
+    "relevanceScore": 8,
+    "score": 9,
+    "freshnessScore": 1,
+    "relevant": true,
+    "titleJa": "BIMデータ審査制度、いよいよ導入段階へ――国交省が12月部会で進捗報告",
+    "bodyJa": "【背景】\n日本の建築確認申請・検査プロセスのデジタル化は、国土交通省が2020年に策定した「建築BIM推進会議」の基本戦略として進められてきました。従来、紙図面や2D CADデータで行われてきた意匠・構造・設備の確認検査業務を、BIMデータを活用して効率化・高度化させることが目標です。第26回建築BIM環境整備部会の開催予定は、この政策が大きな転換点を迎えたことを示しています。同部会は2016年の初開催以来、約8年間にわたって標準化・実装化の議論を重ねてきた推進母体であり、各開催時期は必ず業界の重要なマイルストーンと連動しています。今回は「BIMデータ審査導入に向けた取組」が主要議題となることから、実運用段階への移行が目前に迫っていることが読み取れます。\n\n【内容】\n12月15日（令和8年）に開催される第26回部会では、二つの核心的な報告事項が予定されています。第一は「BIMデータ審査導入に向けた取組の報告」です。これは建築確認申請時にBIMモデルそのものを審査対象として受け付け、自動チェックツールやAI判定を組み合わせた新型の審査流程を、実際にどの自治体・確認検査機関で、いつから試行・本格導入するか、その準備状況を関係者に周知するステップです。第二は「BIMデータ等の標準化に向けた取組の報告」で、IFC形式のデータ互換性、属性情報の統一仕様、日本固有の法令・施工ルールへの対応方法などが議論される見通しです。開催方式はZoom Webセミナー形式で、傍聴も受け付けられます。これにより、設計事務所・ゼネコン・サブコン・確認検査機関・自治体など関係業界全体が最新情報を同時共有できる体制が確保されています。\n\n【技術的ポイント】\nBIMデータ審査導入の技術的な課題は、単にIFC形式の受け渡し以上に複雑です。日本の建築基準法に基づく審査には、一般構法・木造・鉄骨造・RC造・各種混構造など多様な構法について、細部の寸法・材料・施工方法が確認検査機関の経験則と照合される必要があります。従来の2D図面では「図面作成者の想定する内容を読み取る」という直感的プロセスでしたが、BIMモデルではこれをルールベースのアルゴリズムに落とし込む必要があります。同時に、既存BIMツール（Revit、Archicad、GLOOBE、Rebro等）から生成されるIFCの質と一貫性、ローカライズ属性（日本特有の建具サイズ規格、耐火構造の仕様記述方法等）の扱い、3D幾何学的な検証と法的解釈の分離といった技術的分離が求められます。第26回部会での「標準化に向けた取組報告」は、これらの技術的ハードルをいかに業界標準化できるかという、極めて専門的で困難な調整の現在地を示すものです。\n\n【業界への影響】\nグローバルに見ると、オーストラリア・シンガポール・韓国などでは既にBIMベースの建築確認制度が試行・運用段階にあり、日本は国際的な遅れを取り戻す局面に入っています。本部会での導入報告が実現されれば、設計・施工・確認検査のワークフロー全体が劇的に変わります。具体的には、設計段階でのBIMモデル品質基準が法的拘束力を持つようになり、コンプライアンス監査がリアルタイム化されます。また、ゼネコン・サブコンの施工図段階でも、確認検査機関への事前チェック（プレチェック）がデータドリブンで可能になり、確認期間の短縮と申請誤り の大幅削減が期待されます。一方、小規模な設計事務所やゼネコンにとっては、BIMツール導入・人材育成・データ管理体制の構築という新たな投資が必須となり、業界内の二極化リスクも懸念されています。\n\n【日本への影響】\n国土交通省は「建築BIM推進会議」（2020年発足）で2025年度までにBIM活用に向けた環境整備完了を掲げており、第26回部会はその最終段階に該当します。これまでの25回の部会を通じて、IFC-JSON形式への日本語属性追加、確認検査機関向けのBIMデータ検証ガイドライン、地方自治体向けの導入手順書などが順次策定されてきました。今回の報告内容は、今後の国内確認申請業務全体のデジタル化スケジュール（例：2026年以降の段階的義務化）に直結する重要な指標となります。また、日本市場のBIM関連ソフトウェア産業にも波及効果があります。Revit・Archicad・福井コンピュータのGLOOBEなどの国内導入実績は既に高まっていますが、今後は「日本の建築基準法対応」「確認検査機関への推奨ツール認定」というステータスが商品競争力を大きく左右するようになります。さらに、設計事務所・ゼネコンの実務ワークフローでは、従来の2D図面主体から3D BIMモデル中心への転換が、確認申請という法的義務を通じて実質的に強制される形となり、業界全体のスキルアップ需要が急増することが予想されます。\n",
+    "xPostBody": "🏗️ 国交省、12月15日にBIMデータ審査導入に向けた進捗を報告。日本の建築確認申請がいよいよBIMモデルベースに移行する動きが加速します。設計事務所・ゼネコン必見のターニングポイント。 #BIM #建設DX",
+    "japaneseSummary": "🏗️ 国交省、12月15日にBIMデータ審査導入に向けた進捗を報告。日本の建築確認申請がいよいよBIMモデルベースに移行する動きが加速します。設計事務所・ゼネコン必見のターニングポイント。 #BIM #建設DX"
+  },
+  {
+    "title": "Immersed Tunnel Final Project Plan voting results",
+    "link": "https://www.buildingsmart.org/immersed-tunnel-final-project-plan-voting-results",
+    "source": "buildingSMART International",
+    "pubDate": "2026-11-26T17:10:41.000Z",
+    "summary": "Report: LinkOutcome report: Link The Immersed Tunnel final project plan voting has closed. The results were:YES 18NO 2Pass rate 90% The project is therefore approved to progress into the Development… The post Immersed Tunnel Final Project Plan voting results appeared first on buildingSMART International.",
+    "fetchedAt": "2026-12-14T02:14:16.936Z",
+    "category": "IFC",
+    "categoryHits": [
+      "buildingsmart"
+    ],
+    "allCategories": [
+      "IFC"
+    ],
+    "keywordHits": [
+      "buildingsmart"
+    ],
+    "sourceScore": 4,
+    "relevanceScore": 9,
+    "score": 9,
+    "freshnessScore": 0,
+    "relevant": false,
     "xPostBody": "",
     "japaneseSummary": "",
-    "bodyJa": ""
+    "bodyJa": "",
+    "titleJa": ""
   },
   {
     "title": "グラフィソフト、Archicadを中心とした2026年製品ポートフォリオを発表",
@@ -471,7 +146,7 @@
     "source": "グラフィソフトジャパン（PR TIMES）",
     "pubDate": "2026-10-13T04:04:18.000Z",
     "summary": "[グラフィソフトジャパン株式会社] [画像1: https://prtimes.jp/i/47988/28/resize/d47988-28-156da3c40bdb3ca05f79-0.jpg ] BIMソフトウェア開発のリーディングカンパニーであるグラフィソフトは、本日、Archicadを中心とした2026年製品ポートフォ...",
-    "fetchedAt": "2026-12-11T03:58:12.563Z",
+    "fetchedAt": "2026-12-14T02:14:15.685Z",
     "category": "ARCHICAD",
     "categoryHits": [
       "archicad"
@@ -489,6 +164,226 @@
     "score": 12,
     "freshnessScore": 0,
     "relevant": true,
+    "titleJa": "Archicad 2026、AI設計支援とダークモード搭載で日本の設計現場へ",
+    "bodyJa": "【背景】\n日本の建設業界は深刻な人材不足と業務複雑化に直面しており、設計品質の向上と効率化の両立が急務となっています。国土交通省が推進するBIM/CIMロードマップでも、2025年までに公共事業でのBIM標準化が目標とされており、民間企業もBIM導入を加速させています。一方、設計事務所やゼネコンの実務者からは「BIM運用に必要な時間が増加している」という課題が指摘されており、AIを活用した業務効率化への期待が高まっていました。Graphisoftは、このような市場ニーズに対応すべく、Archicadの年次アップデートを通じて、設計者の創造的業務への集中を支援する「Design Intelligence Strategy」を展開しています。\n\n【内容】\nGraphisoftが発表した2026年製品ポートフォリオの中核はArchicadの大型アップデートです。主な新機能として、Windows版ダークモード対応、複数階にまたがる壁の表示機能改善、ドキュメント作成機能強化、Project Info管理機能刷新、Navigatorのカスタマイズ対応、図面ラベル機能拡張が搭載されます。これらは一見、UI/UXの改善に見えますが、実際には日々の設計業務で膨大な時間を消費するメタタスク（ドキュメント管理、レイヤー整理、ラベル作成等）を効率化し、設計に充てる時間を増やすという戦略的なアプローチです。さらに、MEP Designer（設備設計ツール）についても、BIMデータ活用や可視化機能、AI連携機能が強化され、建築設計者との協業効率が向上します。AI機能については、今後Nemetschek Creatorという新しいクラウドプラットフォームを提供予定で、初期計画段階における事業性・持続可能性検討を支援し、コンセプト段階からBIMへと設計意図をシームレスに繋げる仕組みを実現します。また、AI VisualizerやAI Assistantも進化させられ、設計検討やナレッジ活用がより効率的になる予定です。サブスクリプションラインアップも拡充され、ユーザーの業務規模や成長段階に応じた柔軟な選択肢が用意されています。\n\n【技術的ポイント】\nArchicadは元々、IFC標準に準拠し、Revitと異なる設計哲学（パラメトリック・インテリジェンス・モデル）を採用している製品です。2026年アップデートで注目すべきは、単なるUI改善ではなく、AIによる自動化と既存のパラメトリック機能の統合です。Project Info管理機能の刷新は、メタデータの自動抽出・管理をAIが支援することを示唆しており、これにより確認申請資料の自動生成精度が向上する可能性があります。MEP DesignerのAI連携機能強化も、機械学習を使用した設備系統の自動提案や衝突検出の予測的改善を意味するものと考えられます。Nemetschek Creatorのクラウドベース設計は、ローカルBIMからクラウドネイティブ環境への段階的な移行を見据えた戦略で、従来のRevitやArchicadの単独運用ではなく、プロジェクト初期段階から複数ステークホルダーの協業環境を前提とした構造になっています。技術的には、IFC互換性の維持と同時にGraphisoft独自の知的財産（パラメトリックエンジン、AIモデル）の融合を目指しているものと評価できます。\n\n【業界への影響】\n本発表は、グローバルなBIM市場における「AI統合時代の本格的な幕開け」を示しています。Autodesk Revitが長らく占有していた日本市場でも、AI機能の充実によってArchicadの競争力が強化されました。特に、設備設計との協業強化は、大型プロジェクトにおける多職種間の情報共有の効率化を大きく改善します。これにより、従来は外部の施工図会社やMEP専門家に頼っていた業務フローが、設計事務所内での統合的な運用へシフトする可能性があります。クラウドベースのNemetschek Creatorは、初期計画段階における意思決定の質を向上させることで、後続工程での設計変更を削減し、プロジェクト全体のコスト・工期削減に貢献するでしょう。また、Windows版ダークモード対応は一見マイナーに見えますが、長時間のBIM作業による目の疲れ軽減は、設計生産性の向上に直結します。サブスクリプション拡充による柔軟な価格体系は、中小設計事務所のBIM導入ハードルを下げ、市場全体のBIM採用率向上をもたらすと予想されます。\n\n【日本への影響】\n日本市場における影響は、複数の層面から分析する必要があります。まず、国土交通省が主導するBIM/CIMロードマップとの関係を考慮すると、本アップデートは2024年の「建築物のBIM標準」や「確認申請BIM活用」の実装段階に完全に合致しています。Project Info管理機能の刷新は、日本特有の確認申請書類（別紙第一など）との整合性を高めるもので、将来的にはArchicadから直接申請資料を生成することが可能になる見通しがあります。次に、国内市場での製品取り扱いを見ると、グラフィソフトジャパンは過去5年間で急速に成長し、大手ゼネコンや中堅設計事務所への導入が進んでいます。本アップデートはこの成長を加速させるものと予想されますが、依然としてRevitの圧倒的シェアに対抗するには、国内サポート体制（特に確認申請ワークフローへの対応や施工図連携）の強化が不可欠です。第三に、国内競合製品や既存ワークフローとの整合性が重要です。日本国内ではGLOOBEやその他のクラウド型BIMプラットフォームも登場していますが、Archicadの強みは大規模複雑プロジェクトに対応する高機能性と、Revitからの移行をサポートするIFC互換性にあります。今回のAI機能強化は、これまで手作業に頼っていた図面レビューや干渉チェックを自動化し、日本の施工図文化との融合を促進する可能性を持っています。最後に、導入時の論点として、日本の設計事務所・ゼネコンの人材スキルが挙げられます。AIアシスタント機能を有効活用するには、単なるソフト操作スキルだけでなく、設計意図の適切なプロンプト入力やAI提案の批判的評価が必要です。グラフィソフトジャパンが10月15日に開催予定の「IGNITE Japan 2026」では、実務者による実践事例やライブデモを通じて、こうした新機能の実装レベルでの知見を提供する予定であり、国内での円滑な導入を支援する姿勢を示しています。\n",
+    "xPostBody": "🏗️ Graphisoftが2026年Archicadで大型AI機能を投入。Windows版ダークモード、設備設計AI連携、Project Info自動管理で、設計者が創造業務に集中できる環境へ。国内確認申請との連携強化も見込まれ、日本市場でのRevit対抗馬としての存在感がさらに高まります。 #Archicad #BIM",
+    "japaneseSummary": "🏗️ Graphisoftが2026年Archicadで大型AI機能を投入。Windows版ダークモード、設備設計AI連携、Project Info自動管理で、設計者が創造業務に集中できる環境へ。国内確認申請との連携強化も見込まれ、日本市場でのRevit対抗馬としての存在感がさらに高まります。 #Archicad #BIM"
+  },
+  {
+    "title": "Cityweft: from city models to geospatial infrastructure",
+    "link": "https://aecmag.com/geospatial/cityweft-from-city-models-to-geospatial-infrastructure",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-08T07:18:12.000Z",
+    "summary": "Cityweft is turning surveys, contextual models, and GIS layers into ready-to-use assets for CAD/BIM The post Cityweft: from city models to geospatial infrastructure appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "bim",
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "bim",
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 9,
+    "score": 10,
+    "freshnessScore": 1,
+    "relevant": true,
+    "xPostBody": "",
+    "japaneseSummary": "",
+    "bodyJa": ""
+  },
+  {
+    "title": "MEP a-go-go: building services automation",
+    "link": "https://aecmag.com/mep/mep-a-go-go-building-services-automation",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-08T07:17:40.000Z",
+    "summary": "Venture capital, autonomous agents and physics engines: we explore the explosion of building services automation The post MEP a-go-go: building services automation appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM",
+      "AI_DX"
+    ],
+    "keywordHits": [
+      "aec",
+      "automation",
+      "agent"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 9,
+    "score": 10,
+    "freshnessScore": 1,
+    "relevant": true,
+    "xPostBody": "",
+    "japaneseSummary": "",
+    "bodyJa": ""
+  },
+  {
+    "title": "HP expands AI workstation range and builds out MCP CAD skills",
+    "link": "https://aecmag.com/workstations/hp-expands-ai-workstation-range-and-builds-out-mcp-cad-skills",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-09T18:45:36.000Z",
+    "summary": "HP Z2 Mini G3a and HP ZBook Ultra G3a 16-inch offer up to 160 GB to the GPU to run CAD, LLMs, and MCP server on single device The post HP expands AI workstation range and builds out MCP CAD skills appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM",
+      "AI_DX"
+    ],
+    "keywordHits": [
+      "aec",
+      "ai"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 7,
+    "score": 8,
+    "freshnessScore": 1,
+    "relevant": true,
+    "xPostBody": "",
+    "japaneseSummary": "",
+    "bodyJa": ""
+  },
+  {
+    "title": "Buildots takes construction intelligence enterprise-wide",
+    "link": "https://aecmag.com/construction/buildots-takes-construction-intelligence-enterprise-wide",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-08T08:42:00.000Z",
+    "summary": "New platform provides an AI-ready data backbone for portfolio-wide performance benchmarking, schedule validation and construction intelligence The post Buildots takes construction intelligence enterprise-wide appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM",
+      "AI_DX"
+    ],
+    "keywordHits": [
+      "aec",
+      "ai"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 7,
+    "score": 8,
+    "freshnessScore": 1,
+    "relevant": true,
+    "xPostBody": "",
+    "japaneseSummary": "",
+    "bodyJa": ""
+  },
+  {
+    "title": "AI is becoming business as usual. Is risk management keeping up?",
+    "link": "https://aecmag.com/ai/ai-is-becoming-business-as-usual-is-our-risk-management-keeping-up",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-08T07:31:56.000Z",
+    "summary": "The AEC industry is rapidly embracing AI, but are contracts, governance, professional judgement & risk management keeping up? The post AI is becoming business as usual. Is risk management keeping up? appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM",
+      "AI_DX"
+    ],
+    "keywordHits": [
+      "aec",
+      "ai"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 7,
+    "score": 8,
+    "freshnessScore": 1,
+    "relevant": true,
+    "xPostBody": "",
+    "japaneseSummary": "",
+    "bodyJa": ""
+  },
+  {
+    "title": "HP expands range of Build Workspace connected printers",
+    "link": "https://aecmag.com/hardware/hp-expands-range-of-build-workspace-connected-printers",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-09T18:45:46.000Z",
+    "summary": "New Build Connected Edition MFPs deliver on-device app to help bring print and digital drawings closer together The post HP expands range of Build Workspace connected printers appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 7,
+    "freshnessScore": 1,
+    "relevant": true,
+    "xPostBody": "",
+    "japaneseSummary": "",
+    "bodyJa": ""
+  },
+  {
+    "title": "The one-man geometry kernel",
+    "link": "https://aecmag.com/cad/the-one-man-geometry-kernel",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-09T09:58:11.000Z",
+    "summary": "John Bacus has built an open-source, exact-surface geometry kernel for architecture called the Commonplace Kernel The post The one-man geometry kernel appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 7,
+    "freshnessScore": 1,
+    "relevant": true,
+    "xPostBody": "",
+    "japaneseSummary": "",
+    "bodyJa": ""
+  },
+  {
+    "title": "NXT Activate announces first cohort of AEC startups",
+    "link": "https://aecmag.com/business/nxt-activate-announces-first-cohort-of-aec-startups",
+    "source": "AEC Magazine",
+    "pubDate": "2026-12-03T14:00:41.000Z",
+    "summary": "Seven early-stage AEC software developers have each received $100,000 from NXT Activate, the accelerator born out of AEC Magazine’s NXT BLD / NXT DEV event and backed by an initial $3 million commitment from Bentley Ventures. Selected from more than 100 applications, the inaugural cohort reflects the breadth of independent software development now taking place The post NXT Activate announces first cohort of AEC startups appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0,
+    "relevant": true,
     "xPostBody": "",
     "japaneseSummary": "",
     "bodyJa": ""
@@ -499,7 +394,7 @@
     "source": "buildingSMART International",
     "pubDate": "2026-09-22T10:10:39.000Z",
     "summary": "Vote closing date: 13 Nov 2026Report: Link This project investigates how openBIM can support high and medium voltage power transmission and distribution infrastructure across the asset lifecycle. It will develop… The post High & Medium Voltage Power transmission & distribution Project Plan out for voting. appeared first on buildingSMART International.",
-    "fetchedAt": "2026-12-11T03:58:14.098Z",
+    "fetchedAt": "2026-12-14T02:14:16.936Z",
     "category": "IFC",
     "categoryHits": [
       "openbim",
@@ -515,6 +410,318 @@
     "sourceScore": 4,
     "relevanceScore": 14,
     "score": 14,
+    "freshnessScore": 0,
+    "relevant": true,
+    "xPostBody": "",
+    "japaneseSummary": "",
+    "bodyJa": ""
+  },
+  {
+    "title": "Ricoh launches resilient 360° camera for construction",
+    "link": "https://aecmag.com/reality-capture-modelling/ricoh-launches-resilient-360-construction-camera",
+    "source": "AEC Magazine",
+    "pubDate": "2026-11-16T08:57:29.000Z",
+    "summary": "Ricoh Theta A1 combines dust and water protection and improved image quality The post Ricoh launches resilient 360° camera for construction appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0,
+    "relevant": true,
+    "xPostBody": "",
+    "japaneseSummary": "",
+    "bodyJa": ""
+  },
+  {
+    "title": "Matterport embraces point clouds",
+    "link": "https://aecmag.com/reality-capture-modelling/matterport-embraces-point-clouds",
+    "source": "AEC Magazine",
+    "pubDate": "2026-10-11T08:00:28.000Z",
+    "summary": "Matterport Point Cloud Import enables firms to bring registered E57 files into Matterport's cloud platform The post Matterport embraces point clouds appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0,
+    "relevant": true,
+    "xPostBody": "",
+    "japaneseSummary": "",
+    "bodyJa": ""
+  },
+  {
+    "title": "Hexagon to acquire Rocscience for $535m",
+    "link": "https://aecmag.com/news/hexagon-to-acquire-rocscience-for-535m",
+    "source": "AEC Magazine",
+    "pubDate": "2026-10-11T07:34:06.000Z",
+    "summary": "Deal aims to connect geotechnical simulation with live monitoring data across infrastructure and mining projects The post Hexagon to acquire Rocscience for $535m appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0,
+    "relevant": true,
+    "xPostBody": "",
+    "japaneseSummary": "",
+    "bodyJa": ""
+  },
+  {
+    "title": "Ten conceptual designs before lunch…",
+    "link": "https://aecmag.com/cad/ten-conceptual-designs-before-lunch",
+    "source": "AEC Magazine",
+    "pubDate": "2026-10-22T18:34:19.000Z",
+    "summary": "Why automating the production of drawings is only the beginning of the prize The post Ten conceptual designs before lunch… appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0,
+    "relevant": true,
+    "xPostBody": "",
+    "japaneseSummary": "",
+    "bodyJa": ""
+  },
+  {
+    "title": "Faro launches Focus i.1 laser scanners",
+    "link": "https://aecmag.com/reality-capture-modelling/faro-launches-focus-i-1-laser-scanners",
+    "source": "AEC Magazine",
+    "pubDate": "2026-10-07T11:28:30.000Z",
+    "summary": "Scanners promise faster colourised scanning, while mobile capture package aims to bring reality capture to a wider audience The post Faro launches Focus i.1 laser scanners appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0,
+    "relevant": true,
+    "xPostBody": "",
+    "japaneseSummary": "",
+    "bodyJa": ""
+  },
+  {
+    "title": "XGrids unveils Lixel L3 spatial scanner",
+    "link": "https://aecmag.com/reality-capture-modelling/xgrids-unveils-lixel-l3-spatial-scanner",
+    "source": "AEC Magazine",
+    "pubDate": "2026-10-07T10:50:35.000Z",
+    "summary": "Handheld device can capture true-colour point clouds, detailed meshes and photorealistic gaussian splats The post XGrids unveils Lixel L3 spatial scanner appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0,
+    "relevant": true,
+    "xPostBody": "",
+    "japaneseSummary": "",
+    "bodyJa": ""
+  },
+  {
+    "title": "Cupix moves beyond construction into operations",
+    "link": "https://aecmag.com/reality-capture-modelling/cupix-moves-beyond-construction-into-operations",
+    "source": "AEC Magazine",
+    "pubDate": "2026-10-05T14:44:07.000Z",
+    "summary": "CupixWorks 5.0 links reality, project and asset data to create “Enterprise Spatial Intelligence” The post Cupix moves beyond construction into operations appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0,
+    "relevant": true,
+    "xPostBody": "",
+    "japaneseSummary": "",
+    "bodyJa": ""
+  },
+  {
+    "title": "Maxon automates Cinema 4D with MCP Server",
+    "link": "https://aecmag.com/visualisation/maxon-automates-cinema-4d-with-mcp-server",
+    "source": "AEC Magazine",
+    "pubDate": "2026-09-30T13:43:06.000Z",
+    "summary": "Enables artists to hand off repetitive, procedural, and iterative tasks The post Maxon automates Cinema 4D with MCP Server appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0,
+    "relevant": true,
+    "xPostBody": "",
+    "japaneseSummary": "",
+    "bodyJa": ""
+  },
+  {
+    "title": "Meta unveils lightweight VR Glasses",
+    "link": "https://aecmag.com/vr-mr/meta-unveils-lightweight-vr-glasses",
+    "source": "AEC Magazine",
+    "pubDate": "2026-09-29T07:46:31.000Z",
+    "summary": "Meta's new headset weighs about 100g and moves compute and battery into a separate puck worn on the body. The post Meta unveils lightweight VR Glasses appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0,
+    "relevant": true,
+    "xPostBody": "",
+    "japaneseSummary": "",
+    "bodyJa": ""
+  },
+  {
+    "title": "Endra launches electrical design platform and buys Planlabs",
+    "link": "https://aecmag.com/mep/endra-launches-electrical-design-platform-and-buys-planlabs",
+    "source": "AEC Magazine",
+    "pubDate": "2026-09-17T15:01:25.000Z",
+    "summary": "Company claims software can complete the electrical design of a 500,000 sq ft commercial building in less than a day The post Endra launches electrical design platform and buys Planlabs appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0,
+    "relevant": true,
+    "xPostBody": "",
+    "japaneseSummary": "",
+    "bodyJa": ""
+  },
+  {
+    "title": "Why a Renda 4U Server might be right for your business",
+    "link": "https://aecmag.com/sponsored-content/why-a-renda-4u-server-might-be-right-for-your-business",
+    "source": "AEC Magazine",
+    "pubDate": "2026-09-17T08:58:56.000Z",
+    "summary": "Built for business. Engineered for performance. Designed for reliability The post Why a Renda 4U Server might be right for your business appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0,
+    "relevant": true,
+    "xPostBody": "",
+    "japaneseSummary": "",
+    "bodyJa": ""
+  },
+  {
+    "title": "AEC Magazine 2026 workstation survey",
+    "link": "https://aecmag.com/workstations/aec-magazine-workstation-survey",
+    "source": "AEC Magazine",
+    "pubDate": "2026-11-01T07:53:46.000Z",
+    "summary": "Help shape future workstation articles at AEC Magazine The post AEC Magazine 2026 workstation survey appeared first on AEC Magazine.",
+    "fetchedAt": "2026-12-14T02:14:18.623Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "aec"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
     "freshnessScore": 0,
     "relevant": true,
     "xPostBody": "",

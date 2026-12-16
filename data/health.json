@@ -1,11 +1,13 @@
 {
   "ok": false,
-  "checkedAt": "2026-12-14T02:17:16.824Z",
+  "checkedAt": "2026-12-16T20:07:00.947Z",
   "totalPosts": 249,
   "newPosts": 0,
   "topPost": "梓設計がAutodesk MOU2.0締結、BIM全社展開とAI活用で設計変革へ",
   "warnings": [
+    "新規記事が2回連続で0件。フィードか選抜条件を確認すること",
+    "トップ記事が3回連続で同じ: 「梓設計がAutodesk MOU2.0締結、BIM全社展開とAI活用で設計変革へ」",
     "記事を返さなかったフィード 1/16件: Autodesk AEC Blog",
-    "ファクトチェックで公開見送り 5件: Revit後継は「Revit」ではない—AIエージ[HIGH] / 独立系デンマーク企業Daluxが3000人を集結、[HIGH]"
+    "ファクトチェックで公開見送り 3件: Revitの次世代は『Revitではない』——Sn[HIGH] / 欧州発のBIM統合プラットフォーム、独立系開発企業[HIGH]"
   ]
 }

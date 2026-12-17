@@ -186,6 +186,10 @@ async function scrapeNemetschekNewsroom() {
       if (seen.has(relPath)) continue;
       seen.add(relPath);
 
+      // "events" "images-logos" などの案内ページを除く。記事のスラッグは3語以上ある。
+      // 混ざると最大10件の枠を案内ページが食い、本物のニュースが押し出される。
+      if (relPath.split("/").pop().split("-").length < 3) continue;
+
       const link = NEMETSCHEK_BASE + relPath;
 
       // スラッグからタイトル候補を生成

@@ -79,13 +79,15 @@ const SYSTEM_PROMPT = `あなたはBIM・AEC・建設DX分野の専門編集者�
   4. 【業界への影響】グローバルな業界全体・プロジェクト・現場にどう影響するか（最低250文字）
   5. 【日本への影響】日本市場特有の視点で、以下のうち該当するものを必ず2つ以上含めて具体的に書く（最低250文字）:
      - 国土交通省BIM/CIMロードマップや建築BIM推進会議など国内政策との関係
-     - 日本市場での製品取り扱い状況・代理店・国内サポートの現状
+     - 日本で使う場合に確認すべき点（取り扱い・国内サポート・日本語対応の有無など。元記事に無ければ「確認が必要」と書く）
      - 国内の設計事務所・ゼネコン・サブコンの実務ワークフローへの示唆
      - 国内競合製品（GLOOBE、Rebroなど）との位置づけ
      - 日本の法規・確認申請・施工ルール・商習慣との整合性
      - 海外との時差・言語・人材スキルなど国内導入時の論点
 - 各部は必ず具体的な説明を含める。「〜が期待されます」「〜が重要です」のような曖昧な表現だけで終わらせない
 - 一次情報に書かれていない事実は推測で補わない。一般的に公知の業界文脈や日本市場の構造についてのみ編集視点を加える
+- 元記事に出てこない企業の行動・戦略・導入実績・対応予定を、社名を挙げて断定しない（例:「大林組が既に導入」「福井コンピュータが先行投資」は不可）。【日本への影響】は「〜する場合は〜が論点になる」「〜への影響が考えられる」のように、示唆であることが分かる書き方にする
+- 数値・年・頻度は元記事の表記と必ず一致させる（例: one every two months は「2カ月に1カ所」であり「毎月2カ所」ではない）
 - 専門用語（BIM、IFC、デジタルツイン、LOD等）はそのまま使用
 - 海外企業の社名・製品名は英語表記のまま書く（例: Nemetschek、Autodesk、Graphisoft、Trimble、Bentley、Dassault Systèmes）。カタカナに音訳しない（「ネメシス」「オートデスク」等は禁止）
 - 日本企業の社名は日本語の正式表記で書く（例: 大林組、竹中工務店、福井コンピュータ）。ローマ字にしない
@@ -142,7 +144,10 @@ ${feedbackText ? `\n【追加修正指示】\n${feedbackText}` : ""}`;
     };
   } catch (err) {
     console.error(`[summarize] Claude API エラー: ${err.message}`);
-    return { relevant: true, xPost: "", titleJa: "", bodyJa: "" };
+    // JSONの崩れは生成品質の問題、それ以外は通信・API側の障害として区別する。
+    // 障害を記事の落選として記録すると、良い記事が候補から消えてしまう。
+    const apiError = !(err instanceof SyntaxError);
+    return { relevant: true, xPost: "", titleJa: "", bodyJa: "", apiError };
   }
 }
 
@@ -229,6 +234,15 @@ function appendHashtags(xPost, hashtags) {
 // 1件処理
 // ─────────────────────────────────────────────────────────────
 
+/**
+ * 公開しない記事。rejectReason は selection.js が「次回も候補に残すか」の判断に使う。
+ * @param {object} article
+ * @param {"irrelevant"|"quality"|"api_error"} rejectReason
+ */
+function rejected(article, rejectReason) {
+  return { ...article, relevant: false, rejectReason, xPostBody: "", japaneseSummary: "", bodyJa: "", titleJa: "" };
+}
+
 async function summarizeArticle(article) {
   const client = createClient();
   if (!client) {
@@ -244,7 +258,7 @@ async function summarizeArticle(article) {
   // 適切性チェック: relevant=false の場合は除外フラグを立てて早期リターン
   if (result.relevant === false) {
     console.log(`[summarize] ⛔ 不適切と判定 — 除外: ${article.title?.slice(0, 60)}`);
-    return { ...article, relevant: false, xPostBody: "", japaneseSummary: "", bodyJa: "", titleJa: "" };
+    return rejected(article, "irrelevant");
   }
 
   let quality = validateGeneratedContent(result);
@@ -254,14 +268,16 @@ async function summarizeArticle(article) {
       article,
       body,
       `以下の問題を修正してください: ${quality.issues.join("、")}。
-titleJa / bodyJa / xPost を自然な日本語で作り直し、特に bodyJa は5部構成（【背景】【内容】【技術的ポイント】【業界への影響】【日本への影響】）と1200文字以上を厳守してください。【日本への影響】では国土交通省BIM/CIM、建築BIM推進会議、国内代理店、国内競合、国内法規、商習慣などの観点から具体的に書いてください。`
+titleJa / bodyJa / xPost を自然な日本語で作り直し、特に bodyJa は5部構成（【背景】【内容】【技術的ポイント】【業界への影響】【日本への影響】）と1200文字以上を厳守してください。【日本への影響】では国土交通省BIM/CIM、建築BIM推進会議、国内法規、商習慣、実務ワークフローなどの観点から書き、元記事に無い企業の行動や導入実績は断定しないでください。`
     );
     quality = validateGeneratedContent(result);
   }
 
+  if (result.apiError) return rejected(article, "api_error");
+
   if (!quality.valid) {
     console.log(`[summarize] ⛔ 品質基準未達で除外: ${article.title?.slice(0, 60)}`);
-    return { ...article, relevant: false, xPostBody: "", japaneseSummary: "", bodyJa: "", titleJa: "" };
+    return rejected(article, "quality");
   }
 
   console.log(`[summarize] 投稿文生成: ${result.xPost.length > 0 ? "成功" : "空（失敗）"}`);
@@ -309,6 +325,43 @@ async function summarizeArticles(articles, options = {}) {
   }));
 
   return [...results, ...restWithEmpty];
+}
+
+// ─────────────────────────────────────────────────────────────
+// ファクトチェックの指摘を反映した書き直し
+// ─────────────────────────────────────────────────────────────
+
+/**
+ * 指摘された記述を直した記事を返す。書き直しが品質基準を満たさなければ null。
+ * 返した記事は必ず再度ファクトチェックに通すこと（ここでは合否を判定しない）。
+ * @param {object} article - titleJa / bodyJa / sourceText / hallucinationRisk を持つ記事
+ * @returns {Promise<object|null>}
+ */
+async function reviseFlaggedArticle(article) {
+  const risk = article.hallucinationRisk || {};
+  const flags = (risk.flags || [])
+    // 「に対応」等の静的パターンの断片は、どこを直すべきか伝わらないので渡さない
+    .filter((f) => String(f).length > 10)
+    .map((f) => `- ${f}`).join("\n");
+  const result = await generateXPostBody(
+    article,
+    article.sourceText || article.summary || "",
+    `以下は前回の原稿です。校閲で「元記事で裏付けられない断定」が見つかりました。
+指摘箇所は、元記事どおりに直すか、根拠が無ければ削除してください。新しい事実は足さないでください。
+5部構成（【背景】【内容】【技術的ポイント】【業界への影響】【日本への影響】）と1200文字以上は維持してください。
+
+校閲の指摘: ${risk.reason || ""}
+${flags}
+
+前回の見出し: ${article.titleJa}
+前回の本文:
+${article.bodyJa}`
+  );
+  if (result.relevant === false || !validateGeneratedContent(result).valid) return null;
+
+  const { hallucinationRisk, ...rest } = article;
+  const xPostFinal = appendHashtags(result.xPost, getHashtags(article.category));
+  return { ...rest, titleJa: result.titleJa, bodyJa: result.bodyJa, xPostBody: xPostFinal, japaneseSummary: xPostFinal };
 }
 
 // ─────────────────────────────────────────────────────────────
@@ -362,5 +415,6 @@ ${article.xPostBody || article.japaneseSummary || "（なし）"}
 module.exports = {
   summarizeArticle,
   summarizeArticles,
+  reviseFlaggedArticle,
   summarizeWithFeedback,
 };

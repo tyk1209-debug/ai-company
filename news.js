@@ -18,11 +18,12 @@ const { scrapeJapaneseSources } = require("./scraper.js");
 const { normalizeArticles } = require("./normalizeNews.js");
 const { dedupeNews } = require("./dedupeNews.js");
 const { scoreNews, refineCategories } = require("./scoreNews.js");
-const { buildSummarizeQueue } = require("./selection.js");
+const { planSelection, isExhausted, updateHistory } = require("./selection.js");
+const { createStoryComparer } = require("./storyMatch.js");
 const { generatePosts } = require("./generatePost.js");
 const { applyAffiliateLinks } = require("./affiliateLinks.js");
 const { postArticles } = require("./postToX.js");
-const { summarizeArticles } = require("./summarize.js");
+const { summarizeArticles, reviseFlaggedArticle } = require("./summarize.js");
 const { recordPost } = require("./analytics.js");
 const { checkArticles } = require("./hallucination-checker.js");
 
@@ -122,6 +123,46 @@ function loadPublishedLinks(existingPostsPath) {
   } catch {
     return new Set();
   }
+}
+
+function readJsonOr(filename, fallback) {
+  const filePath = path.join(DATA_DIR, filename);
+  if (!fs.existsSync(filePath)) return fallback;
+  try {
+    return JSON.parse(fs.readFileSync(filePath, "utf8"));
+  } catch (err) {
+    console.error(`[data] ${filename} を読めないため既定値で続行: ${err.message}`);
+    return fallback;
+  }
+}
+
+/**
+ * ファクトチェック。HIGH になった記事は、指摘を反映して1回だけ書き直し、
+ * もう一度同じ検証にかける。判定基準は緩めない（再検証でも HIGH なら公開しない）。
+ * @param {object[]} articles
+ * @param {{ check?: Function, revise?: Function }} [options] - テスト用の差し替え
+ * @returns {Promise<{ passed: object[], blocked: object[] }>}
+ */
+async function checkWithRevision(articles, { check = checkArticles, revise = reviseFlaggedArticle } = {}) {
+  const first = await check(articles);
+  const revised = new Map();
+  for (const article of first.blocked.filter((a) => a.hallucinationRisk.score === "HIGH")) {
+    const next = await revise(article);
+    if (next) revised.set(article.link, next);
+  }
+  if (revised.size === 0) return first;
+
+  console.log(`\n[hallucination-check] ${revised.size}件を書き直して再検証`);
+  const second = await check([...revised.values()]);
+  const byLink = new Map([...first.passed, ...second.passed].map((a) => [a.link, a]));
+  return {
+    // 優先度順（入力の並び）を保つ
+    passed: articles.map((a) => byLink.get(a.link)).filter(Boolean),
+    blocked: [
+      ...first.blocked.filter((a) => !revised.has(a.link)),
+      ...second.blocked,
+    ],
+  };
 }
 
 function mergeWithExistingPosts(freshPosts, existingPostsPath) {
@@ -351,13 +392,24 @@ async function main() {
   // これが無いと、既に出した記事が毎回また選抜・再翻訳され、
   // タイトルと日付が上書きされて延々とトップに居座り続ける。
   const publishedLinks = loadPublishedLinks(path.join(DATA_DIR, "posts.json"));
+  const publishedPosts = readJsonOr("posts.json", []);
+  const history = readJsonOr("selection_history.json", {});
+  const isSameStory = createStoryComparer([...publishedPosts, ...scored]);
 
   // 採否は relevanceScore（記事そのものの価値・時間で減らない）で判定する。
   // score は freshness を含むので並べ替え専用。
   const selected = scored.filter((a) => {
     if (publishedLinks.has((a.link || "").trim().toLowerCase())) return false;
     if (isNonArticle(a)) return false;
+    // 無関係と判定済み・何度も落ちた記事に、毎回翻訳枠を使わない
+    if (isExhausted(a, history)) return false;
     if ((a.relevanceScore ?? a.score) < MIN_SCORE_SELECTED) return false;
+    // 別媒体ですでに掲載した出来事は出さない
+    const sameStory = publishedPosts.find((p) => isSameStory(a, p));
+    if (sameStory) {
+      console.log(`[same-story] 掲載済みのため除外: ${a.title.slice(0, 60)} = ${sameStory.title.slice(0, 60)}`);
+      return false;
+    }
     if (!a.pubDate) return true;
     const ageDays = (Date.now() - new Date(a.pubDate).getTime()) / (1000 * 60 * 60 * 24);
     return ageDays <= 90;
@@ -368,8 +420,17 @@ async function main() {
   // 以前の pubDate 降順では最も新しい記事が選ばれ、価値の高い記事や
   // 日本の一次情報が後回しになっていた。
   // selected_posts.json は score 順のまま保存して下流デバッグの可読性を保つ。
-  const summarizeQueue = buildSummarizeQueue(selected);
-  const summarizedRaw = await summarizeArticles(summarizeQueue, { limit: SUMMARIZE_LIMIT });
+  // 上限を超えた分（deferred）は、枠が余っても今回は翻訳しない。
+  const { primary, deferred, dominantSources } = planSelection(selected, {
+    recentPosts: publishedPosts,
+    isSameStory,
+  });
+  if (dominantSources.length > 0) {
+    console.log(`[selection] 直近の掲載が偏っているため1件に制限: ${dominantSources.join(", ")}`);
+  }
+  const summarizedRaw = await summarizeArticles([...primary, ...deferred], {
+    limit: Math.min(SUMMARIZE_LIMIT, primary.length),
+  });
   // 日本語本文を含めてカテゴリを再判定（英語要約では拾えないRevit等を救済）
   const summarized = refineCategories(summarizedRaw);
   saveJson("summarized_news.json", summarized.map(withoutSourceText));
@@ -385,7 +446,7 @@ async function main() {
   // 未翻訳の英語記事が公開枠を埋めてしまう（APIキー未設定時は全件が未翻訳で出る）。
   // 未翻訳記事は公開済みリンクに入らないので、次回以降の候補にそのまま残る。
   const relevant = summarized.filter((a) => a.relevant !== false && isTranslated(a));
-  const { passed, blocked } = await checkArticles(relevant);
+  const { passed, blocked } = await checkWithRevision(relevant);
 
   if (blocked.length > 0) {
     console.log(`\n[hallucination-check] blocked ${blocked.length} article(s)`);
@@ -401,8 +462,10 @@ async function main() {
     flags: (a.hallucinationRisk?.flags || []).slice(0, 5),
   })));
 
+  saveJson("selection_history.json", updateHistory(history, { summarized, blocked }));
+
   // 1回の実行で公開するのは MAX_NEW_POSTS_PER_RUN 件まで。
-  // summarizeQueue は「価値×鮮度」順なので、残るのは常に優先度の高い記事。
+  // 翻訳枠は「価値×鮮度」順なので、残るのは常に優先度の高い記事。
   const publishing = passed.slice(0, MAX_NEW_POSTS_PER_RUN);
   if (passed.length > publishing.length) {
     console.log(
@@ -444,7 +507,7 @@ async function main() {
   console.log("=".repeat(60));
 }
 
-module.exports = { isTranslated, isNonArticle, isBrokenRecord, withoutSourceText };
+module.exports = { isTranslated, isNonArticle, isBrokenRecord, withoutSourceText, checkWithRevision };
 
 // require された時点でパイプラインが走ると data/*.json を意図せず上書きするため、
 // 直接実行されたときだけ起動する。

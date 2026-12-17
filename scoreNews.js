@@ -50,6 +50,22 @@ const SCORE_KEYWORDS = [
   { word: "generative design",  score: 2 },
   { word: "bim 360",            score: 2 },
   { word: "cim",                score: 2 },
+  { word: "robotics",           score: 2 },
+  { word: "contech",            score: 2 },
+
+  // 日本語の実務語 (2〜3点)
+  // 採点語がほぼ英語だったため、国内記事は「図面AI」「積算」のような実務直結の
+  // 内容でも閾値に届かず、英語媒体ばかりが候補に残っていた（2026-12-17 追加）。
+  { word: "デジタルツイン",     score: 3 },
+  { word: "図面",               score: 2 },
+  { word: "積算",               score: 2 },
+  { word: "点群",               score: 2 },
+  { word: "3dモデル",           score: 2 },
+  { word: "施工管理",           score: 2 },
+  { word: "施工計画",           score: 2 },
+  { word: "工程表",             score: 2 },
+  { word: "建設テック",         score: 2 },
+  { word: "確認申請",           score: 2 },
 
   // 汎用テック (1点) - 単独では上位に来ない
   { word: "ai",               score: 1 },
@@ -90,6 +106,9 @@ const SOURCE_TRUST = {
   "AEC Magazine": 3,
   "Construction Dive": 3,
   "ITmedia BUILT": 3,
+  "Architosh": 3,
+  "BIM Corner": 3,
+  "PBC Today": 2,
 };
 
 function getSourceTrust(source) {
@@ -135,8 +154,24 @@ function detectBimAi(text) {
   );
 }
 
-function getSearchText(article) {
+/** カテゴリ判定用。ベンダー公式など、配信元名が分類の手がかりになるため含める。 */
+function getCategoryText(article) {
   return `${article.title} ${article.summary} ${article.source}`.toLowerCase();
+}
+
+// WordPress のRSSが概要の末尾に付ける定型文。媒体名が入るため採点前に取り除く。
+const FEED_BOILERPLATE = /The post .{0,300}? (?:appeared first on|first appeared on) .{0,80}$/i;
+
+/**
+ * 採点用。配信元名は含めない。
+ * 以前は配信元名と、RSS概要の定型文「appeared first on AEC Magazine」の両方が
+ * "aec" に一致して+3点され、媒体加点の3点と合わせて中身に関係なく
+ * AEC Magazine の全記事が閾値（6点）に達していた（2026-12-17 修正）。
+ * 配信元の評価は SOURCE_TRUST だけで行う。
+ */
+function getScoringText(article) {
+  const summary = (article.summary || "").replace(FEED_BOILERPLATE, " ");
+  return `${article.title} ${summary}`.toLowerCase();
 }
 
 /**
@@ -223,10 +258,8 @@ function calcFreshnessScore(pubDate) {
 // ─────────────────────────────────────────────────────────────
 
 function scoreArticle(article) {
-  const text = getSearchText(article);
-
-  const { score: keywordScore, keywordHits } = calcKeywordScore(text);
-  const { category, categoryHits, allCategories } = detectCategory(text);
+  const { score: keywordScore, keywordHits } = calcKeywordScore(getScoringText(article));
+  const { category, categoryHits, allCategories } = detectCategory(getCategoryText(article));
   const sourceScore    = getSourceTrust(article.source);
   const freshnessScore = calcFreshnessScore(article.pubDate);
 

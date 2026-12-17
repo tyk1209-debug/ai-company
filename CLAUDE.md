@@ -159,9 +159,16 @@ feeds → normalize → dedupe → score → summarize → post → generate →
 
 - 翻訳枠は「価値（relevanceScore）×鮮度」順で埋め、1回の実行で同じ配信元は2件まで（`selection.js`）。
   新しさだけで選ばない。AEC Magazine 偏重（掲載の約6割）を是正するため
+- 偏りの是正を強化（2026-12-17、オーナー指摘）：
+  - 直近30件の3割を超える配信元は1回1件まで。上限を超えた分は枠が余っても補充に使わない
+  - 採点に配信元名とRSS定型文を含めない（「AEC Magazine」の "aec" で全記事が合格していた）
+  - 落選は `data/selection_history.json` に記録。「無関係」は再挑戦しない、校閲落ちは2回まで
+  - 別媒体が報じた同じ出来事は1本だけ扱う（`storyMatch.js`）
+  - トップページ1ページ目は同じ配信元を4割まで（`site/homeSelection.js`）。記事は消さない
 - カテゴリ重み（`autopilot.js` の自己学習）は使わない。停止したX投稿の記録から算出されて凍結していた
 - ファクトチェックは公開本文（bodyJa）を元記事テキストと照合する。HIGH と検証不能は公開しない（fail-closed）。
-  見送った記事は次回以降の候補に残り、`data/factcheck_blocked.json` と Telegram 通知で確認できる
+  HIGH は指摘を反映して1回だけ書き直し、再検証に通ったものだけ公開する。
+  見送った記事は次回も候補に残り（合計2回まで）、`data/factcheck_blocked.json` と Telegram 通知で確認できる
 - 元記事テキスト（sourceText）はメモリ上だけで使い、`data/` に保存しない（公開リポジトリのため）
 
 ### サイト生成（site/）

@@ -8,9 +8,19 @@ const { organizationJsonLd, webPageJsonLd, collectionPageJsonLd, breadcrumbJsonL
 const { buildSidebar, buildHomeSidebarWidgets } = require('../sidebarTools');
 const { formatDate, excerpt, categoryLabel, escape } = require('../utils');
 const { thumbStyle } = require('../visuals');
+const { arrangeForHome } = require('../homeSelection');
 
 const HOME_FEATURED_POSTS = 3;
 const HOME_ARTICLES_PER_PAGE = 10;
+
+/**
+ * トップページと一覧ページで使う記事の並び。1ページ目だけ配信元の偏りを抑える。
+ * @param {object[]} posts - 新しい順の全記事
+ * @returns {object[]}
+ */
+function homeOrder(posts) {
+  return arrangeForHome(posts, HOME_FEATURED_POSTS + HOME_ARTICLES_PER_PAGE);
+}
 
 function homeArchiveUrl(pageNumber) {
   return pageNumber <= 1 ? `${SITE_URL}/` : `${SITE_URL}/page/${pageNumber}/`;
@@ -188,7 +198,8 @@ function buildHomeArchivePage(pagePosts, allPosts, currentPage, totalPages) {
     htmlFooter(base, articleCount);
 }
 
-function buildIndex(posts, totalCount = 0) {
+function buildIndex(allPosts, totalCount = 0) {
+  const posts = homeOrder(allPosts);
   const articleCount = totalCount || posts.length;
   const topGuides = EXPLAINER_GUIDES.slice(0, 4);
   const archivePosts = posts.slice(HOME_FEATURED_POSTS);
@@ -304,7 +315,7 @@ function buildIndex(posts, totalCount = 0) {
         </div>
         ${paginationHtml}
       </main>
-      ${buildSidebar(posts, '.', buildHomeSidebarWidgets('.'))}
+      ${buildSidebar(allPosts, '.', buildHomeSidebarWidgets('.'))}
     </div>
   </div>
   <section class="cta-block">
@@ -319,4 +330,4 @@ function buildIndex(posts, totalCount = 0) {
     htmlFooter('.', articleCount);
 }
 
-module.exports = { HOME_FEATURED_POSTS, HOME_ARTICLES_PER_PAGE, homeArchiveUrl, homeArchiveHref, buildHomeCategoryNav, buildHomeArticleCards, buildArchivePagination, buildHomeArchivePage, buildIndex };
+module.exports = { HOME_FEATURED_POSTS, HOME_ARTICLES_PER_PAGE, homeOrder, homeArchiveUrl, homeArchiveHref, buildHomeCategoryNav, buildHomeArticleCards, buildArchivePagination, buildHomeArchivePage, buildIndex };

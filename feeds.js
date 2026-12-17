@@ -42,6 +42,19 @@ module.exports = [
     url: "https://aecmag.com/feed/",
     category: "BIM_ECOSYSTEM",
   },
+  // ↓3件は AEC Magazine への偏りを薄めるため 2026-12-17 に追加（配信と更新を確認済み）。
+  {
+    name: "Architosh",
+    url: "https://architosh.com/feed/",
+  },
+  {
+    name: "BIM Corner",
+    url: "https://bimcorner.com/feed/",
+  },
+  {
+    name: "PBC Today",
+    url: "https://www.pbctoday.co.uk/news/category/bim-news/feed/",
+  },
   {
     name: "Construction Dive",
     url: "https://www.constructiondive.com/feeds/news/",

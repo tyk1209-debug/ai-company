@@ -1,0 +1,32 @@
+{
+  "https://www.mlit.go.jp/jutakukentiku/build/jutakukentiku_house_tk_000242.html|[国交省BIM] 第17回建築BIM推進会議を12月23日に開催します。": {
+    "outcome": "irrelevant",
+    "attempts": 1,
+    "lastTriedAt": "2026-12-16T20:07:00.000Z"
+  },
+  "https://www.mlit.go.jp/jutakukentiku/build/jutakukentiku_house_tk_000241.html|[国交省BIM] 第26回建築BIM環境整備部会を12月15日に開催しました。": {
+    "outcome": "irrelevant",
+    "attempts": 1,
+    "lastTriedAt": "2026-12-16T20:07:00.000Z"
+  },
+  "https://www.buildingsmart.org/immersed-tunnel-final-project-plan-voting-results|Immersed Tunnel Final Project Plan voting results": {
+    "outcome": "irrelevant",
+    "attempts": 1,
+    "lastTriedAt": "2026-12-16T20:07:00.000Z"
+  },
+  "https://aecmag.com/bim/the-next-generation-of-revit-is-not-revit|The next generation of Revit is not Revit": {
+    "outcome": "factcheck",
+    "attempts": 1,
+    "lastTriedAt": "2026-12-16T20:07:00.000Z"
+  },
+  "https://aecmag.com/construction/dalux-summit-2026-building-on-independence|Dalux Summit 2026: Building on independence": {
+    "outcome": "factcheck",
+    "attempts": 1,
+    "lastTriedAt": "2026-12-16T20:07:00.000Z"
+  },
+  "https://www.buildingsmart.org/hirs-station-final-project-plan-voting-results|HIRS Station Final Project Plan voting results": {
+    "outcome": "factcheck",
+    "attempts": 1,
+    "lastTriedAt": "2026-12-16T20:07:00.000Z"
+  }
+}

@@ -10,7 +10,7 @@ const { buildCategoryPage } = require('./pages/category');
 const { buildEventsPage } = require('./pages/events');
 const { buildGlossaryPage } = require('./pages/glossary');
 const { buildExplainerPage, buildGuidesIndexPage } = require('./pages/guides');
-const { HOME_FEATURED_POSTS, HOME_ARTICLES_PER_PAGE, homeArchiveUrl, buildHomeArchivePage, buildIndex } = require('./pages/home');
+const { HOME_FEATURED_POSTS, HOME_ARTICLES_PER_PAGE, homeOrder, homeArchiveUrl, buildHomeArchivePage, buildIndex } = require('./pages/home');
 const { buildPrivacyPage, buildAboutPage } = require('./pages/staticPages');
 const { buildTimelinePage, buildCompareTablePage } = require('./pages/vendor');
 const { slugify, categorySlug } = require('./utils');
@@ -76,7 +76,7 @@ function main() {
     return db - da;
   });
 
-  const archivePosts = posts.slice(HOME_FEATURED_POSTS);
+  const archivePosts = homeOrder(posts).slice(HOME_FEATURED_POSTS);
   const homeArchivePageCount = Math.max(1, Math.ceil(archivePosts.length / HOME_ARTICLES_PER_PAGE));
 
   // Ensure posts/ directory exists

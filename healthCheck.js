@@ -251,6 +251,23 @@ function checkFactCheckBlocks(blocked, warnings) {
   warnings.push(`ファクトチェックで公開見送り ${blocked.length}件: ${sample}`);
 }
 
+/**
+ * 直近30件で最も多い配信元とその割合。偏りの推移を health.json で追うための指標。
+ * 過去の掲載分は残るため下がるまで時間がかかる。警告にはせず数値だけ載せる。
+ * @param {Array<{ source?: string, pubDate?: string }>} posts
+ * @returns {{ source: string, share: number } | null}
+ */
+function topSourceShare(posts) {
+  const recent = [...posts]
+    .sort((a, b) => new Date(b.pubDate || 0) - new Date(a.pubDate || 0))
+    .slice(0, 30);
+  if (recent.length === 0) return null;
+  const counts = new Map();
+  for (const p of recent) counts.set(p.source || "", (counts.get(p.source || "") || 0) + 1);
+  const [source, n] = [...counts].sort((a, b) => b[1] - a[1])[0];
+  return { source, share: Math.round((n / recent.length) * 100) / 100 };
+}
+
 function main() {
   const current = readJson(POSTS_PATH);
   if (!Array.isArray(current)) {
@@ -288,6 +305,7 @@ function main() {
     checkedAt: new Date().toISOString(),
     totalPosts: current.length,
     newPosts: added,
+    topSource: topSourceShare(current),
     topPost: top ? (top.titleJa || "").slice(0, 60) : null,
     warnings,
   };
@@ -310,4 +328,4 @@ if (require.main === module) {
   main();
 }
 
-module.exports = { checkPostCount, checkRemovedPosts, checkNewPosts, checkFeedHealth, checkTopPostRotation, checkDuplicates, checkFutureDates, checkFactCheckBlocks };
+module.exports = { checkPostCount, checkRemovedPosts, checkNewPosts, checkFeedHealth, checkTopPostRotation, checkDuplicates, checkFutureDates, checkFactCheckBlocks, topSourceShare };

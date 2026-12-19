@@ -15,9 +15,9 @@
     "lastTriedAt": "2026-12-16T20:07:00.000Z"
   },
   "https://aecmag.com/bim/the-next-generation-of-revit-is-not-revit|The next generation of Revit is not Revit": {
+    "attempts": 2,
     "outcome": "factcheck",
-    "attempts": 1,
-    "lastTriedAt": "2026-12-16T20:07:00.000Z"
+    "lastTriedAt": "2026-12-19T15:42:57.821Z"
   },
   "https://aecmag.com/construction/dalux-summit-2026-building-on-independence|Dalux Summit 2026: Building on independence": {
     "outcome": "factcheck",
@@ -28,5 +28,25 @@
     "outcome": "factcheck",
     "attempts": 1,
     "lastTriedAt": "2026-12-16T20:07:00.000Z"
+  },
+  "https://built.itmedia.co.jp/bt/articles/2612/17/news058.html|BIM作成が300から24時間に 独自の建設特化AIで設計～施工を一貫自動化「KKG ONE」": {
+    "attempts": 1,
+    "outcome": "factcheck",
+    "lastTriedAt": "2026-12-19T15:42:57.821Z"
+  },
+  "https://built.itmedia.co.jp/bt/articles/2612/18/news108.html|追加費用なしでクラウド提供 AutoCAD／Revit LTで「FDME」のデータ管理が可能に": {
+    "attempts": 1,
+    "outcome": "factcheck",
+    "lastTriedAt": "2026-12-19T15:42:57.821Z"
+  },
+  "https://architosh.com/2026/12/autodesk-makes-essentials-version-of-forma-better-for-small-firms|Autodesk makes Essentials version of Forma better for small firms": {
+    "attempts": 1,
+    "outcome": "factcheck",
+    "lastTriedAt": "2026-12-19T15:42:57.821Z"
+  },
+  "https://architosh.com/2026/12/ares-neo-ai-powered-automated-drawings-at-scale-for-revit|ARES Neo — AI-powered Automated Drawings at Scale for Revit": {
+    "attempts": 1,
+    "outcome": "factcheck",
+    "lastTriedAt": "2026-12-19T15:42:57.821Z"
   }
 }

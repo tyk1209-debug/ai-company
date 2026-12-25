@@ -1,16 +1,15 @@
 {
   "ok": false,
-  "checkedAt": "2026-12-22T17:51:29.811Z",
-  "totalPosts": 251,
+  "checkedAt": "2026-12-25T17:29:18.022Z",
+  "totalPosts": 252,
   "newPosts": 1,
   "topSource": {
     "source": "AEC Magazine",
-    "share": 0.73
+    "share": 0.7
   },
-  "topPost": "梓設計がAutodesk MOU2.0締結、BIM全社展開とAI活用で設計変革へ",
+  "topPost": "ChatGPTにBIMプロジェクトを理解させる、たった4ステップの実践法",
   "warnings": [
-    "トップ記事が4回連続で同じ: 「梓設計がAutodesk MOU2.0締結、BIM全社展開とAI活用で設計変革へ」",
-    "記事を返さなかったフィード 3/19件: Autodesk AEC Blog, buildingSMART International, BIM Corner",
-    "ファクトチェックで公開見送り 5件: BIM作成が300時間から24時間に、建設特化AI[HIGH] / AutoCAD/Revit LTで追加費用ゼロ、ク[HIGH]"
+    "記事を返さなかったフィード 1/19件: Autodesk AEC Blog",
+    "ファクトチェックで公開見送り 3件: BIM属性と部材接続で図面品質を自動チェック、設計[HIGH] / AIエージェント搭載の新世代BIM「PLIERA」[HIGH]"
   ]
 }

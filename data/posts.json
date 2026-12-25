@@ -1,5 +1,44 @@
 [
   {
+    "title": "How to Make AI Understand Your BIM Project in 4 Steps",
+    "link": "https://bimcorner.com/how-to-make-ai-understand-your-bim-project-in-4-steps",
+    "source": "BIM Corner",
+    "pubDate": "2026-12-15T05:52:17.000Z",
+    "summary": "Recently I ran a simple test. I opened two AI chats side by side and typed the same request in both. Without a file you get a template. With a project file you get your email. The post How to Make AI Understand Your BIM Project in 4 Steps appeared first on Bim Corner.",
+    "fetchedAt": "2026-12-25T17:25:42.898Z",
+    "category": "BIM_AI",
+    "categoryHits": [
+      "bim",
+      "ai"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM",
+      "AI_DX",
+      "BIM_AI"
+    ],
+    "keywordHits": [
+      "bim",
+      "ai"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 7,
+    "score": 7,
+    "freshnessScore": 0,
+    "relevant": true,
+    "titleJa": "ChatGPTにBIMプロジェクトを理解させる、たった4ステップの実践法",
+    "bodyJa": "【背景】\n生成AIの急速な普及により、設計事務所やゼネコンの現場でもChatGPTやClaudeといったLLMの活用が進んでいます。しかし、AIに無差別に質問しただけでは、プロジェクト固有の文脈や実務ルールを理解していないため、一般的でジェネリックな回答しか得られません。AIとの対話を最適化し、プロジェクト情報をどうAIに理解させるかが、実務での有効性を左右する課題として認識されるようになってきました。\n\n【内容】\n本記事は、AIにプロジェクト固有の情報を理解させるために、わずか20分程度で作成できる「project.md」というMarkdown形式のプロジェクト情報ファイルを作ることを提案しています。このファイルをChatGPT、Claude、Gemini、Copilotなどのチャットに添付することで、AIはそれ以降の全ての回答時にこの情報を参照するようになります。プロジェクト情報ファイルは以下の4つのセクションで構成されます。第一に「About me」では、ユーザー自身の名前、国、職種、経験年数、企業のAI利用ポリシーを記載します。第二に「General project information and your role」では、建築対象、プロジェクト段階、チームの規模、ユーザーの責任範囲、使用ソフトウェアを記載します。第三に「People」では、協働者の役割や関心事、チーム内のコミュニケーションチャネル、言語を記載します。第四に「Rhythm, deadline and problems」では、定期会議の頻度、モデル交換の周期、次の締切、現在のボトルネックを記載します。企業のデータポリシーによって、顧客名や人名を記載するか、役職のみで表記するかを判断できます。元記事では、プロンプトをダウンロードしてAIに対話させることで、ユーザーが手作業でファイルを作成する手間を省く手法も提示されています。\n\n【技術的ポイント】\n従来のAIチャットは各セッションにおいて、共通の背景知識はあるものの、プロジェクト特有のコンテキストを持ちません。チャットメモリ機能でも過去の会話の断片を保持するだけで、体系的なプロジェクト情報を維持できないという課題がありました。project.mdの手法は、毎回ユーザーが背景情報を入力する手間を省きながら、AIに一貫した文脈を提供します。元記事では、ファイルをチャットに添付することで、AIが「その後のすべての回答」でそのファイルを参照する仕組みになっていると説明されています。Markdown形式が選ばれた理由として、元記事では「AIが最も効果的に読める（AI reads it most effectively）」と述べられており、テキストベースの構造化情報として機能します。この手法は、既存のBIMデータ（IFC、Revitファイルなど）をAIが直接理解する必要はなく、人間が読める形で重要なメタデータを提供することにより、AIが実務判断を下すための最小限の情報セットを実現しています。\n\n【業界への影響】\nこの手法がプロジェクトチーム全体に広がれば、AIを使ったドキュメント自動生成、メール作成支援、スケジュール管理など、BIM業務の多くの定型業務がより正確かつ文脈に応じた形で自動化される可能性があります。設計チーム内で共有されたproject.mdは、チーム全体の暗黙知を明示的に記録することにもなり、オンボーディングやナレッジ継承の効率化に寄与します。同時に、このプロジェクト情報ファイルはAIベンダーに送信されるため、機密情報の取り扱いには注意が必要です。グローバルな大型プロジェクトでは、複数言語・複数タイムゾーンのチームが関わるため、AIが各地域のルールや文化的背景を理解した上で提案を行えるようになることで、コミュニケーションロスの削減が期待できます。\n\n【日本への影響】\n日本の設計事務所やゼネコンがこのproject.mdの手法を導入する場合、まず企業のAI利用ポリシーの確認が必須になります。特に大手ゼネコンや公共プロジェクトに関わる場合、顧客名、プロジェクト詳細、担当者名などの機密情報をOpenAIやAnthropicのサーバー上に送信することが許可されるか事前に確認が必要です。国内サポートや日本語対応については、ChatGPTやClaudeは日本語に対応していますが、建築用語や建築確認に関連する専門知識の精度について、実務での使用を想定した場合の確認が必要になります。日本の実務ワークフローに組み込む場合、project.mdに日本固有の事項、例えば建築確認の進捗段階、官庁との調整スケジュール、JIS規格への準拠事項などを追記することで、AIの提案精度を向上させることが考えられます。企業によっては、機密情報保護のため、project.mdに記載できる情報の範囲が限定される場合があり、その場合は役職のみの記載など、工夫が必要になる点が実装時の論点になると考えられます。\n",
+    "xPostBody": "🏗️ ChatGPTやClaudeにプロジェクト情報を一度記録させれば、毎回の質問でそれを参考に答えてくれる。設計事務所の実務ではメール作成やドキュメント自動生成が劇的に正確になる可能性があります。たった20分で始められる方法があります。 #BIM #建設DX",
+    "japaneseSummary": "🏗️ ChatGPTやClaudeにプロジェクト情報を一度記録させれば、毎回の質問でそれを参考に答えてくれる。設計事務所の実務ではメール作成やドキュメント自動生成が劇的に正確になる可能性があります。たった20分で始められる方法があります。 #BIM #建設DX",
+    "hallucinationRisk": {
+      "score": "LOW",
+      "flags": [
+        "に対応"
+      ],
+      "reason": "日本語記事は元記事の内容を正確に要約・言い換えており、裏付けられない具体的な事実の断定は認められません。日本への影響について述べた部分は編集上の分析・示唆であり、検証対象外です。"
+    },
+    "postText": "🏗️ ChatGPTやClaudeにプロジェクト情報を一度記録させれば、毎回の質問でそれを参考に答えてくれる。設計事務所の実務ではメール作成やドキュメント自動生成が劇的に正確になる可能性があります。たった20分で始められる方法があります。 #BIM #建設DX\n\nhttps://bimcorner.com/how-to-make-ai-understand-your-bim-project-in-4-steps"
+  },
+  {
     "title": "The human checkpoint: AI agents in BIM. Who signs off the drawings?",
     "link": "https://www.pbctoday.co.uk/news/digital-construction-news/human-checkpoint-ai-agents-in-bim-who-signs-off-drawings/168132",
     "source": "PBC Today",

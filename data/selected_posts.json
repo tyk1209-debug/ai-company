@@ -1,32 +1,31 @@
 [
   {
-    "title": "BIM作成が300から24時間に 独自の建設特化AIで設計～施工を一貫自動化「KKG ONE」",
-    "link": "https://built.itmedia.co.jp/bt/articles/2612/17/news058.html",
-    "source": "ITmedia BUILT",
-    "pubDate": "2026-12-17T04:52:00.000Z",
-    "summary": "KK Generationは「第6回 建設DX展［東京］」で、「図面・BIM特化AI」を基盤とした統合BIMプラットフォーム「KKG ONE」を紹介した。BIM生成や検図、積算、設計変更、施工図生成などの業務をAIエージェントでつなぐ。独自のAI技術による高精度なBIM生成と、顧客企業ごとのカスタマイズが特徴だ。",
-    "fetchedAt": "2026-12-22T17:45:52.158Z",
-    "category": "BIM_AI",
+    "title": "Dynamo vs Grasshopper for Revit: who wins the BIM automation battle for engineers and architects?",
+    "link": "https://bimcorner.com/dynamo-vs-grasshopper-for-revit",
+    "source": "BIM Corner",
+    "pubDate": "2026-10-13T08:32:06.000Z",
+    "summary": "If you work in Revit, this is one of the most useful practical questions you can ask. Together with Gavin Nicholls, I put Dynamo and Grasshopper through ten rounds focused on real BIM automation tasks. Gavin entered the ring representing Dynamo, while I defended Grasshopper. This was not a theoretical comparison of features. We opened […] The post Dynamo vs Grasshopper for Revit: who wins the BIM automation battle for engineers and architects? appeared first on Bim Corner.",
+    "fetchedAt": "2026-12-25T17:25:42.898Z",
+    "category": "REVIT",
     "categoryHits": [
-      "bim",
-      "ai"
+      "revit",
+      "dynamo"
     ],
     "allCategories": [
-      "BIM_ECOSYSTEM",
-      "AI_DX",
-      "BIM_AI"
+      "REVIT",
+      "BIM_AI",
+      "BIM_ECOSYSTEM"
     ],
     "keywordHits": [
+      "revit",
       "bim",
-      "建設dx",
-      "図面",
-      "積算",
-      "ai"
+      "dynamo",
+      "automation"
     ],
     "sourceScore": 3,
-    "relevanceScore": 13,
-    "score": 14,
-    "freshnessScore": 1
+    "relevanceScore": 16,
+    "score": 16,
+    "freshnessScore": 0
   },
   {
     "title": "グラフィソフト、Archicadを中心とした2026年製品ポートフォリオを発表",
@@ -34,7 +33,7 @@
     "source": "グラフィソフトジャパン（PR TIMES）",
     "pubDate": "2026-10-13T04:04:18.000Z",
     "summary": "[グラフィソフトジャパン株式会社] [画像1: https://prtimes.jp/i/47988/28/resize/d47988-28-156da3c40bdb3ca05f79-0.jpg ] BIMソフトウェア開発のリーディングカンパニーであるグラフィソフトは、本日、Archicadを中心とした2026年製品ポートフォ...",
-    "fetchedAt": "2026-12-22T17:45:51.050Z",
+    "fetchedAt": "2026-12-25T17:25:41.312Z",
     "category": "ARCHICAD",
     "categoryHits": [
       "archicad"
@@ -58,7 +57,7 @@
     "source": "Architosh",
     "pubDate": "2026-11-30T12:24:34.000Z",
     "summary": "PLIERA Platform is a brand new agentic AI era BIM platform for the AEC/O industry coming out of Germany. It already features agentic generative AI features. The post BIM World Munich: PLIERA is AI-First BIM for AEC industry appeared first on Architosh.",
-    "fetchedAt": "2026-12-22T17:45:51.672Z",
+    "fetchedAt": "2026-12-25T17:25:42.214Z",
     "category": "BIM_AI",
     "categoryHits": [
       "bim",
@@ -82,50 +81,54 @@
     "freshnessScore": 0
   },
   {
-    "title": "追加費用なしでクラウド提供 AutoCAD／Revit LTで「FDME」のデータ管理が可能に",
-    "link": "https://built.itmedia.co.jp/bt/articles/2612/18/news108.html",
-    "source": "ITmedia BUILT",
-    "pubDate": "2026-12-18T12:00:00.000Z",
-    "summary": "米AutodeskはCADのクラウド環境「FDME」の対象を拡大し、日韓のAutoCADや世界のAutoCAD LT、Revit LTなどの契約者が追加費用なしで使えるようになった。旧版のままで、CADデータの共有や共同設計作業を円滑化できる。",
-    "fetchedAt": "2026-12-22T17:45:52.158Z",
+    "title": "From Design Rules to a Working Revit Tool: Personal Automation with Codex",
+    "link": "https://bimcorner.com/revit-ai-codex-design-rules",
+    "source": "BIM Corner",
+    "pubDate": "2026-11-04T07:00:00.000Z",
+    "summary": "A designer builds a Revit tool with AI coding agent Codex and tests it in six scenarios: three passed, three were partial. Here is what that shows. The post From Design Rules to a Working Revit Tool: Personal Automation with Codex appeared first on Bim Corner.",
+    "fetchedAt": "2026-12-25T17:25:42.898Z",
     "category": "REVIT",
     "categoryHits": [
       "revit"
     ],
     "allCategories": [
-      "REVIT"
+      "REVIT",
+      "BIM_ECOSYSTEM",
+      "AI_DX",
+      "BIM_AI"
     ],
     "keywordHits": [
       "revit",
-      "autodesk"
+      "automation",
+      "ai",
+      "agent"
     ],
     "sourceScore": 3,
-    "relevanceScore": 11,
+    "relevanceScore": 12,
     "score": 12,
-    "freshnessScore": 1
+    "freshnessScore": 0
   },
   {
-    "title": "Autodesk makes Essentials version of Forma better for small firms",
-    "link": "https://architosh.com/2026/12/autodesk-makes-essentials-version-of-forma-better-for-small-firms",
-    "source": "Architosh",
-    "pubDate": "2026-12-10T19:21:00.000Z",
-    "summary": "Autodesk boosts benefits of AutoCAD LT, Revit LT, and Revit LT Suite customers by providing Essentials version of Autodesk Forma Data Management The post Autodesk makes Essentials version of Forma better for small firms appeared first on Architosh.",
-    "fetchedAt": "2026-12-22T17:45:51.672Z",
-    "category": "REVIT",
+    "title": "Year-end message: Building on Our Foundations",
+    "link": "https://www.buildingsmart.org/end-of-year-2026",
+    "source": "buildingSMART International",
+    "pubDate": "2026-12-24T09:07:24.000Z",
+    "summary": "London, U.K. – December 24th, 2026 — As 2026 draws to a close, I would like to begin by thanking everyone who has contributed to buildingSMART International and our global… The post Year-end message: Building on Our Foundations appeared first on buildingSMART International.",
+    "fetchedAt": "2026-12-25T17:25:42.641Z",
+    "category": "IFC",
     "categoryHits": [
-      "revit"
+      "buildingsmart"
     ],
     "allCategories": [
-      "REVIT"
+      "IFC"
     ],
     "keywordHits": [
-      "revit",
-      "autodesk"
+      "buildingsmart"
     ],
-    "sourceScore": 3,
-    "relevanceScore": 11,
+    "sourceScore": 4,
+    "relevanceScore": 9,
     "score": 11,
-    "freshnessScore": 0
+    "freshnessScore": 2
   },
   {
     "title": "The PLATEAU: How AEC Software Incumbents Reached the Peak of the Maturity Curve",
@@ -133,7 +136,7 @@
     "source": "Architosh",
     "pubDate": "2026-11-19T12:56:49.000Z",
     "summary": "Guest Contributor Dr. Biplab Sarkar, chief product officer (CPO) of NeoBIM, has written a thought-provoking article about where the AEC BIM market leaders stand today. Relative to their free cash flow generation, R&D spending, and efforts to grow top-line revenue in a saturated market that has turned its attention to what agentic AI will ultimately do to the market itself. The post The PLATEAU: How AEC Software Incumbents Reached the Peak of the Maturity Curve appeared first on Architosh.",
-    "fetchedAt": "2026-12-22T17:45:51.672Z",
+    "fetchedAt": "2026-12-25T17:25:42.214Z",
     "category": "BIM_AI",
     "categoryHits": [
       "bim",
@@ -161,7 +164,7 @@
     "source": "Architosh",
     "pubDate": "2026-10-23T11:19:41.000Z",
     "summary": "How Graphisoft's new tools—from early-stage analytics in Nemetschek Creator to element-level data streaming in OCP—help architects focus on creativity and authorship. The post Graphisoft IGNITE 2026: Archicad Max, Nemetschek Creator & Cloud Innovation appeared first on Architosh.",
-    "fetchedAt": "2026-12-22T17:45:51.672Z",
+    "fetchedAt": "2026-12-25T17:25:42.214Z",
     "category": "ARCHICAD",
     "categoryHits": [
       "archicad",
@@ -185,7 +188,7 @@
     "source": "Architosh",
     "pubDate": "2026-10-20T01:52:57.000Z",
     "summary": "At Graphisoft IGNITE 2026, the unveiling of Nemetschek Creator marked a defining shift from early-stage cloud tools to the agentic AI BIM paradigm. In this exclusive analysis, Architosh examines Graphisoft's historical code advantages and the Nemetschek Group's agentic BIM future with Nemetschek Creator. The post IGNITE 2026: Nemetschek Creator and the Agentic BIM Architectural Shift appeared first on Architosh.",
-    "fetchedAt": "2026-12-22T17:45:51.672Z",
+    "fetchedAt": "2026-12-25T17:25:42.214Z",
     "category": "ARCHICAD",
     "categoryHits": [
       "graphisoft"
@@ -213,7 +216,7 @@
     "source": "Architosh",
     "pubDate": "2026-10-19T12:46:17.000Z",
     "summary": "Redshift for Architects 2027 adds support for Graphisoft Archicad with enhanced ray-traced previews, custom material creation, light management and more.. The post Maxon announces Redshift 2027 for Architects appeared first on Architosh.",
-    "fetchedAt": "2026-12-22T17:45:51.672Z",
+    "fetchedAt": "2026-12-25T17:25:42.214Z",
     "category": "ARCHICAD",
     "categoryHits": [
       "archicad",
@@ -232,61 +235,12 @@
     "freshnessScore": 0
   },
   {
-    "title": "2次元コードで図面の版が分かる、日本HPが建設向け「HP Build Workspace」対応の大判複合機を拡充",
-    "link": "https://built.itmedia.co.jp/bt/articles/2612/18/news066.html",
-    "source": "ITmedia BUILT",
-    "pubDate": "2026-12-18T00:00:00.000Z",
-    "summary": "日本HPは、建築・エンジニアリング・建設（AEC）業界向けのクラウドプラットフォーム「HP Build Workspace」と直接連携する大判複合機のラインアップを8機種に拡充した。HP Build Workspaceは、紙図面をスキャンしてAIで即座にCADデータ化し、2次元コードで最新版を管理するクラウドサービスだ。",
-    "fetchedAt": "2026-12-22T17:45:52.158Z",
-    "category": "BIM_ECOSYSTEM",
-    "categoryHits": [
-      "aec"
-    ],
-    "allCategories": [
-      "BIM_ECOSYSTEM",
-      "AI_DX"
-    ],
-    "keywordHits": [
-      "aec",
-      "図面",
-      "ai"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 9,
-    "score": 10,
-    "freshnessScore": 1
-  },
-  {
-    "title": "ARES Neo — AI-powered Automated Drawings at Scale for Revit",
-    "link": "https://architosh.com/2026/12/ares-neo-ai-powered-automated-drawings-at-scale-for-revit",
-    "source": "Architosh",
-    "pubDate": "2026-12-15T17:14:54.000Z",
-    "summary": "Architosh's fifth ToshTalk episode takes a deep dive on ARES Neo, AI-powered auto-drawings at scale for Revit. Dr. Robert Graebert talks to Architosh about how ARES Neo works for enterprise scale Revit users The post ARES Neo — AI-powered Automated Drawings at Scale for Revit appeared first on Architosh.",
-    "fetchedAt": "2026-12-22T17:45:51.672Z",
-    "category": "REVIT",
-    "categoryHits": [
-      "revit"
-    ],
-    "allCategories": [
-      "REVIT",
-      "AI_DX"
-    ],
-    "keywordHits": [
-      "revit",
-      "ai"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 9,
-    "score": 9,
-    "freshnessScore": 0
-  },
-  {
     "title": "INGENIOUS.BUILD — The New AEC CDE Winning Over Big Work",
     "link": "https://architosh.com/2026/11/ingenious-build-the-new-aec-cde-winning-over-big-work",
     "source": "Architosh",
     "pubDate": "2026-11-30T06:15:30.000Z",
     "summary": "INGENIOUS.BUILD is the AEC industry CDE platform most architects, engineers, and contractors haven't heard about yet but should. In this Special Feature interiew, Architosh talks to CEO and founder Nick Carter about the software platform that is stealing market share away from heavyweights Autodesk and Procore The post INGENIOUS.BUILD — The New AEC CDE Winning Over Big Work appeared first on Architosh.",
-    "fetchedAt": "2026-12-22T17:45:51.672Z",
+    "fetchedAt": "2026-12-25T17:25:42.214Z",
     "category": "BIM_ECOSYSTEM",
     "categoryHits": [
       "aec"
@@ -304,12 +258,149 @@
     "freshnessScore": 0
   },
   {
+    "title": "Can you trust AI with IFC properties? 4 ways it makes them up",
+    "link": "https://bimcorner.com/ai-ifc-properties",
+    "source": "BIM Corner",
+    "pubDate": "2026-10-28T12:33:57.000Z",
+    "summary": "Think back to the last time you received a Level of Information Need document in an Excel spreadsheet. Hundreds of rows and some defined requirements. Your project uses IFC delivery. So you ask a chatbot to point you to where each requirement lives in IFC. Any requirement: the fire rating of external walls, the load-bearing […] The post Can you trust AI with IFC properties? 4 ways it makes them up appeared first on Bim Corner.",
+    "fetchedAt": "2026-12-25T17:25:42.898Z",
+    "category": "IFC",
+    "categoryHits": [
+      "ifc"
+    ],
+    "allCategories": [
+      "IFC",
+      "BIM_ECOSYSTEM",
+      "AI_DX",
+      "BIM_AI"
+    ],
+    "keywordHits": [
+      "ifc",
+      "ai"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 9,
+    "score": 9,
+    "freshnessScore": 0
+  },
+  {
+    "title": "建設プロジェクトで重要なのは「速さ」より「確実な遂行力」 そのための「情報資産化」",
+    "link": "https://built.itmedia.co.jp/bt/articles/2612/25/news017.html",
+    "source": "ITmedia BUILT",
+    "pubDate": "2026-12-24T01:00:00.000Z",
+    "summary": "第1回では、建設／インフラ／エネルギー業界のプラントや工場で、「資産ライフサイクル・インテリジェンス」がなぜ必要なのかを解説した。連載第2回では、その実現に向けて、AIやデジタルツインの導入以前に、情報管理の基盤を整えることの重要性を示した。では、そうした取り組みは、実際のプラントや工場の設計・施工の現場にどのような変化をもたらすのだろうか。",
+    "fetchedAt": "2026-12-25T17:25:41.856Z",
+    "category": "AI_DX",
+    "categoryHits": [
+      "ai"
+    ],
+    "allCategories": [
+      "AI_DX"
+    ],
+    "keywordHits": [
+      "デジタルツイン",
+      "ai"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 7,
+    "score": 9,
+    "freshnessScore": 2
+  },
+  {
+    "title": "Upcoming: Xpresso-4X Double Issue—IngeniousBuild, neoBIM and Agentic AI",
+    "link": "https://architosh.com/2026/10/upcoming-xpresso-4x-double-issue-ingeniousbuild-neobim-and-agentic-ai",
+    "source": "Architosh",
+    "pubDate": "2026-10-28T12:26:07.000Z",
+    "summary": "Make sure to sign-up for our upcoming double-issue of Xpresso-4X newsletter. We will have two special features and a lot more on agentic AI in AEC The post Upcoming: Xpresso-4X Double Issue—IngeniousBuild, neoBIM and Agentic AI appeared first on Architosh.",
+    "fetchedAt": "2026-12-25T17:25:42.214Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "aec"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM",
+      "AI_DX"
+    ],
+    "keywordHits": [
+      "aec",
+      "ai",
+      "agent"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 8,
+    "score": 8,
+    "freshnessScore": 0
+  },
+  {
+    "title": "Five Steps to Learn Grasshopper in Revit",
+    "link": "https://bimcorner.com/five-steps-to-learn-grasshopper-in-revit",
+    "source": "BIM Corner",
+    "pubDate": "2026-11-11T11:51:48.000Z",
+    "summary": "Want to learn Grasshopper in Revit, but not sure where to start? Pick one small task you already understand in Revit. It might be creating a floor, updating model data, or setting up the same drawings again. Then learn the components you need to automate that task. In this article, I’ll walk you through five […] The post Five Steps to Learn Grasshopper in Revit appeared first on Bim Corner.",
+    "fetchedAt": "2026-12-25T17:25:42.898Z",
+    "category": "REVIT",
+    "categoryHits": [
+      "revit"
+    ],
+    "allCategories": [
+      "REVIT",
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "revit"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 8,
+    "score": 8,
+    "freshnessScore": 0
+  },
+  {
+    "title": "What is an IFC concept? One bridge pier carries 18 of them",
+    "link": "https://bimcorner.com/what-is-an-ifc-concept",
+    "source": "BIM Corner",
+    "pubDate": "2026-10-21T08:35:31.000Z",
+    "summary": "IFC 4.3 is built from 99 concepts. One real bridge pier carries 18 of them. The Alignment-based View asks for 64, the Reference View for 51, and IDS can check 22. What a concept is, in plain words and real file lines. The post What is an IFC concept? One bridge pier carries 18 of them appeared first on Bim Corner.",
+    "fetchedAt": "2026-12-25T17:25:42.898Z",
+    "category": "IFC",
+    "categoryHits": [
+      "ifc"
+    ],
+    "allCategories": [
+      "IFC",
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "ifc"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 8,
+    "score": 8,
+    "freshnessScore": 0
+  },
+  {
+    "title": "可視化から「知能化」へ進化するデジタルツイン、土木分野の最新研究",
+    "link": "https://built.itmedia.co.jp/bt/articles/2612/23/news015.html",
+    "source": "ITmedia BUILT",
+    "pubDate": "2026-12-23T01:00:00.000Z",
+    "summary": "現実空間をデジタル空間に再現する「デジタルツイン」を活用し、デジタルトランスフォーメーション（DX）を推進する動きが広がっています。デジタルツインの強みは、複雑な事象を直感的に捉えられる“可視化”にあります。今その利点は、情報の共有だけでなく、将来予測や意思決定を支える基盤へと進化しつつあります。",
+    "fetchedAt": "2026-12-25T17:25:41.856Z",
+    "category": "OTHER",
+    "categoryHits": [],
+    "keywordHits": [
+      "デジタルツイン"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 8,
+    "freshnessScore": 2
+  },
+  {
     "title": "BIM属性情報と部材間の接続情報を活用、図面品質を自動チェック",
     "link": "https://built.itmedia.co.jp/bt/articles/2612/18/news083.html",
     "source": "ITmedia BUILT",
     "pubDate": "2026-12-18T06:00:00.000Z",
     "summary": "三機工業は、BIMデータを活用した「図面品質チェックシステム」を開発した。空調設備CAD／BIMソフトのBIM属性情報や部材間の接続情報を利用して、図面の確認が必要な箇所を自動で抽出／可視化する。図面品質の向上と確認業務の省力化につなげる。",
-    "fetchedAt": "2026-12-22T17:45:52.158Z",
+    "fetchedAt": "2026-12-25T17:25:41.856Z",
     "category": "BIM_ECOSYSTEM",
     "categoryHits": [
       "bim"
@@ -323,77 +414,6 @@
     ],
     "sourceScore": 3,
     "relevanceScore": 8,
-    "score": 9,
-    "freshnessScore": 1
-  },
-  {
-    "title": "Upcoming: Xpresso-4X Double Issue—IngeniousBuild, neoBIM and Agentic AI",
-    "link": "https://architosh.com/2026/10/upcoming-xpresso-4x-double-issue-ingeniousbuild-neobim-and-agentic-ai",
-    "source": "Architosh",
-    "pubDate": "2026-10-28T12:26:07.000Z",
-    "summary": "Make sure to sign-up for our upcoming double-issue of Xpresso-4X newsletter. We will have two special features and a lot more on agentic AI in AEC The post Upcoming: Xpresso-4X Double Issue—IngeniousBuild, neoBIM and Agentic AI appeared first on Architosh.",
-    "fetchedAt": "2026-12-22T17:45:51.672Z",
-    "category": "BIM_ECOSYSTEM",
-    "categoryHits": [
-      "aec"
-    ],
-    "allCategories": [
-      "BIM_ECOSYSTEM",
-      "AI_DX"
-    ],
-    "keywordHits": [
-      "aec",
-      "ai",
-      "agent"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 8,
-    "score": 8,
-    "freshnessScore": 0
-  },
-  {
-    "title": "ドローンと地図情報を融合、センシンロボティクスがゼンリングループから資金調達",
-    "link": "https://built.itmedia.co.jp/bt/articles/2612/21/news053.html",
-    "source": "ITmedia BUILT",
-    "pubDate": "2026-12-21T01:00:00.000Z",
-    "summary": "センシンロボティクスは、ゼンリンのコーポレートベンチャーキャピタル（CVC）のゼンリンフューチャーパートナーズが運営するファンドから出資を受け入れた。ドローンやAI、最新の3Dモデル生成技術と、ゼンリングループが培ってきた地理空間情報を掛け合わせ、インフラ維持管理や防災を対象に現場業務の高度化を図る。",
-    "fetchedAt": "2026-12-22T17:45:52.158Z",
-    "category": "AI_DX",
-    "categoryHits": [
-      "ai"
-    ],
-    "allCategories": [
-      "AI_DX"
-    ],
-    "keywordHits": [
-      "3dモデル",
-      "ai"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 6,
-    "score": 8,
-    "freshnessScore": 2
-  },
-  {
-    "title": "三井不が「LaLa arena NAGOYA」の建設現場を公開、施工BIMやPCa段床など大林組の新技術を多数導入",
-    "link": "https://built.itmedia.co.jp/bt/articles/2612/15/news089.html",
-    "source": "ITmedia BUILT",
-    "pubDate": "2026-12-15T10:48:00.000Z",
-    "summary": "三井不動産は、名古屋市港区で2028年1月開業予定の1万人規模アリーナ「LaLa arena NAGOYA」の建設を進めている。施工を担う大林組は、無柱大空間を実現する大スパン架構の他、電動クレーンやPCa段床、BIMによる施工計画など複数の新技術を投入し、建設現場の省力化や環境負荷の低減につなげている。",
-    "fetchedAt": "2026-12-22T17:45:52.158Z",
-    "category": "BIM_ECOSYSTEM",
-    "categoryHits": [
-      "bim"
-    ],
-    "allCategories": [
-      "BIM_ECOSYSTEM"
-    ],
-    "keywordHits": [
-      "bim",
-      "施工計画"
-    ],
-    "sourceScore": 3,
-    "relevanceScore": 8,
     "score": 8,
     "freshnessScore": 0
   },
@@ -403,7 +423,7 @@
     "source": "AEC Magazine",
     "pubDate": "2026-12-08T07:31:56.000Z",
     "summary": "The AEC industry is rapidly embracing AI, but are contracts, governance, professional judgement & risk management keeping up? The post AI is becoming business as usual. Is risk management keeping up? appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-22T17:45:55.256Z",
+    "fetchedAt": "2026-12-25T17:25:44.828Z",
     "category": "BIM_ECOSYSTEM",
     "categoryHits": [
       "aec"
@@ -422,12 +442,12 @@
     "freshnessScore": 0
   },
   {
-    "title": "The human checkpoint: AI agents in BIM. Who signs off the drawings?",
-    "link": "https://www.pbctoday.co.uk/news/digital-construction-news/human-checkpoint-ai-agents-in-bim-who-signs-off-drawings/168132",
-    "source": "PBC Today",
-    "pubDate": "2026-12-01T08:15:45.000Z",
-    "summary": "As AI agents begin to work directly inside our design models, the question for UK practice is no longer whether to use them but where human judgment must stand guard, says architect Eleni Stefania Kalapoda. The post The human checkpoint: AI agents in BIM. Who signs off the drawings? appeared first on Planning, Building & Construction Today.",
-    "fetchedAt": "2026-12-22T17:45:51.458Z",
+    "title": "How to Make AI Understand Your BIM Project in 4 Steps",
+    "link": "https://bimcorner.com/how-to-make-ai-understand-your-bim-project-in-4-steps",
+    "source": "BIM Corner",
+    "pubDate": "2026-12-15T05:52:17.000Z",
+    "summary": "Recently I ran a simple test. I opened two AI chats side by side and typed the same request in both. Without a file you get a template. With a project file you get your email. The post How to Make AI Understand Your BIM Project in 4 Steps appeared first on Bim Corner.",
+    "fetchedAt": "2026-12-25T17:25:42.898Z",
     "category": "BIM_AI",
     "categoryHits": [
       "bim",
@@ -440,10 +460,35 @@
     ],
     "keywordHits": [
       "bim",
-      "ai",
-      "agent"
+      "ai"
     ],
-    "sourceScore": 2,
+    "sourceScore": 3,
+    "relevanceScore": 7,
+    "score": 7,
+    "freshnessScore": 0
+  },
+  {
+    "title": "How to prompt AI for BIM tasks – shown on a requirement",
+    "link": "https://bimcorner.com/how-to-prompt-ai-for-bim",
+    "source": "BIM Corner",
+    "pubDate": "2026-11-25T09:53:45.000Z",
+    "summary": "My 65-year-old father teaches English in high school, and he prepares his lessons with support from ChatGPT. AI has moved into everyday life, and almost all of us have written a prompt by now. But most of us still write bad ones. Not because we don’t know better. Because we’re lazy. One short line, enter, […] The post How to prompt AI for BIM tasks – shown on a requirement appeared first on Bim Corner.",
+    "fetchedAt": "2026-12-25T17:25:42.898Z",
+    "category": "BIM_AI",
+    "categoryHits": [
+      "bim",
+      "ai"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM",
+      "AI_DX",
+      "BIM_AI"
+    ],
+    "keywordHits": [
+      "bim",
+      "ai"
+    ],
+    "sourceScore": 3,
     "relevanceScore": 7,
     "score": 7,
     "freshnessScore": 0
@@ -454,7 +499,7 @@
     "source": "PBC Today",
     "pubDate": "2026-10-22T08:45:29.000Z",
     "summary": "How construction teams can test common data environments and openBIM exchanges, preserve information status and understand the cost of changing platforms. The post A common data environment is only useful if the information can move appeared first on Planning, Building & Construction Today.",
-    "fetchedAt": "2026-12-22T17:45:51.458Z",
+    "fetchedAt": "2026-12-25T17:25:41.831Z",
     "category": "IFC",
     "categoryHits": [
       "openbim"
@@ -471,22 +516,21 @@
     "freshnessScore": 0
   },
   {
-    "title": "オフライン対応と複数人の同時編集を実装、建設DXアプリ「SPIDER+」全面刷新",
-    "link": "https://built.itmedia.co.jp/bt/articles/2612/18/news106.html",
+    "title": "ドローンと地図情報を融合、センシンロボティクスがゼンリングループから資金調達",
+    "link": "https://built.itmedia.co.jp/bt/articles/2612/21/news053.html",
     "source": "ITmedia BUILT",
-    "pubDate": "2026-12-18T03:00:00.000Z",
-    "summary": "スパイダープラスは、建設DXアプリ「SPIDER+」の基盤を根本から再構築し、全面刷新した。UI／UXの大幅な改善やオフラインモード、複数人での同時編集機能に加え、AI駆動開発とFlutterへの移行で将来のAndroid対応も見据える。",
-    "fetchedAt": "2026-12-22T17:45:52.158Z",
+    "pubDate": "2026-12-21T01:00:00.000Z",
+    "summary": "センシンロボティクスは、ゼンリンのコーポレートベンチャーキャピタル（CVC）のゼンリンフューチャーパートナーズが運営するファンドから出資を受け入れた。ドローンやAI、最新の3Dモデル生成技術と、ゼンリングループが培ってきた地理空間情報を掛け合わせ、インフラ維持管理や防災を対象に現場業務の高度化を図る。",
+    "fetchedAt": "2026-12-25T17:25:41.856Z",
     "category": "AI_DX",
     "categoryHits": [
-      "ai",
-      "建設dx"
+      "ai"
     ],
     "allCategories": [
       "AI_DX"
     ],
     "keywordHits": [
-      "建設dx",
+      "3dモデル",
       "ai"
     ],
     "sourceScore": 3,
@@ -495,27 +539,26 @@
     "freshnessScore": 1
   },
   {
-    "title": "建設／建築関連52業種に対応する積算AI、カスタマイズ不要の標準プランを追加",
-    "link": "https://built.itmedia.co.jp/bt/articles/2612/17/news074.html",
-    "source": "ITmedia BUILT",
-    "pubDate": "2026-12-17T08:00:00.000Z",
-    "summary": "Productive codesは、建設業向け積算AI「Fitly AI｜拾い・積算」をバージョンアップし、建設／建築関連の52業種に対応する標準仕様のプランを追加した。",
-    "fetchedAt": "2026-12-22T17:45:52.158Z",
-    "category": "AI_DX",
+    "title": "HIRS Station Final Project Plan voting results",
+    "link": "https://www.buildingsmart.org/hirs-station-final-project-plan-voting-results",
+    "source": "buildingSMART International",
+    "pubDate": "2026-11-26T17:10:33.000Z",
+    "summary": "Report: Link The vote on the High Interoperability Railway Stations final project plan has closed. The results were:YES 27NO 0This project is therefore approved to proceed into the development phase.Comments… The post HIRS Station Final Project Plan voting results appeared first on buildingSMART International.",
+    "fetchedAt": "2026-12-25T17:25:42.641Z",
+    "category": "IFC",
     "categoryHits": [
-      "ai"
+      "buildingsmart"
     ],
     "allCategories": [
-      "AI_DX"
+      "IFC"
     ],
     "keywordHits": [
-      "積算",
-      "ai"
+      "interoperability"
     ],
-    "sourceScore": 3,
+    "sourceScore": 4,
     "relevanceScore": 6,
-    "score": 7,
-    "freshnessScore": 1
+    "score": 6,
+    "freshnessScore": 0
   },
   {
     "title": "MEP a-go-go: building services automation",
@@ -523,7 +566,7 @@
     "source": "AEC Magazine",
     "pubDate": "2026-12-08T07:17:40.000Z",
     "summary": "Venture capital, autonomous agents and physics engines: we explore the explosion of building services automation The post MEP a-go-go: building services automation appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-22T17:45:55.256Z",
+    "fetchedAt": "2026-12-25T17:25:44.828Z",
     "category": "BIM_ECOSYSTEM",
     "categoryHits": [
       "aec"
@@ -547,7 +590,7 @@
     "source": "AEC Magazine",
     "pubDate": "2026-12-03T14:00:41.000Z",
     "summary": "Seven early-stage AEC software developers have each received $100,000 from NXT Activate, the accelerator born out of AEC Magazine’s NXT BLD / NXT DEV event and backed by an initial $3 million commitment from Bentley Ventures. Selected from more than 100 applications, the inaugural cohort reflects the breadth of independent software development now taking place The post NXT Activate announces first cohort of AEC startups appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-22T17:45:55.256Z",
+    "fetchedAt": "2026-12-25T17:25:44.828Z",
     "category": "BIM_ECOSYSTEM",
     "categoryHits": [
       "aec"
@@ -569,7 +612,7 @@
     "source": "AEC Magazine",
     "pubDate": "2026-12-08T07:18:12.000Z",
     "summary": "Cityweft is turning surveys, contextual models, and GIS layers into ready-to-use assets for CAD/BIM The post Cityweft: from city models to geospatial infrastructure appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-22T17:45:55.256Z",
+    "fetchedAt": "2026-12-25T17:25:44.828Z",
     "category": "BIM_ECOSYSTEM",
     "categoryHits": [
       "bim",
@@ -592,7 +635,7 @@
     "source": "AEC Magazine",
     "pubDate": "2026-12-08T07:26:37.000Z",
     "summary": "Dalux is positioning itself as a pragmatic European alternative to US construction clouds The post Dalux Summit 2026: Building on independence appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-22T17:45:55.256Z",
+    "fetchedAt": "2026-12-25T17:25:44.828Z",
     "category": "BIM_ECOSYSTEM",
     "categoryHits": [
       "aec",
@@ -615,7 +658,7 @@
     "source": "AEC Magazine",
     "pubDate": "2026-11-01T07:53:46.000Z",
     "summary": "Help shape future workstation articles at AEC Magazine The post AEC Magazine 2026 workstation survey appeared first on AEC Magazine.",
-    "fetchedAt": "2026-12-22T17:45:55.257Z",
+    "fetchedAt": "2026-12-25T17:25:44.829Z",
     "category": "BIM_ECOSYSTEM",
     "categoryHits": [
       "aec"
@@ -637,7 +680,7 @@
     "source": "Architosh",
     "pubDate": "2026-11-25T19:20:51.000Z",
     "summary": "Kestrel Labs advances its cloud and native application for code compliance with new Autodesk Forma integration, 3D model and issue view in the Kestrel Portal and more... The post Kestrel Labs’ adds Forma integration and a lot more appeared first on Architosh.",
-    "fetchedAt": "2026-12-22T17:45:51.672Z",
+    "fetchedAt": "2026-12-25T17:25:42.214Z",
     "category": "OTHER",
     "categoryHits": [],
     "keywordHits": [
@@ -654,7 +697,7 @@
     "source": "Architosh",
     "pubDate": "2026-11-17T18:17:33.000Z",
     "summary": "Notch is a new PDF markup application focused on the AEC and related CAD industries. It runs on native Mac, web, and Apple's mobile platforms. The post Notch—Delivering Mac native PDF AEC Markup appeared first on Architosh.",
-    "fetchedAt": "2026-12-22T17:45:51.672Z",
+    "fetchedAt": "2026-12-25T17:25:42.214Z",
     "category": "BIM_ECOSYSTEM",
     "categoryHits": [
       "aec"
@@ -676,7 +719,7 @@
     "source": "Architosh",
     "pubDate": "2026-10-27T16:51:50.000Z",
     "summary": "Egnyte storage cloud keeps the files while Newforma Konekt keeps the context -- that is the benefit to AEC professionals with new connector The post Newforma announces new Konekt Egnyte Connector appeared first on Architosh.",
-    "fetchedAt": "2026-12-22T17:45:51.672Z",
+    "fetchedAt": "2026-12-25T17:25:42.214Z",
     "category": "BIM_ECOSYSTEM",
     "categoryHits": [
       "aec"
@@ -693,12 +736,34 @@
     "freshnessScore": 0
   },
   {
+    "title": "Why Infrastructure BIM Is Different from Building BIM (Part 1)",
+    "link": "https://bimcorner.com/why-infrastructure-bim-is-different-from-building-bim-part-1",
+    "source": "BIM Corner",
+    "pubDate": "2026-12-09T21:35:14.000Z",
+    "summary": "The core principles of BIM are shared across the entire construction industry. We need reliable geometry, structured information, coordinated models, and predictable deliverables. We need to know what data is required, who owns it, and how it will be used in downstream stages. However, applying these principles to different types of structures leads to completely […] The post Why Infrastructure BIM Is Different from Building BIM (Part 1) appeared first on Bim Corner.",
+    "fetchedAt": "2026-12-25T17:25:42.898Z",
+    "category": "BIM_ECOSYSTEM",
+    "categoryHits": [
+      "bim"
+    ],
+    "allCategories": [
+      "BIM_ECOSYSTEM"
+    ],
+    "keywordHits": [
+      "bim"
+    ],
+    "sourceScore": 3,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0
+  },
+  {
     "title": "How to evolve from 2D to BIM workflows",
     "link": "https://www.pbctoday.co.uk/news/digital-construction-news/how-to-evolve-from-2d-to-bim-workflows/167425",
     "source": "PBC Today",
     "pubDate": "2026-11-06T15:30:34.000Z",
     "summary": "By building on your existing 2D geometry and using commands you already know, you can add BIM intelligence with confidence and ease. The post How to evolve from 2D to BIM workflows appeared first on Planning, Building & Construction Today.",
-    "fetchedAt": "2026-12-22T17:45:51.458Z",
+    "fetchedAt": "2026-12-25T17:25:41.831Z",
     "category": "BIM_ECOSYSTEM",
     "categoryHits": [
       "bim"
@@ -711,6 +776,30 @@
       "workflow"
     ],
     "sourceScore": 2,
+    "relevanceScore": 6,
+    "score": 6,
+    "freshnessScore": 0
+  },
+  {
+    "title": "オフライン対応と複数人の同時編集を実装、建設DXアプリ「SPIDER+」全面刷新",
+    "link": "https://built.itmedia.co.jp/bt/articles/2612/18/news106.html",
+    "source": "ITmedia BUILT",
+    "pubDate": "2026-12-18T03:00:00.000Z",
+    "summary": "スパイダープラスは、建設DXアプリ「SPIDER+」の基盤を根本から再構築し、全面刷新した。UI／UXの大幅な改善やオフラインモード、複数人での同時編集機能に加え、AI駆動開発とFlutterへの移行で将来のAndroid対応も見据える。",
+    "fetchedAt": "2026-12-25T17:25:41.856Z",
+    "category": "AI_DX",
+    "categoryHits": [
+      "ai",
+      "建設dx"
+    ],
+    "allCategories": [
+      "AI_DX"
+    ],
+    "keywordHits": [
+      "建設dx",
+      "ai"
+    ],
+    "sourceScore": 3,
     "relevanceScore": 6,
     "score": 6,
     "freshnessScore": 0

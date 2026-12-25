@@ -53,5 +53,30 @@
     "attempts": 1,
     "outcome": "factcheck",
     "lastTriedAt": "2026-12-22T17:51:09.327Z"
+  },
+  "https://www.buildingsmart.org/end-of-year-2026|Year-end message: Building on Our Foundations": {
+    "attempts": 1,
+    "outcome": "irrelevant",
+    "lastTriedAt": "2026-12-25T17:28:56.668Z"
+  },
+  "https://built.itmedia.co.jp/bt/articles/2612/25/news017.html|建設プロジェクトで重要なのは「速さ」より「確実な遂行力」 そのための「情報資産化」": {
+    "attempts": 1,
+    "outcome": "irrelevant",
+    "lastTriedAt": "2026-12-25T17:28:56.668Z"
+  },
+  "https://built.itmedia.co.jp/bt/articles/2612/18/news083.html|BIM属性情報と部材間の接続情報を活用、図面品質を自動チェック": {
+    "attempts": 1,
+    "outcome": "factcheck",
+    "lastTriedAt": "2026-12-25T17:28:56.668Z"
+  },
+  "https://architosh.com/2026/11/bimworld-munich-pliera-is-ai-first-bim-for-aec-industry|BIM World Munich: PLIERA is AI-First BIM for AEC industry": {
+    "attempts": 1,
+    "outcome": "factcheck",
+    "lastTriedAt": "2026-12-25T17:28:56.668Z"
+  },
+  "https://architosh.com/2026/11/ingenious-build-the-new-aec-cde-winning-over-big-work|INGENIOUS.BUILD — The New AEC CDE Winning Over Big Work": {
+    "attempts": 1,
+    "outcome": "factcheck",
+    "lastTriedAt": "2026-12-25T17:28:56.668Z"
   }
 }

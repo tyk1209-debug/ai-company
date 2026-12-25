@@ -1,71 +1,42 @@
 [
   {
-    "title": "BIM作成が300から24時間に 独自の建設特化AIで設計～施工を一貫自動化「KKG ONE」",
-    "titleJa": "BIM作成が300時間から24時間に、建設特化AI「KKG ONE」が実現する設計～施工の自動化",
-    "link": "https://built.itmedia.co.jp/bt/articles/2612/17/news058.html",
+    "title": "BIM属性情報と部材間の接続情報を活用、図面品質を自動チェック",
+    "titleJa": "BIM属性と部材接続で図面品質を自動チェック、設計現場の確認業務が変わる",
+    "link": "https://built.itmedia.co.jp/bt/articles/2612/18/news083.html",
     "score": "HIGH",
-    "reason": "日本語記事は元記事に記載されていない具体的事実の断定が複数ある。特に「日本の施工AI」という表現と「GLOOBE、Rebro」への言及は元記事に根拠がなく、編集者の推論を事実として記述している。",
+    "reason": "日本語記事では前田建設工業が開発したシステムの製品名や開放時期が具体的に述べられているが、元記事（文字化け状態）ではこれらの詳細な事実を確認することができない。特に『セントラル』という製品名の確認が困難である。",
     "flags": [
-      "「BIM作成時間の短縮、確認申請対応での施工・構造AIの活用による設計チェック時間の短縮、施工フィージビリティAI活用での作業時間削減が報告されています」という断定 - 元記事では「300時間から24時間」「10時間から1時間」「40時間から15時間」という具体的数値は示されているが、これらが「報告されている」という一般的な記述に対し、記事には「KK Generationの実績では」という限定的な表現であり、公式に報告されたものかどうか不明確",
-      "「日本の建設現場の商習慣や工事手法との適合性です。日本の施工AIが学習した事例データが、日本の標準的な工法・工序・安全基準をどこまで反映しているか」という記述 - 元記事に「日本の施工AI」という言及がなく、KKG ONEが日本向けに特別に開発・学習されたかは記載されていない",
-      "「既存の国内BIM関連ツール（GLOOBE、Rebroなど）との機能比較と棲み分け」という記述 - 元記事にGLOOBEやRebroへの言及がなく、競合製品との比較は元記事に存在しない",
-      "が可能です",
-      "統合"
-    ]
-  },
-  {
-    "title": "追加費用なしでクラウド提供 AutoCAD／Revit LTで「FDME」のデータ管理が可能に",
-    "titleJa": "AutoCAD/Revit LTで追加費用ゼロ、クラウドデータ管理FDME利用可能に",
-    "link": "https://built.itmedia.co.jp/bt/articles/2612/18/news108.html",
-    "score": "HIGH",
-    "reason": "日本語記事は元記事の可読性低下に乗じて、具体的な日付（2026年12月11日）、機能の独占性（AutoCAD Plusのみ）、政策文脈（BIM活用ロードマップ）など、元記事で明確に裏付けられていない事実を断定的に記述している。",
-    "flags": [
-      "「2026年12月11日より」という具体的な開始日付が元記事では「2026年12月11日」と記載されているが、元記事の日本語部分の可読性が低く、正確な日付の裏付けが不明確",
-      "「AutoCAD Plus」に「のみ含まれていた」という表現は元記事に根拠がない。元記事では「AutoCAD Plus」の一部プランに含まれていたことは述べられているが、他のプランには含まれていなかったことは明確には記載されていない",
-      "「ISO基準に対応するBIM運用の要件を満たす設計」という具体的な要件への適合性の断定が元記事では根拠不十分",
-      "「2027年までのバージョン管理戦略」という具体的な期限設定が元記事に記載されていない",
-      "「国土交通省が推進するBIM活用ロードマップ」の存在と内容の具体的な言及が日本語記事にあるが、元記事での裏付けが確認できない"
-    ]
-  },
-  {
-    "title": "Autodesk makes Essentials version of Forma better for small firms",
-    "titleJa": "Autodesk、小規模事務所向けにForma Essentialsを強化——LT版ユーザーに拡大",
-    "link": "https://architosh.com/2026/12/autodesk-makes-essentials-version-of-forma-better-for-small-firms",
-    "score": "HIGH",
-    "reason": "元記事は製品の機能詳細やFormaのライセンス体系、日本国内の導入状況についての具体的な情報を含まないため、日本語記事で述べられた「従来はスタンダード以上のみ」「クラウドベースの中央データリポジトリ」「日本国内での採用状況」といった具体的事実の断定は元記事による裏付けがない。",
-    "flags": [
-      "「従来はスタンダード以上のFormaライセンスでのみ利用可能だったデータ管理機能が、LT版ユーザーにも解放されることになります」——元記事にはFormaのライセンス階層や従来の制限に関する記載がない",
-      "「Forma Data Managementは、クラウドベースの中央データリポジトリとして、BIMモデルや設計ドキュメントの統一的な管理を実現するプラットフォームです」——元記事にはForma Data Managementの具体的な機能説明がない",
-      "「日本国内では、小規模～中堅設計事務所がAutoCAD/Revit LTを多く採用しており」——日本での採用状況に関する統計的根拠が元記事にない",
-      "統合"
-    ]
-  },
-  {
-    "title": "ARES Neo — AI-powered Automated Drawings at Scale for Revit",
-    "titleJa": "RevitのAI自動図面化「ARES Neo」、エンタープライズ規模での運用が可能に",
-    "link": "https://architosh.com/2026/12/ares-neo-ai-powered-automated-drawings-at-scale-for-revit",
-    "score": "HIGH",
-    "reason": "日本語記事は元記事に記載されていない具体的な製品機能（詳細図・施工図対応、パラメータ設定によるカスタマイズ）や、Dr. Robert Graebertの具体的な発言内容を述べており、元記事のタイトルと概要だけからは検証できない詳細情報が含まれている。",
-    "flags": [
-      "「Dr. Robert Graebertによれば、このツールは単一プロジェクトではなく、エンタープライズレベルでの運用を想定した設計となっており、複数プロジェクト、複数図面セットの同時処理に対応できます。」- 元記事にはDr. Robert Graebertが具体的に何を述べたか記載されていない",
-      "「自動生成される図面には、平面図、立面図、断面図などの基本図面だけでなく、詳細図や施工図も含まれる可能性があります。」- 元記事に図面タイプについての具体的な記載がない",
-      "「ユーザーは、3Dモデル内のパラメータ設定やテンプレート定義を通じて、図面生成の仕様をカスタマイズできる」- 元記事にカスタマイズ機能についての記載がない",
-      "「ARES Neoはエンタープライズ環境での『スケーラビリティ』を強調している」- 元記事は「enterprise scale Revit users」と述べるが、スケーラビリティを強調しているかは不明確",
+      "「BIM『セントラル』プラットフォーム」という製品名の存在と機能が元記事で確認できない",
+      "「2024年3月に開放された」という具体的な時期が元記事で裏付けられない",
+      "「国土交通省が推進するBIM活用ロードマップ」の具体的な施策内容が元記事に記載されていない",
       "に対応"
     ]
   },
   {
-    "title": "AI is becoming business as usual. Is risk management keeping up?",
-    "titleJa": "AIが日常化する中、リスク管理は追いついているか—AEC業界の盲点",
-    "link": "https://aecmag.com/ai/ai-is-becoming-business-as-usual-is-our-risk-management-keeping-up",
+    "title": "BIM World Munich: PLIERA is AI-First BIM for AEC industry",
+    "titleJa": "AIエージェント搭載の新世代BIM「PLIERA」、ドイツから登場",
+    "link": "https://architosh.com/2026/11/bimworld-munich-pliera-is-ai-first-bim-for-aec-industry",
     "score": "HIGH",
-    "reason": "日本語記事が元記事に裏付けられない具体的な事実の断定（Autodesk報告書の数値、保険商品名、BIMソフトウェア名など）を複数記載しており、これらは編集による分析・拡張ではなく事実の追加である。",
+    "reason": "元記事は『agentic generative AI features』という一般的な記述のみで、具体的な機能仕様や他プラットフォームとの比較、日本国内の対応状況やプラットフォーム名などについて情報が含まれていない。日本語記事は元記事の範囲を超えた具体的な事実断定（機能説明、競合製品名、国内制度要件への適合状況など）が多数含まれている。",
     "flags": [
-      "「Autodesk's 2027 State of Design & Make report」で「40%」「31%」という具体的な数値が記載されていると日本語記事が示唆しているが、元記事にはこの報告書への言及がない",
-      "「UK Jurisdiction Taskforceの2026年7月の法的声明」という具体的な日付と機関名が記載されているが、元記事は『July 2026 Legal Statement on Liability for AI Harms』と記載しており、日本語記事がこれを実在する根拠として引用している",
-      "日本語記事で「Professional Indemnity InsuranceやPL保険の対象範囲から除外されるリスク」という具体的な保険商品の内容に言及しているが、元記事にはこのような保険商品についての記載がない",
-      "日本語記事で「Revit」「Archicad」「IFCデータの自動生成」という具体的なソフトウェア名と機能が記載されているが、元記事にはこれらの具体的な製品名がない（元記事は『design software』『project workflows』など一般的な表現のみ）",
-      "統合"
+      "「既にエージェント型の生成AI機能を備えており」という具体的な機能説明",
+      "「Revit、Archicad、BricsCADなどのプラットフォーム」との機能比較",
+      "「GLOOBE、Rebroなどの国内導入プラットフォーム」という具体的な製品名挙示",
+      "「国土交通省が推進するBIM/CIMロードマップ」と「IFCベースのデータ交換」の具体的な要件言及",
+      "に対応"
+    ]
+  },
+  {
+    "title": "INGENIOUS.BUILD — The New AEC CDE Winning Over Big Work",
+    "titleJa": "新興CDEプラットフォーム「INGENIOUS.BUILD」、AutodeskやProcoreに対抗",
+    "link": "https://architosh.com/2026/11/ingenious-build-the-new-aec-cde-winning-over-big-work",
+    "score": "HIGH",
+    "reason": "元記事は「多くのアーキテクト・エンジニア・請負業者が知らないが知るべきプラットフォーム」「市場シェアを奪取している」というナレーション的な表現のみで、INGENIOUS.BUILDの実装機能・対応フォーマット・国内提供状況・実績などの具体的な事実を裏付ける情報がないため、日本語記事が示す「市場登場」「Big Workへの適用」などは元記事の推測的言及を具体的事実のように断定している。",
+    "flags": [
+      "「市場大手からのシェア奪取を目指す新興プレイヤーとしての立場を示唆しています」という断定",
+      "「Autodesk や Procore といった既存の大手ソリューションに対する代替案として市場に登場し、業界内で注目を集めつつあります」という具体的な市場への登場状況の断定",
+      "「相応規模のプロジェクトへの適用を想定した設計となっていると考えられます」という設計意図の具体的断定",
+      "に対応"
     ]
   }
 ]
